@@ -1,9 +1,9 @@
 {
   "version": "2.30.2",
   "night_date": "2026-12-03",
-  "generated_at": "2026-11-30 14:05:30 CST",
-  "generated_utc": "2026-11-30T20:05:30+00:00",
-  "elapsed_seconds": 35.8,
+  "generated_at": "2026-11-30 14:34:54 CST",
+  "generated_utc": "2026-11-30T20:34:54+00:00",
+  "elapsed_seconds": 35.2,
   "locations": [],
   "best_location_id": null,
   "failed_count": 0,
@@ -1286,7 +1286,7 @@
   ],
   "daylight": {
     "date": "2026-12-03",
-    "generated_at": "2026-11-30 14:05 亞伯達日光節約時間",
+    "generated_at": "2026-11-30 14:34 亞伯達日光節約時間",
     "method": "雲 50%（色彩雲層×地平線開口）／煙 30%（ECCC FireWork＋CAMS global＋BlueSky Canada PM2.5 模型共識；健康 AQI 分列）／風 20%（倒影，best_match 與 ECMWF 雙模型對比取保守值）",
     "terrain_disclaimer": "火燒雲機率為條件估算，無法保證。列入日出／日落評估只代表天氣條件可比較，不代表該機位構圖或山體受光已核實。DEM 直射光為地形模型，精確腳架點、樹木與現場實測優先。",
     "points": [
@@ -1304,18 +1304,18 @@
             "event": "sunrise",
             "centre_time": "09:27",
             "components": {
-              "cloud": 57,
-              "wind": 100,
+              "cloud": 56,
+              "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 72,
-              "mid_cloud_pct": 30,
-              "low_cloud_pct": 97,
-              "precip_probability_pct": null,
-              "wind_kmh": 2,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 28,
+              "mid_cloud_pct": 0,
+              "low_cloud_pct": 92,
+              "precip_probability_pct": 0,
+              "wind_kmh": 9,
+              "gust_kmh": 12,
+              "visibility_km": 15.8,
               "pm2_5": 0.7,
               "us_aqi": 33.0,
               "horizon_low_pct": 2,
@@ -1326,27 +1326,47 @@
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "低雲偏多，山體與低空色彩可能被遮擋",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "兩模型風速預報分歧（預設 9 vs ECMWF 5 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 1.8,
-              "best_gust": null,
-              "ecmwf_mean": 3.7,
-              "ecmwf_gust": 24,
+              "best_mean": 8.9,
+              "best_gust": 12,
+              "ecmwf_mean": 4.8,
+              "ecmwf_gust": 26,
               "range": [
-                1.8,
-                3.7
+                4.8,
+                8.9
               ],
-              "gust_range": null,
-              "divergent": false,
+              "gust_range": [
+                12,
+                26
+              ],
+              "divergent": true,
               "scoring": "conservative",
               "calm_best": null,
-              "calm_ecmwf": null,
-              "curve": []
+              "calm_ecmwf": "09:00",
+              "curve": [
+                {
+                  "t": "09:00",
+                  "best": 8.8,
+                  "ecmwf": 5.0
+                },
+                {
+                  "t": "10:00",
+                  "best": 9.1,
+                  "ecmwf": 4.6
+                },
+                {
+                  "t": "11:00",
+                  "best": 9.0,
+                  "ecmwf": 4.1
+                }
+              ]
             },
             "window_hours": [
-              "12:00"
+              "09:00",
+              "10:00"
             ],
             "smoke_assessment": {
               "shooting_point": {
@@ -1375,7 +1395,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:04:55Z",
+                  "retrieval_time": "2026-11-30T20:34:20Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -1400,8 +1420,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:04:55Z",
-                  "provider_retrieval_time": "2026-11-30T20:04:55Z",
+                  "retrieval_time": "2026-11-30T20:34:20Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:20Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -1434,7 +1454,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:04:55Z",
+                  "retrieval_time": "2026-11-30T20:34:20Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -1510,7 +1530,7 @@
               "label": "首束直射光",
               "geometric_time": "09:27"
             },
-            "score": 78,
+            "score": 74,
             "label": "可嘗試",
             "condition_cap": {
               "applied": false,
@@ -1519,31 +1539,31 @@
             },
             "confidence": {
               "level": "高",
-              "cloud_spread": 3,
+              "cloud_spread": 2,
               "models": {
-                "best_match": 99,
+                "best_match": 96,
                 "ecmwf": 98,
                 "gfs": 96
               }
             },
-            "peak_window": "10:00–11:00"
+            "peak_window": "09:00–11:00"
           },
           "sunset": {
             "event": "sunset",
             "centre_time": "17:37",
             "components": {
-              "cloud": 7,
-              "wind": 100,
+              "cloud": 4,
+              "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 38,
-              "mid_cloud_pct": 0,
-              "low_cloud_pct": 38,
-              "precip_probability_pct": null,
-              "wind_kmh": 2,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 100,
+              "mid_cloud_pct": 100,
+              "low_cloud_pct": 5,
+              "precip_probability_pct": 3,
+              "wind_kmh": 8,
+              "gust_kmh": 10,
+              "visibility_km": 24.1,
               "pm2_5": 0.4,
               "us_aqi": 34.0,
               "horizon_low_pct": 100,
@@ -1553,34 +1573,52 @@
             },
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
-              "低雲偏多，山體與低空色彩可能被遮擋",
               "太陽方向地平線雲量偏高，霞光難以照射雲底",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "兩模型風速預報分歧（預設 8 vs ECMWF 3 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 1.8,
-              "best_gust": null,
-              "ecmwf_mean": 2.9,
-              "ecmwf_gust": 20,
+              "best_mean": 8.4,
+              "best_gust": 10,
+              "ecmwf_mean": 3.1,
+              "ecmwf_gust": 21,
               "range": [
-                1.8,
-                2.9
+                3.1,
+                8.4
               ],
-              "gust_range": null,
-              "divergent": false,
+              "gust_range": [
+                10,
+                21
+              ],
+              "divergent": true,
               "scoring": "conservative",
-              "calm_best": "18:00",
-              "calm_ecmwf": "18:00",
+              "calm_best": "20:00",
+              "calm_ecmwf": "17:00",
               "curve": [
                 {
+                  "t": "17:00",
+                  "best": 8.9,
+                  "ecmwf": 3.3
+                },
+                {
                   "t": "18:00",
-                  "best": 1.8,
+                  "best": 8.0,
+                  "ecmwf": 2.9
+                },
+                {
+                  "t": "19:00",
+                  "best": 6.7,
+                  "ecmwf": 3.0
+                },
+                {
+                  "t": "20:00",
+                  "best": 5.9,
                   "ecmwf": 2.9
                 }
               ]
             },
             "window_hours": [
+              "17:00",
               "18:00"
             ],
             "smoke_assessment": {
@@ -1610,7 +1648,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:04:56Z",
+                  "retrieval_time": "2026-11-30T20:34:21Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -1635,8 +1673,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:04:56Z",
-                  "provider_retrieval_time": "2026-11-30T20:04:56Z",
+                  "retrieval_time": "2026-11-30T20:34:21Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:21Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -1669,7 +1707,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:04:56Z",
+                  "retrieval_time": "2026-11-30T20:34:21Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -1745,7 +1783,7 @@
               "label": "最後直射光",
               "geometric_time": "17:37"
             },
-            "score": 54,
+            "score": 48,
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
@@ -1753,15 +1791,15 @@
               "reason": "煙霧模型覆蓋不足 1/3"
             },
             "confidence": {
-              "level": "中",
-              "cloud_spread": 39,
+              "level": "高",
+              "cloud_spread": 6,
               "models": {
-                "best_match": 61,
+                "best_match": 100,
                 "ecmwf": 94,
                 "gfs": 100
               }
             },
-            "peak_window": "18:00–19:00"
+            "peak_window": "17:00–19:00"
           }
         }
       },
@@ -1777,51 +1815,71 @@
         "events": {
           "sunrise": {
             "event": "sunrise",
-            "centre_time": "09:28",
+            "centre_time": "09:29",
             "components": {
-              "cloud": 56,
-              "wind": 100,
+              "cloud": 23,
+              "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 73,
-              "mid_cloud_pct": 44,
+              "high_cloud_pct": 85,
+              "mid_cloud_pct": 0,
               "low_cloud_pct": 100,
-              "precip_probability_pct": null,
-              "wind_kmh": 4,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "precip_probability_pct": 2,
+              "wind_kmh": 6,
+              "gust_kmh": 8,
+              "visibility_km": 4.2,
               "pm2_5": 0.6,
               "us_aqi": 30.0,
               "horizon_low_pct": 5,
               "horizon_mid_pct": 0,
               "horizon_gap": 100,
-              "horizon_azimuth_deg": 125.6
+              "horizon_azimuth_deg": 125.8
             },
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "低雲偏多，山體與低空色彩可能被遮擋",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "兩模型風速預報分歧（預設 6 vs ECMWF 2 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 4.0,
-              "best_gust": null,
-              "ecmwf_mean": 3.8,
-              "ecmwf_gust": 24,
+              "best_mean": 6.4,
+              "best_gust": 8,
+              "ecmwf_mean": 1.8,
+              "ecmwf_gust": 21,
               "range": [
-                3.8,
-                4.0
+                1.8,
+                6.4
               ],
-              "gust_range": null,
-              "divergent": false,
+              "gust_range": [
+                8,
+                21
+              ],
+              "divergent": true,
               "scoring": "conservative",
               "calm_best": null,
-              "calm_ecmwf": null,
-              "curve": []
+              "calm_ecmwf": "09:00",
+              "curve": [
+                {
+                  "t": "09:00",
+                  "best": 6.8,
+                  "ecmwf": 1.5
+                },
+                {
+                  "t": "10:00",
+                  "best": 6.1,
+                  "ecmwf": 2.0
+                },
+                {
+                  "t": "11:00",
+                  "best": 6.5,
+                  "ecmwf": 3.1
+                }
+              ]
             },
             "window_hours": [
-              "12:00"
+              "09:00",
+              "10:00"
             ],
             "smoke_assessment": {
               "shooting_point": {
@@ -1829,7 +1887,7 @@
                 "lon": -115.927466
               },
               "window_local": {
-                "start": "2026-12-03T08:13:00-06:00",
+                "start": "2026-12-03T08:14:00-06:00",
                 "end": "2026-12-03T11:16:00-06:00",
                 "timezone": "America/Edmonton"
               },
@@ -1850,7 +1908,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:04:57Z",
+                  "retrieval_time": "2026-11-30T20:34:22Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -1875,8 +1933,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:04:57Z",
-                  "provider_retrieval_time": "2026-11-30T20:04:57Z",
+                  "retrieval_time": "2026-11-30T20:34:22Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:22Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -1909,7 +1967,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:04:57Z",
+                  "retrieval_time": "2026-11-30T20:34:22Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -1979,14 +2037,14 @@
                 "source": "AWS Terrain Tiles / SRTM 1 arc-second"
               },
               "window": {
-                "start": "08:13",
+                "start": "08:14",
                 "end": "11:16"
               },
               "label": "首束直射光",
-              "geometric_time": "09:28"
+              "geometric_time": "09:29"
             },
-            "score": 78,
-            "label": "可嘗試",
+            "score": 58,
+            "label": "條件普通",
             "condition_cap": {
               "applied": false,
               "max_score": 79,
@@ -2001,61 +2059,80 @@
                 "gfs": 100
               }
             },
-            "peak_window": "09:00–12:00"
+            "peak_window": "10:00–11:00"
           },
           "sunset": {
             "event": "sunset",
-            "centre_time": "17:37",
+            "centre_time": "17:38",
             "components": {
-              "cloud": 6,
-              "wind": 100,
+              "cloud": 5,
+              "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 35,
-              "mid_cloud_pct": 0,
-              "low_cloud_pct": 88,
-              "precip_probability_pct": null,
-              "wind_kmh": 1,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 100,
+              "mid_cloud_pct": 52,
+              "low_cloud_pct": 36,
+              "precip_probability_pct": 3,
+              "wind_kmh": 6,
+              "gust_kmh": 6,
+              "visibility_km": 21.1,
               "pm2_5": 0.2,
               "us_aqi": 33.0,
               "horizon_low_pct": 100,
               "horizon_mid_pct": 10,
               "horizon_gap": 10,
-              "horizon_azimuth_deg": 233.9
+              "horizon_azimuth_deg": 234.1
             },
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "低雲偏多，山體與低空色彩可能被遮擋",
               "太陽方向地平線雲量偏高，霞光難以照射雲底",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "兩模型風速預報分歧（預設 6 vs ECMWF 2 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 1.1,
-              "best_gust": null,
-              "ecmwf_mean": 1.9,
-              "ecmwf_gust": 19,
+              "best_mean": 6.5,
+              "best_gust": 6,
+              "ecmwf_mean": 2.3,
+              "ecmwf_gust": 20,
               "range": [
-                1.1,
-                1.9
+                2.3,
+                6.5
               ],
-              "gust_range": null,
-              "divergent": false,
+              "gust_range": [
+                6,
+                20
+              ],
+              "divergent": true,
               "scoring": "conservative",
-              "calm_best": "18:00",
-              "calm_ecmwf": "18:00",
+              "calm_best": "19:00",
+              "calm_ecmwf": "17:00",
               "curve": [
                 {
+                  "t": "17:00",
+                  "best": 6.4,
+                  "ecmwf": 2.7
+                },
+                {
                   "t": "18:00",
-                  "best": 1.1,
+                  "best": 6.5,
                   "ecmwf": 1.9
+                },
+                {
+                  "t": "19:00",
+                  "best": 5.4,
+                  "ecmwf": 1.5
+                },
+                {
+                  "t": "20:00",
+                  "best": 5.4,
+                  "ecmwf": 1.4
                 }
               ]
             },
             "window_hours": [
+              "17:00",
               "18:00"
             ],
             "smoke_assessment": {
@@ -2064,8 +2141,8 @@
                 "lon": -115.927466
               },
               "window_local": {
-                "start": "2026-12-03T16:22:00-06:00",
-                "end": "2026-12-03T18:22:00-06:00",
+                "start": "2026-12-03T16:23:00-06:00",
+                "end": "2026-12-03T18:23:00-06:00",
                 "timezone": "America/Edmonton"
               },
               "observed_now": {
@@ -2085,7 +2162,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:04:58Z",
+                  "retrieval_time": "2026-11-30T20:34:23Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -2110,8 +2187,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:04:58Z",
-                  "provider_retrieval_time": "2026-11-30T20:04:58Z",
+                  "retrieval_time": "2026-11-30T20:34:23Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:23Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -2144,7 +2221,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:04:58Z",
+                  "retrieval_time": "2026-11-30T20:34:23Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -2214,13 +2291,13 @@
                 "source": "AWS Terrain Tiles / SRTM 1 arc-second"
               },
               "window": {
-                "start": "16:22",
-                "end": "18:22"
+                "start": "16:23",
+                "end": "18:23"
               },
               "label": "最後直射光",
-              "geometric_time": "17:37"
+              "geometric_time": "17:38"
             },
-            "score": 53,
+            "score": 49,
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
@@ -2231,12 +2308,12 @@
               "level": "高",
               "cloud_spread": 11,
               "models": {
-                "best_match": 92,
+                "best_match": 100,
                 "ecmwf": 89,
                 "gfs": 100
               }
             },
-            "peak_window": "18:00–19:00"
+            "peak_window": "17:00–19:00"
           }
         }
       },
@@ -2252,57 +2329,75 @@
         "events": {
           "sunrise": {
             "event": "sunrise",
-            "centre_time": "09:31",
+            "centre_time": "09:30",
             "components": {
-              "cloud": 28,
+              "cloud": 20,
               "wind": 100,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 73,
-              "mid_cloud_pct": 71,
+              "high_cloud_pct": 86,
+              "mid_cloud_pct": 42,
               "low_cloud_pct": 100,
-              "precip_probability_pct": null,
-              "wind_kmh": 2,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "precip_probability_pct": 23,
+              "wind_kmh": 0,
+              "gust_kmh": 18,
+              "visibility_km": 0.4,
               "pm2_5": 0.3,
               "us_aqi": 33.0,
               "horizon_low_pct": 30,
               "horizon_mid_pct": 0,
               "horizon_gap": 55,
-              "horizon_azimuth_deg": 125.9
+              "horizon_azimuth_deg": 125.8
             },
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
-              "低雲偏多，山體與低空色彩可能被遮擋",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "低雲偏多，山體與低空色彩可能被遮擋"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 2.5,
-              "best_gust": null,
-              "ecmwf_mean": 1.8,
-              "ecmwf_gust": 17,
+              "best_mean": 0.5,
+              "best_gust": 18,
+              "ecmwf_mean": 1.0,
+              "ecmwf_gust": 15,
               "range": [
-                1.8,
-                2.5
+                0.5,
+                1.0
               ],
-              "gust_range": null,
+              "gust_range": [
+                15,
+                18
+              ],
               "divergent": false,
               "scoring": "conservative",
-              "calm_best": "12:00",
-              "calm_ecmwf": "12:00",
+              "calm_best": "09:00",
+              "calm_ecmwf": "09:00",
               "curve": [
                 {
+                  "t": "09:00",
+                  "best": 0.0,
+                  "ecmwf": 1.1
+                },
+                {
+                  "t": "10:00",
+                  "best": 0.9,
+                  "ecmwf": 0.8
+                },
+                {
+                  "t": "11:00",
+                  "best": 2.0,
+                  "ecmwf": 1.1
+                },
+                {
                   "t": "12:00",
-                  "best": 2.5,
+                  "best": 3.1,
                   "ecmwf": 1.8
                 }
               ]
             },
             "window_hours": [
-              "12:00"
+              "09:00",
+              "10:00"
             ],
             "smoke_assessment": {
               "shooting_point": {
@@ -2310,7 +2405,7 @@
                 "lon": -116.220281
               },
               "window_local": {
-                "start": "2026-12-03T08:16:00-06:00",
+                "start": "2026-12-03T08:15:00-06:00",
                 "end": "2026-12-03T10:58:00-06:00",
                 "timezone": "America/Edmonton"
               },
@@ -2331,7 +2426,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:04:59Z",
+                  "retrieval_time": "2026-11-30T20:34:24Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -2356,8 +2451,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:04:59Z",
-                  "provider_retrieval_time": "2026-11-30T20:04:59Z",
+                  "retrieval_time": "2026-11-30T20:34:24Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:24Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -2390,7 +2485,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:04:59Z",
+                  "retrieval_time": "2026-11-30T20:34:24Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -2460,13 +2555,13 @@
                 "source": "AWS Terrain Tiles / SRTM 1 arc-second"
               },
               "window": {
-                "start": "08:16",
+                "start": "08:15",
                 "end": "10:58"
               },
               "label": "首束直射光",
-              "geometric_time": "09:31"
+              "geometric_time": "09:30"
             },
-            "score": 64,
+            "score": 60,
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
@@ -2482,24 +2577,24 @@
                 "gfs": 100
               }
             },
-            "peak_window": "09:00–11:00"
+            "peak_window": "09:00–10:00"
           },
           "sunset": {
             "event": "sunset",
             "centre_time": "17:38",
             "components": {
-              "cloud": 4,
+              "cloud": 6,
               "wind": 100,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 13,
-              "mid_cloud_pct": 0,
+              "high_cloud_pct": 63,
+              "mid_cloud_pct": 27,
               "low_cloud_pct": 100,
-              "precip_probability_pct": null,
-              "wind_kmh": 1,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "precip_probability_pct": 18,
+              "wind_kmh": 2,
+              "gust_kmh": 21,
+              "visibility_km": 32.9,
               "pm2_5": 0.3,
               "us_aqi": 35.0,
               "horizon_low_pct": 100,
@@ -2510,33 +2605,51 @@
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "低雲偏多，山體與低空色彩可能被遮擋",
-              "太陽方向地平線雲量偏高，霞光難以照射雲底",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "太陽方向地平線雲量偏高，霞光難以照射雲底"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 1.1,
-              "best_gust": null,
-              "ecmwf_mean": 1.6,
+              "best_mean": 1.9,
+              "best_gust": 21,
+              "ecmwf_mean": 1.9,
               "ecmwf_gust": 16,
               "range": [
-                1.1,
-                1.6
+                1.9,
+                1.9
               ],
-              "gust_range": null,
+              "gust_range": [
+                16,
+                21
+              ],
               "divergent": false,
               "scoring": "conservative",
-              "calm_best": "18:00",
-              "calm_ecmwf": "18:00",
+              "calm_best": "17:00",
+              "calm_ecmwf": "17:00",
               "curve": [
                 {
+                  "t": "17:00",
+                  "best": 1.8,
+                  "ecmwf": 2.3
+                },
+                {
                   "t": "18:00",
-                  "best": 1.1,
+                  "best": 1.9,
                   "ecmwf": 1.6
+                },
+                {
+                  "t": "19:00",
+                  "best": 1.5,
+                  "ecmwf": 0.8
+                },
+                {
+                  "t": "20:00",
+                  "best": 0.2,
+                  "ecmwf": 0.4
                 }
               ]
             },
             "window_hours": [
+              "17:00",
               "18:00"
             ],
             "smoke_assessment": {
@@ -2566,7 +2679,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:00Z",
+                  "retrieval_time": "2026-11-30T20:34:25Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -2591,8 +2704,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:00Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:00Z",
+                  "retrieval_time": "2026-11-30T20:34:25Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:25Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -2625,7 +2738,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:00Z",
+                  "retrieval_time": "2026-11-30T20:34:25Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -2701,7 +2814,7 @@
               "label": "最後直射光",
               "geometric_time": "17:38"
             },
-            "score": 52,
+            "score": 53,
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
@@ -2735,18 +2848,18 @@
             "event": "sunrise",
             "centre_time": "09:33",
             "components": {
-              "cloud": 62,
+              "cloud": 6,
               "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 59,
-              "mid_cloud_pct": 80,
+              "high_cloud_pct": 98,
+              "mid_cloud_pct": 70,
               "low_cloud_pct": 100,
-              "precip_probability_pct": null,
-              "wind_kmh": 5,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "precip_probability_pct": 33,
+              "wind_kmh": 6,
+              "gust_kmh": 28,
+              "visibility_km": 1.0,
               "pm2_5": 0.3,
               "us_aqi": 33.0,
               "horizon_low_pct": 5,
@@ -2757,34 +2870,53 @@
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "低雲偏多，山體與低空色彩可能被遮擋",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風",
-              "兩模型風速預報分歧（預設 5 vs ECMWF 6 km/h），風分採較保守值"
+              "降水機率偏高，先以安全與能見度為優先",
+              "兩模型風速預報分歧（預設 6 vs ECMWF 7 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 5.4,
-              "best_gust": null,
-              "ecmwf_mean": 6.3,
-              "ecmwf_gust": 28,
+              "best_mean": 5.7,
+              "best_gust": 28,
+              "ecmwf_mean": 6.7,
+              "ecmwf_gust": 29,
               "range": [
-                5.4,
-                6.3
+                5.7,
+                6.7
               ],
-              "gust_range": null,
+              "gust_range": [
+                28,
+                29
+              ],
               "divergent": true,
               "scoring": "conservative",
-              "calm_best": "12:00",
+              "calm_best": "09:00",
               "calm_ecmwf": null,
               "curve": [
                 {
-                  "t": "12:00",
+                  "t": "09:00",
                   "best": 5.4,
+                  "ecmwf": 6.8
+                },
+                {
+                  "t": "10:00",
+                  "best": 5.9,
+                  "ecmwf": 6.6
+                },
+                {
+                  "t": "11:00",
+                  "best": 5.8,
+                  "ecmwf": 6.4
+                },
+                {
+                  "t": "12:00",
+                  "best": 5.9,
                   "ecmwf": 6.3
                 }
               ]
             },
             "window_hours": [
-              "12:00"
+              "09:00",
+              "10:00"
             ],
             "smoke_assessment": {
               "shooting_point": {
@@ -2813,7 +2945,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:01Z",
+                  "retrieval_time": "2026-11-30T20:34:26Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -2838,8 +2970,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:01Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:01Z",
+                  "retrieval_time": "2026-11-30T20:34:26Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:26Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -2872,7 +3004,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:01Z",
+                  "retrieval_time": "2026-11-30T20:34:26Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -2948,8 +3080,8 @@
               "label": "首束直射光",
               "geometric_time": "09:33"
             },
-            "score": 77,
-            "label": "可嘗試",
+            "score": 49,
+            "label": "條件普通",
             "condition_cap": {
               "applied": false,
               "max_score": 79,
@@ -2964,24 +3096,24 @@
                 "gfs": 100
               }
             },
-            "peak_window": "12:00–13:00"
+            "peak_window": "09:00–10:00"
           },
           "sunset": {
             "event": "sunset",
             "centre_time": "17:38",
             "components": {
-              "cloud": 3,
+              "cloud": 7,
               "wind": 100,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 0,
-              "mid_cloud_pct": 0,
+              "high_cloud_pct": 18,
+              "mid_cloud_pct": 18,
               "low_cloud_pct": 100,
-              "precip_probability_pct": null,
+              "precip_probability_pct": 21,
               "wind_kmh": 1,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "gust_kmh": 19,
+              "visibility_km": 4.5,
               "pm2_5": 0.3,
               "us_aqi": 35.0,
               "horizon_low_pct": 100,
@@ -2990,35 +3122,53 @@
               "horizon_azimuth_deg": 233.7
             },
             "notes": [
-              "高／中雲極少：天空可乾淨，但火燒雲機會低",
+              "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "低雲偏多，山體與低空色彩可能被遮擋",
-              "太陽方向地平線雲量偏高，霞光難以照射雲底",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "太陽方向地平線雲量偏高，霞光難以照射雲底"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
               "best_mean": 1.4,
-              "best_gust": null,
-              "ecmwf_mean": 3.5,
+              "best_gust": 19,
+              "ecmwf_mean": 3.9,
               "ecmwf_gust": 22,
               "range": [
                 1.4,
-                3.5
+                3.9
               ],
-              "gust_range": null,
+              "gust_range": [
+                19,
+                22
+              ],
               "divergent": false,
               "scoring": "conservative",
-              "calm_best": "18:00",
-              "calm_ecmwf": "18:00",
+              "calm_best": "17:00",
+              "calm_ecmwf": "17:00",
               "curve": [
                 {
+                  "t": "17:00",
+                  "best": 1.7,
+                  "ecmwf": 4.2
+                },
+                {
                   "t": "18:00",
-                  "best": 1.4,
+                  "best": 1.1,
                   "ecmwf": 3.5
+                },
+                {
+                  "t": "19:00",
+                  "best": 1.8,
+                  "ecmwf": 3.3
+                },
+                {
+                  "t": "20:00",
+                  "best": 2.1,
+                  "ecmwf": 3.6
                 }
               ]
             },
             "window_hours": [
+              "17:00",
               "18:00"
             ],
             "smoke_assessment": {
@@ -3048,7 +3198,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:02Z",
+                  "retrieval_time": "2026-11-30T20:34:27Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -3073,8 +3223,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:02Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:02Z",
+                  "retrieval_time": "2026-11-30T20:34:27Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:27Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -3107,7 +3257,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:02Z",
+                  "retrieval_time": "2026-11-30T20:34:27Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -3183,7 +3333,7 @@
               "label": "最後直射光",
               "geometric_time": "17:38"
             },
-            "score": 52,
+            "score": 54,
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
@@ -3199,7 +3349,7 @@
                 "gfs": 100
               }
             },
-            "peak_window": "18:00–19:00"
+            "peak_window": "17:00–19:00"
           }
         }
       },
@@ -3217,18 +3367,18 @@
             "event": "sunrise",
             "centre_time": "09:25",
             "components": {
-              "cloud": 46,
-              "wind": 82,
+              "cloud": 28,
+              "wind": 58,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 82,
-              "mid_cloud_pct": 32,
-              "low_cloud_pct": 63,
-              "precip_probability_pct": null,
-              "wind_kmh": 5,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 86,
+              "mid_cloud_pct": 0,
+              "low_cloud_pct": 78,
+              "precip_probability_pct": 0,
+              "wind_kmh": 11,
+              "gust_kmh": 13,
+              "visibility_km": 21.8,
               "pm2_5": 0.6,
               "us_aqi": 34.0,
               "horizon_low_pct": 0,
@@ -3239,28 +3389,48 @@
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "低雲偏多，山體與低空色彩可能被遮擋",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風",
-              "兩模型風速預報分歧（預設 5 vs ECMWF 6 km/h），風分採較保守值"
+              "風速偏高，倒影成功率下降",
+              "兩模型風速預報分歧（預設 11 vs ECMWF 9 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 5.0,
-              "best_gust": null,
-              "ecmwf_mean": 6.3,
-              "ecmwf_gust": 31,
+              "best_mean": 10.8,
+              "best_gust": 13,
+              "ecmwf_mean": 8.8,
+              "ecmwf_gust": 36,
               "range": [
-                5.0,
-                6.3
+                8.8,
+                10.8
               ],
-              "gust_range": null,
+              "gust_range": [
+                13,
+                36
+              ],
               "divergent": true,
               "scoring": "conservative",
               "calm_best": null,
               "calm_ecmwf": null,
-              "curve": []
+              "curve": [
+                {
+                  "t": "09:00",
+                  "best": 10.8,
+                  "ecmwf": 9.2
+                },
+                {
+                  "t": "10:00",
+                  "best": 10.8,
+                  "ecmwf": 8.5
+                },
+                {
+                  "t": "11:00",
+                  "best": 10.9,
+                  "ecmwf": 7.2
+                }
+              ]
             },
             "window_hours": [
-              "12:00"
+              "09:00",
+              "10:00"
             ],
             "smoke_assessment": {
               "shooting_point": {
@@ -3289,7 +3459,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:03Z",
+                  "retrieval_time": "2026-11-30T20:34:28Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -3314,8 +3484,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:03Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:03Z",
+                  "retrieval_time": "2026-11-30T20:34:28Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:28Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -3348,7 +3518,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:03Z",
+                  "retrieval_time": "2026-11-30T20:34:28Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -3424,8 +3594,8 @@
               "label": "首束直射光",
               "geometric_time": "09:25"
             },
-            "score": 69,
-            "label": "可嘗試",
+            "score": 56,
+            "label": "條件普通",
             "condition_cap": {
               "applied": false,
               "max_score": 79,
@@ -3435,7 +3605,7 @@
               "level": "高",
               "cloud_spread": 3,
               "models": {
-                "best_match": 95,
+                "best_match": 98,
                 "ecmwf": 94,
                 "gfs": 98
               }
@@ -3446,18 +3616,18 @@
             "event": "sunset",
             "centre_time": "17:36",
             "components": {
-              "cloud": 8,
-              "wind": 100,
+              "cloud": 4,
+              "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 34,
-              "mid_cloud_pct": 5,
-              "low_cloud_pct": 12,
-              "precip_probability_pct": null,
-              "wind_kmh": 2,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 100,
+              "mid_cloud_pct": 100,
+              "low_cloud_pct": 2,
+              "precip_probability_pct": 4,
+              "wind_kmh": 10,
+              "gust_kmh": 13,
+              "visibility_km": 24.1,
               "pm2_5": 0.4,
               "us_aqi": 35.0,
               "horizon_low_pct": 100,
@@ -3466,34 +3636,53 @@
               "horizon_azimuth_deg": 234.2
             },
             "notes": [
-              "雲層高度與低空開口具天空色彩潛力；仍須現場確認雲的位置與厚度",
+              "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "太陽方向地平線雲量偏高，霞光難以照射雲底",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "兩模型風速預報分歧（預設 10 vs ECMWF 6 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 2.2,
-              "best_gust": null,
-              "ecmwf_mean": 5.6,
-              "ecmwf_gust": 28,
+              "best_mean": 9.9,
+              "best_gust": 13,
+              "ecmwf_mean": 5.9,
+              "ecmwf_gust": 29,
               "range": [
-                2.2,
-                5.6
+                5.9,
+                9.9
               ],
-              "gust_range": null,
-              "divergent": false,
+              "gust_range": [
+                13,
+                29
+              ],
+              "divergent": true,
               "scoring": "conservative",
-              "calm_best": "18:00",
+              "calm_best": null,
               "calm_ecmwf": "18:00",
               "curve": [
                 {
+                  "t": "17:00",
+                  "best": 10.8,
+                  "ecmwf": 6.2
+                },
+                {
                   "t": "18:00",
-                  "best": 2.2,
+                  "best": 9.1,
                   "ecmwf": 5.6
+                },
+                {
+                  "t": "19:00",
+                  "best": 6.8,
+                  "ecmwf": 5.2
+                },
+                {
+                  "t": "20:00",
+                  "best": 6.1,
+                  "ecmwf": 5.2
                 }
               ]
             },
             "window_hours": [
+              "17:00",
               "18:00"
             ],
             "smoke_assessment": {
@@ -3523,7 +3712,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:04Z",
+                  "retrieval_time": "2026-11-30T20:34:29Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -3548,8 +3737,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:04Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:04Z",
+                  "retrieval_time": "2026-11-30T20:34:29Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:29Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -3582,7 +3771,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:04Z",
+                  "retrieval_time": "2026-11-30T20:34:29Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -3658,7 +3847,7 @@
               "label": "最後直射光",
               "geometric_time": "17:36"
             },
-            "score": 54,
+            "score": 48,
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
@@ -3666,15 +3855,15 @@
               "reason": "煙霧模型覆蓋不足 1/3"
             },
             "confidence": {
-              "level": "低",
-              "cloud_spread": 56,
+              "level": "高",
+              "cloud_spread": 7,
               "models": {
-                "best_match": 44,
+                "best_match": 100,
                 "ecmwf": 93,
                 "gfs": 100
               }
             },
-            "peak_window": "18:00–19:00"
+            "peak_window": "17:00–18:00"
           }
         }
       },
@@ -3714,18 +3903,18 @@
             "event": "sunrise",
             "centre_time": "09:27",
             "components": {
-              "cloud": 58,
-              "wind": 100,
+              "cloud": 43,
+              "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 72,
-              "mid_cloud_pct": 30,
-              "low_cloud_pct": 93,
-              "precip_probability_pct": null,
-              "wind_kmh": 2,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 76,
+              "mid_cloud_pct": 0,
+              "low_cloud_pct": 100,
+              "precip_probability_pct": 0,
+              "wind_kmh": 10,
+              "gust_kmh": 12,
+              "visibility_km": 15.8,
               "pm2_5": 0.7,
               "us_aqi": 33.0,
               "horizon_low_pct": 5,
@@ -3736,27 +3925,47 @@
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "低雲偏多，山體與低空色彩可能被遮擋",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "兩模型風速預報分歧（預設 10 vs ECMWF 5 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 2.5,
-              "best_gust": null,
-              "ecmwf_mean": 3.7,
-              "ecmwf_gust": 24,
+              "best_mean": 9.6,
+              "best_gust": 12,
+              "ecmwf_mean": 4.8,
+              "ecmwf_gust": 26,
               "range": [
-                2.5,
-                3.7
+                4.8,
+                9.6
               ],
-              "gust_range": null,
-              "divergent": false,
+              "gust_range": [
+                12,
+                26
+              ],
+              "divergent": true,
               "scoring": "conservative",
               "calm_best": null,
-              "calm_ecmwf": null,
-              "curve": []
+              "calm_ecmwf": "09:00",
+              "curve": [
+                {
+                  "t": "09:00",
+                  "best": 9.4,
+                  "ecmwf": 5.0
+                },
+                {
+                  "t": "10:00",
+                  "best": 9.7,
+                  "ecmwf": 4.6
+                },
+                {
+                  "t": "11:00",
+                  "best": 10.5,
+                  "ecmwf": 4.1
+                }
+              ]
             },
             "window_hours": [
-              "12:00"
+              "09:00",
+              "10:00"
             ],
             "smoke_assessment": {
               "shooting_point": {
@@ -3785,7 +3994,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:07Z",
+                  "retrieval_time": "2026-11-30T20:34:32Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -3810,8 +4019,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:07Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:07Z",
+                  "retrieval_time": "2026-11-30T20:34:32Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:32Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -3844,7 +4053,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:07Z",
+                  "retrieval_time": "2026-11-30T20:34:32Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -3920,7 +4129,7 @@
               "label": "首束直射光",
               "geometric_time": "09:27"
             },
-            "score": 79,
+            "score": 68,
             "label": "可嘗試",
             "condition_cap": {
               "applied": false,
@@ -3931,29 +4140,29 @@
               "level": "高",
               "cloud_spread": 2,
               "models": {
-                "best_match": 98,
+                "best_match": 100,
                 "ecmwf": 98,
                 "gfs": 100
               }
             },
-            "peak_window": "09:00–12:00"
+            "peak_window": "09:00–11:00"
           },
           "sunset": {
             "event": "sunset",
             "centre_time": "17:36",
             "components": {
-              "cloud": 7,
-              "wind": 100,
+              "cloud": 4,
+              "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 41,
-              "mid_cloud_pct": 0,
-              "low_cloud_pct": 30,
-              "precip_probability_pct": null,
-              "wind_kmh": 1,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 100,
+              "mid_cloud_pct": 100,
+              "low_cloud_pct": 5,
+              "precip_probability_pct": 3,
+              "wind_kmh": 8,
+              "gust_kmh": 10,
+              "visibility_km": 24.1,
               "pm2_5": 0.4,
               "us_aqi": 34.0,
               "horizon_low_pct": 75,
@@ -3963,34 +4172,52 @@
             },
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
-              "低雲偏多，山體與低空色彩可能被遮擋",
               "太陽方向地平線雲量偏高，霞光難以照射雲底",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "兩模型風速預報分歧（預設 8 vs ECMWF 3 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 1.1,
-              "best_gust": null,
-              "ecmwf_mean": 2.9,
-              "ecmwf_gust": 20,
+              "best_mean": 8.5,
+              "best_gust": 10,
+              "ecmwf_mean": 3.1,
+              "ecmwf_gust": 21,
               "range": [
-                1.1,
-                2.9
+                3.1,
+                8.5
               ],
-              "gust_range": null,
-              "divergent": false,
+              "gust_range": [
+                10,
+                21
+              ],
+              "divergent": true,
               "scoring": "conservative",
-              "calm_best": "18:00",
-              "calm_ecmwf": "18:00",
+              "calm_best": "20:00",
+              "calm_ecmwf": "17:00",
               "curve": [
                 {
+                  "t": "17:00",
+                  "best": 9.0,
+                  "ecmwf": 3.3
+                },
+                {
                   "t": "18:00",
-                  "best": 1.1,
+                  "best": 8.0,
+                  "ecmwf": 2.9
+                },
+                {
+                  "t": "19:00",
+                  "best": 6.6,
+                  "ecmwf": 3.0
+                },
+                {
+                  "t": "20:00",
+                  "best": 5.8,
                   "ecmwf": 2.9
                 }
               ]
             },
             "window_hours": [
+              "17:00",
               "18:00"
             ],
             "smoke_assessment": {
@@ -4020,7 +4247,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:08Z",
+                  "retrieval_time": "2026-11-30T20:34:33Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -4045,8 +4272,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:08Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:08Z",
+                  "retrieval_time": "2026-11-30T20:34:33Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:33Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -4079,7 +4306,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:08Z",
+                  "retrieval_time": "2026-11-30T20:34:33Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -4155,7 +4382,7 @@
               "label": "最後直射光",
               "geometric_time": "17:36"
             },
-            "score": 54,
+            "score": 48,
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
@@ -4163,15 +4390,15 @@
               "reason": "煙霧模型覆蓋不足 1/3"
             },
             "confidence": {
-              "level": "低",
-              "cloud_spread": 41,
+              "level": "高",
+              "cloud_spread": 6,
               "models": {
-                "best_match": 59,
+                "best_match": 100,
                 "ecmwf": 94,
                 "gfs": 100
               }
             },
-            "peak_window": "18:00–19:00"
+            "peak_window": "17:00–19:00"
           }
         }
       },
@@ -4189,18 +4416,18 @@
             "event": "sunrise",
             "centre_time": "09:30",
             "components": {
-              "cloud": 28,
-              "wind": 100,
+              "cloud": 13,
+              "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 79,
-              "mid_cloud_pct": 65,
+              "high_cloud_pct": 100,
+              "mid_cloud_pct": 0,
               "low_cloud_pct": 100,
-              "precip_probability_pct": null,
-              "wind_kmh": 3,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "precip_probability_pct": 4,
+              "wind_kmh": 6,
+              "gust_kmh": 8,
+              "visibility_km": 1.7,
               "pm2_5": 0.3,
               "us_aqi": 33.0,
               "horizon_low_pct": 30,
@@ -4211,33 +4438,52 @@
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "低雲偏多，山體與低空色彩可能被遮擋",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "兩模型風速預報分歧（預設 6 vs ECMWF 1 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 2.9,
-              "best_gust": null,
-              "ecmwf_mean": 1.8,
-              "ecmwf_gust": 17,
+              "best_mean": 6.3,
+              "best_gust": 8,
+              "ecmwf_mean": 1.0,
+              "ecmwf_gust": 15,
               "range": [
-                1.8,
-                2.9
+                1.0,
+                6.3
               ],
-              "gust_range": null,
-              "divergent": false,
+              "gust_range": [
+                8,
+                15
+              ],
+              "divergent": true,
               "scoring": "conservative",
-              "calm_best": "12:00",
-              "calm_ecmwf": "12:00",
+              "calm_best": "10:00",
+              "calm_ecmwf": "09:00",
               "curve": [
                 {
+                  "t": "09:00",
+                  "best": 6.9,
+                  "ecmwf": 1.1
+                },
+                {
+                  "t": "10:00",
+                  "best": 5.7,
+                  "ecmwf": 0.8
+                },
+                {
+                  "t": "11:00",
+                  "best": 5.6,
+                  "ecmwf": 1.1
+                },
+                {
                   "t": "12:00",
-                  "best": 2.9,
+                  "best": 7.0,
                   "ecmwf": 1.8
                 }
               ]
             },
             "window_hours": [
-              "12:00"
+              "09:00",
+              "10:00"
             ],
             "smoke_assessment": {
               "shooting_point": {
@@ -4266,7 +4512,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:09Z",
+                  "retrieval_time": "2026-11-30T20:34:34Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -4291,8 +4537,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:09Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:09Z",
+                  "retrieval_time": "2026-11-30T20:34:34Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:34Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -4325,7 +4571,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:09Z",
+                  "retrieval_time": "2026-11-30T20:34:34Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -4401,7 +4647,7 @@
               "label": "首束直射光",
               "geometric_time": "09:30"
             },
-            "score": 64,
+            "score": 53,
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
@@ -4417,24 +4663,24 @@
                 "gfs": 100
               }
             },
-            "peak_window": "09:00–12:00"
+            "peak_window": "10:00–11:00"
           },
           "sunset": {
             "event": "sunset",
             "centre_time": "17:38",
             "components": {
-              "cloud": 6,
+              "cloud": 5,
               "wind": 100,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 19,
-              "mid_cloud_pct": 0,
-              "low_cloud_pct": 77,
-              "precip_probability_pct": null,
-              "wind_kmh": 0,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 100,
+              "mid_cloud_pct": 53,
+              "low_cloud_pct": 38,
+              "precip_probability_pct": 6,
+              "wind_kmh": 5,
+              "gust_kmh": 5,
+              "visibility_km": 15.7,
               "pm2_5": 0.3,
               "us_aqi": 35.0,
               "horizon_low_pct": 100,
@@ -4445,33 +4691,51 @@
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "低雲偏多，山體與低空色彩可能被遮擋",
-              "太陽方向地平線雲量偏高，霞光難以照射雲底",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "太陽方向地平線雲量偏高，霞光難以照射雲底"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 0.4,
-              "best_gust": null,
-              "ecmwf_mean": 1.6,
+              "best_mean": 5.0,
+              "best_gust": 5,
+              "ecmwf_mean": 1.9,
               "ecmwf_gust": 16,
               "range": [
-                0.4,
-                1.6
+                1.9,
+                5.0
               ],
-              "gust_range": null,
+              "gust_range": [
+                5,
+                16
+              ],
               "divergent": false,
               "scoring": "conservative",
-              "calm_best": "18:00",
-              "calm_ecmwf": "18:00",
+              "calm_best": "17:00",
+              "calm_ecmwf": "17:00",
               "curve": [
                 {
+                  "t": "17:00",
+                  "best": 5.4,
+                  "ecmwf": 2.3
+                },
+                {
                   "t": "18:00",
-                  "best": 0.4,
+                  "best": 4.5,
                   "ecmwf": 1.6
+                },
+                {
+                  "t": "19:00",
+                  "best": 3.3,
+                  "ecmwf": 0.8
+                },
+                {
+                  "t": "20:00",
+                  "best": 2.9,
+                  "ecmwf": 0.4
                 }
               ]
             },
             "window_hours": [
+              "17:00",
               "18:00"
             ],
             "smoke_assessment": {
@@ -4501,7 +4765,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:10Z",
+                  "retrieval_time": "2026-11-30T20:34:35Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -4526,8 +4790,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:10Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:10Z",
+                  "retrieval_time": "2026-11-30T20:34:35Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:35Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -4560,7 +4824,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:10Z",
+                  "retrieval_time": "2026-11-30T20:34:35Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -4636,7 +4900,7 @@
               "label": "最後直射光",
               "geometric_time": "17:38"
             },
-            "score": 53,
+            "score": 52,
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
@@ -4645,14 +4909,14 @@
             },
             "confidence": {
               "level": "高",
-              "cloud_spread": 19,
+              "cloud_spread": 0,
               "models": {
-                "best_match": 81,
+                "best_match": 100,
                 "ecmwf": 100,
                 "gfs": 100
               }
             },
-            "peak_window": "17:00–18:00"
+            "peak_window": "17:00–19:00"
           }
         }
       },
@@ -4670,18 +4934,18 @@
             "event": "sunrise",
             "centre_time": "09:27",
             "components": {
-              "cloud": 58,
-              "wind": 100,
+              "cloud": 43,
+              "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 72,
-              "mid_cloud_pct": 30,
-              "low_cloud_pct": 93,
-              "precip_probability_pct": null,
-              "wind_kmh": 2,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 76,
+              "mid_cloud_pct": 0,
+              "low_cloud_pct": 100,
+              "precip_probability_pct": 0,
+              "wind_kmh": 10,
+              "gust_kmh": 12,
+              "visibility_km": 15.8,
               "pm2_5": 0.7,
               "us_aqi": 33.0,
               "horizon_low_pct": 5,
@@ -4692,27 +4956,47 @@
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "低雲偏多，山體與低空色彩可能被遮擋",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "兩模型風速預報分歧（預設 10 vs ECMWF 5 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 2.5,
-              "best_gust": null,
-              "ecmwf_mean": 3.7,
-              "ecmwf_gust": 24,
+              "best_mean": 9.6,
+              "best_gust": 12,
+              "ecmwf_mean": 4.8,
+              "ecmwf_gust": 26,
               "range": [
-                2.5,
-                3.7
+                4.8,
+                9.6
               ],
-              "gust_range": null,
-              "divergent": false,
+              "gust_range": [
+                12,
+                26
+              ],
+              "divergent": true,
               "scoring": "conservative",
               "calm_best": null,
-              "calm_ecmwf": null,
-              "curve": []
+              "calm_ecmwf": "09:00",
+              "curve": [
+                {
+                  "t": "09:00",
+                  "best": 9.4,
+                  "ecmwf": 5.0
+                },
+                {
+                  "t": "10:00",
+                  "best": 9.7,
+                  "ecmwf": 4.6
+                },
+                {
+                  "t": "11:00",
+                  "best": 10.5,
+                  "ecmwf": 4.1
+                }
+              ]
             },
             "window_hours": [
-              "12:00"
+              "09:00",
+              "10:00"
             ],
             "smoke_assessment": {
               "shooting_point": {
@@ -4741,7 +5025,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:11Z",
+                  "retrieval_time": "2026-11-30T20:34:36Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -4766,8 +5050,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:11Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:11Z",
+                  "retrieval_time": "2026-11-30T20:34:36Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:36Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -4800,7 +5084,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:11Z",
+                  "retrieval_time": "2026-11-30T20:34:36Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -4876,7 +5160,7 @@
               "label": "首束直射光",
               "geometric_time": "09:27"
             },
-            "score": 79,
+            "score": 68,
             "label": "可嘗試",
             "condition_cap": {
               "applied": false,
@@ -4887,7 +5171,7 @@
               "level": "高",
               "cloud_spread": 2,
               "models": {
-                "best_match": 98,
+                "best_match": 100,
                 "ecmwf": 98,
                 "gfs": 100
               }
@@ -4898,18 +5182,18 @@
             "event": "sunset",
             "centre_time": "17:36",
             "components": {
-              "cloud": 7,
-              "wind": 100,
+              "cloud": 4,
+              "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 41,
-              "mid_cloud_pct": 0,
-              "low_cloud_pct": 30,
-              "precip_probability_pct": null,
-              "wind_kmh": 1,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 100,
+              "mid_cloud_pct": 100,
+              "low_cloud_pct": 5,
+              "precip_probability_pct": 3,
+              "wind_kmh": 8,
+              "gust_kmh": 10,
+              "visibility_km": 24.1,
               "pm2_5": 0.4,
               "us_aqi": 34.0,
               "horizon_low_pct": 100,
@@ -4919,34 +5203,52 @@
             },
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
-              "低雲偏多，山體與低空色彩可能被遮擋",
               "太陽方向地平線雲量偏高，霞光難以照射雲底",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "兩模型風速預報分歧（預設 8 vs ECMWF 3 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 1.1,
-              "best_gust": null,
-              "ecmwf_mean": 2.9,
-              "ecmwf_gust": 20,
+              "best_mean": 8.5,
+              "best_gust": 10,
+              "ecmwf_mean": 3.1,
+              "ecmwf_gust": 21,
               "range": [
-                1.1,
-                2.9
+                3.1,
+                8.5
               ],
-              "gust_range": null,
-              "divergent": false,
+              "gust_range": [
+                10,
+                21
+              ],
+              "divergent": true,
               "scoring": "conservative",
-              "calm_best": "18:00",
-              "calm_ecmwf": "18:00",
+              "calm_best": "20:00",
+              "calm_ecmwf": "17:00",
               "curve": [
                 {
+                  "t": "17:00",
+                  "best": 9.0,
+                  "ecmwf": 3.3
+                },
+                {
                   "t": "18:00",
-                  "best": 1.1,
+                  "best": 8.0,
+                  "ecmwf": 2.9
+                },
+                {
+                  "t": "19:00",
+                  "best": 6.6,
+                  "ecmwf": 3.0
+                },
+                {
+                  "t": "20:00",
+                  "best": 5.8,
                   "ecmwf": 2.9
                 }
               ]
             },
             "window_hours": [
+              "17:00",
               "18:00"
             ],
             "smoke_assessment": {
@@ -4976,7 +5278,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:12Z",
+                  "retrieval_time": "2026-11-30T20:34:37Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -5001,8 +5303,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:12Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:12Z",
+                  "retrieval_time": "2026-11-30T20:34:37Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:37Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -5035,7 +5337,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:12Z",
+                  "retrieval_time": "2026-11-30T20:34:37Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -5111,7 +5413,7 @@
               "label": "最後直射光",
               "geometric_time": "17:36"
             },
-            "score": 54,
+            "score": 48,
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
@@ -5119,15 +5421,15 @@
               "reason": "煙霧模型覆蓋不足 1/3"
             },
             "confidence": {
-              "level": "低",
-              "cloud_spread": 41,
+              "level": "高",
+              "cloud_spread": 6,
               "models": {
-                "best_match": 59,
+                "best_match": 100,
                 "ecmwf": 94,
                 "gfs": 100
               }
             },
-            "peak_window": "18:00–19:00"
+            "peak_window": "17:00–19:00"
           }
         }
       },
@@ -5143,52 +5445,70 @@
         "events": {
           "sunrise": {
             "event": "sunrise",
-            "centre_time": "09:25",
+            "centre_time": "09:26",
             "components": {
-              "cloud": 42,
+              "cloud": 24,
               "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 82,
-              "mid_cloud_pct": 31,
-              "low_cloud_pct": 77,
-              "precip_probability_pct": null,
-              "wind_kmh": 2,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 100,
+              "mid_cloud_pct": 0,
+              "low_cloud_pct": 96,
+              "precip_probability_pct": 0,
+              "wind_kmh": 10,
+              "gust_kmh": 13,
+              "visibility_km": 21.8,
               "pm2_5": 0.6,
               "us_aqi": 34.0,
               "horizon_low_pct": 0,
               "horizon_mid_pct": 0,
               "horizon_gap": 100,
-              "horizon_azimuth_deg": 125.4
+              "horizon_azimuth_deg": 125.6
             },
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
-              "低雲偏多，山體與低空色彩可能被遮擋",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風",
-              "兩模型風速預報分歧（預設 2 vs ECMWF 6 km/h），風分採較保守值"
+              "低雲偏多，山體與低空色彩可能被遮擋"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 2.5,
-              "best_gust": null,
-              "ecmwf_mean": 6.3,
-              "ecmwf_gust": 31,
+              "best_mean": 9.6,
+              "best_gust": 13,
+              "ecmwf_mean": 8.8,
+              "ecmwf_gust": 36,
               "range": [
-                2.5,
-                6.3
+                8.8,
+                9.6
               ],
-              "gust_range": null,
-              "divergent": true,
+              "gust_range": [
+                13,
+                36
+              ],
+              "divergent": false,
               "scoring": "conservative",
               "calm_best": null,
               "calm_ecmwf": null,
-              "curve": []
+              "curve": [
+                {
+                  "t": "09:00",
+                  "best": 9.4,
+                  "ecmwf": 9.2
+                },
+                {
+                  "t": "10:00",
+                  "best": 9.7,
+                  "ecmwf": 8.5
+                },
+                {
+                  "t": "11:00",
+                  "best": 10.1,
+                  "ecmwf": 7.2
+                }
+              ]
             },
             "window_hours": [
-              "12:00"
+              "09:00",
+              "10:00"
             ],
             "smoke_assessment": {
               "shooting_point": {
@@ -5196,7 +5516,7 @@
                 "lon": -115.3736271
               },
               "window_local": {
-                "start": "2026-12-03T08:10:00-06:00",
+                "start": "2026-12-03T08:11:00-06:00",
                 "end": "2026-12-03T10:40:00-06:00",
                 "timezone": "America/Edmonton"
               },
@@ -5217,7 +5537,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:13Z",
+                  "retrieval_time": "2026-11-30T20:34:38Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -5242,8 +5562,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:13Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:13Z",
+                  "retrieval_time": "2026-11-30T20:34:38Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:38Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -5276,7 +5596,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:13Z",
+                  "retrieval_time": "2026-11-30T20:34:38Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -5346,14 +5666,14 @@
                 "source": "AWS Terrain Tiles / SRTM 1 arc-second"
               },
               "window": {
-                "start": "08:10",
+                "start": "08:11",
                 "end": "10:40"
               },
               "label": "首束直射光",
-              "geometric_time": "09:25"
+              "geometric_time": "09:26"
             },
-            "score": 67,
-            "label": "可嘗試",
+            "score": 58,
+            "label": "條件普通",
             "condition_cap": {
               "applied": false,
               "max_score": 79,
@@ -5363,7 +5683,7 @@
               "level": "高",
               "cloud_spread": 6,
               "models": {
-                "best_match": 97,
+                "best_match": 100,
                 "ecmwf": 94,
                 "gfs": 100
               }
@@ -5374,18 +5694,18 @@
             "event": "sunset",
             "centre_time": "17:36",
             "components": {
-              "cloud": 8,
-              "wind": 100,
+              "cloud": 4,
+              "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 35,
-              "mid_cloud_pct": 4,
-              "low_cloud_pct": 16,
-              "precip_probability_pct": null,
-              "wind_kmh": 1,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 100,
+              "mid_cloud_pct": 100,
+              "low_cloud_pct": 8,
+              "precip_probability_pct": 4,
+              "wind_kmh": 9,
+              "gust_kmh": 13,
+              "visibility_km": 24.1,
               "pm2_5": 0.4,
               "us_aqi": 35.0,
               "horizon_low_pct": 100,
@@ -5394,34 +5714,53 @@
               "horizon_azimuth_deg": 234.2
             },
             "notes": [
-              "雲層高度與低空開口具天空色彩潛力；仍須現場確認雲的位置與厚度",
+              "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "太陽方向地平線雲量偏高，霞光難以照射雲底",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "兩模型風速預報分歧（預設 9 vs ECMWF 6 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 1.1,
-              "best_gust": null,
-              "ecmwf_mean": 5.6,
-              "ecmwf_gust": 28,
+              "best_mean": 8.7,
+              "best_gust": 13,
+              "ecmwf_mean": 5.9,
+              "ecmwf_gust": 29,
               "range": [
-                1.1,
-                5.6
+                5.9,
+                8.7
               ],
-              "gust_range": null,
-              "divergent": false,
+              "gust_range": [
+                13,
+                29
+              ],
+              "divergent": true,
               "scoring": "conservative",
-              "calm_best": "18:00",
+              "calm_best": "20:00",
               "calm_ecmwf": "18:00",
               "curve": [
                 {
+                  "t": "17:00",
+                  "best": 9.1,
+                  "ecmwf": 6.2
+                },
+                {
                   "t": "18:00",
-                  "best": 1.1,
+                  "best": 8.3,
                   "ecmwf": 5.6
+                },
+                {
+                  "t": "19:00",
+                  "best": 6.9,
+                  "ecmwf": 5.2
+                },
+                {
+                  "t": "20:00",
+                  "best": 5.8,
+                  "ecmwf": 5.2
                 }
               ]
             },
             "window_hours": [
+              "17:00",
               "18:00"
             ],
             "smoke_assessment": {
@@ -5451,7 +5790,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:14Z",
+                  "retrieval_time": "2026-11-30T20:34:39Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -5476,8 +5815,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:14Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:14Z",
+                  "retrieval_time": "2026-11-30T20:34:39Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:39Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -5510,7 +5849,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:14Z",
+                  "retrieval_time": "2026-11-30T20:34:39Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -5586,7 +5925,7 @@
               "label": "最後直射光",
               "geometric_time": "17:36"
             },
-            "score": 54,
+            "score": 48,
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
@@ -5594,15 +5933,15 @@
               "reason": "煙霧模型覆蓋不足 1/3"
             },
             "confidence": {
-              "level": "低",
-              "cloud_spread": 52,
+              "level": "高",
+              "cloud_spread": 7,
               "models": {
-                "best_match": 48,
+                "best_match": 100,
                 "ecmwf": 93,
                 "gfs": 100
               }
             },
-            "peak_window": "18:00–19:00"
+            "peak_window": "17:00–19:00"
           }
         }
       },
@@ -5620,18 +5959,18 @@
             "event": "sunrise",
             "centre_time": "09:33",
             "components": {
-              "cloud": 6,
+              "cloud": 1,
               "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 59,
-              "mid_cloud_pct": 80,
+              "high_cloud_pct": 98,
+              "mid_cloud_pct": 74,
               "low_cloud_pct": 100,
-              "precip_probability_pct": null,
-              "wind_kmh": 5,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "precip_probability_pct": 33,
+              "wind_kmh": 4,
+              "gust_kmh": 26,
+              "visibility_km": 0.6,
               "pm2_5": 0.3,
               "us_aqi": 33.0,
               "horizon_low_pct": 96,
@@ -5643,34 +5982,53 @@
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "低雲偏多，山體與低空色彩可能被遮擋",
               "太陽方向地平線雲量偏高，霞光難以照射雲底",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風",
-              "兩模型風速預報分歧（預設 5 vs ECMWF 6 km/h），風分採較保守值"
+              "降水機率偏高，先以安全與能見度為優先",
+              "兩模型風速預報分歧（預設 4 vs ECMWF 7 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 5.4,
-              "best_gust": null,
-              "ecmwf_mean": 6.3,
-              "ecmwf_gust": 28,
+              "best_mean": 3.6,
+              "best_gust": 26,
+              "ecmwf_mean": 6.7,
+              "ecmwf_gust": 29,
               "range": [
-                5.4,
-                6.3
+                3.6,
+                6.7
               ],
-              "gust_range": null,
+              "gust_range": [
+                26,
+                29
+              ],
               "divergent": true,
               "scoring": "conservative",
-              "calm_best": "12:00",
+              "calm_best": "09:00",
               "calm_ecmwf": null,
               "curve": [
                 {
+                  "t": "09:00",
+                  "best": 3.6,
+                  "ecmwf": 6.8
+                },
+                {
+                  "t": "10:00",
+                  "best": 3.6,
+                  "ecmwf": 6.6
+                },
+                {
+                  "t": "11:00",
+                  "best": 4.1,
+                  "ecmwf": 6.4
+                },
+                {
                   "t": "12:00",
-                  "best": 5.4,
+                  "best": 4.4,
                   "ecmwf": 6.3
                 }
               ]
             },
             "window_hours": [
-              "12:00"
+              "09:00",
+              "10:00"
             ],
             "smoke_assessment": {
               "shooting_point": {
@@ -5699,7 +6057,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:15Z",
+                  "retrieval_time": "2026-11-30T20:34:40Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -5724,8 +6082,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:15Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:15Z",
+                  "retrieval_time": "2026-11-30T20:34:40Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:40Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -5758,7 +6116,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:15Z",
+                  "retrieval_time": "2026-11-30T20:34:40Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -5834,7 +6192,7 @@
               "label": "首束直射光",
               "geometric_time": "09:33"
             },
-            "score": 49,
+            "score": 47,
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
@@ -5850,24 +6208,24 @@
                 "gfs": 100
               }
             },
-            "peak_window": "09:00–11:00"
+            "peak_window": "09:00–10:00"
           },
           "sunset": {
             "event": "sunset",
             "centre_time": "17:38",
             "components": {
-              "cloud": 3,
+              "cloud": 4,
               "wind": 100,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 0,
-              "mid_cloud_pct": 0,
+              "high_cloud_pct": 11,
+              "mid_cloud_pct": 12,
               "low_cloud_pct": 100,
-              "precip_probability_pct": null,
-              "wind_kmh": 1,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "precip_probability_pct": 21,
+              "wind_kmh": 2,
+              "gust_kmh": 21,
+              "visibility_km": 5.1,
               "pm2_5": 0.3,
               "us_aqi": 35.0,
               "horizon_low_pct": 100,
@@ -5876,35 +6234,53 @@
               "horizon_azimuth_deg": 233.7
             },
             "notes": [
-              "高／中雲極少：天空可乾淨，但火燒雲機會低",
+              "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "低雲偏多，山體與低空色彩可能被遮擋",
-              "太陽方向地平線雲量偏高，霞光難以照射雲底",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "太陽方向地平線雲量偏高，霞光難以照射雲底"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 1.4,
-              "best_gust": null,
-              "ecmwf_mean": 3.5,
+              "best_mean": 1.9,
+              "best_gust": 21,
+              "ecmwf_mean": 3.9,
               "ecmwf_gust": 22,
               "range": [
-                1.4,
-                3.5
+                1.9,
+                3.9
               ],
-              "gust_range": null,
+              "gust_range": [
+                21,
+                22
+              ],
               "divergent": false,
               "scoring": "conservative",
-              "calm_best": "18:00",
-              "calm_ecmwf": "18:00",
+              "calm_best": "17:00",
+              "calm_ecmwf": "17:00",
               "curve": [
                 {
+                  "t": "17:00",
+                  "best": 2.5,
+                  "ecmwf": 4.2
+                },
+                {
                   "t": "18:00",
-                  "best": 1.4,
+                  "best": 1.3,
                   "ecmwf": 3.5
+                },
+                {
+                  "t": "19:00",
+                  "best": 1.2,
+                  "ecmwf": 3.3
+                },
+                {
+                  "t": "20:00",
+                  "best": 1.9,
+                  "ecmwf": 3.6
                 }
               ]
             },
             "window_hours": [
+              "17:00",
               "18:00"
             ],
             "smoke_assessment": {
@@ -5934,7 +6310,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:16Z",
+                  "retrieval_time": "2026-11-30T20:34:41Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -5959,8 +6335,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:16Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:16Z",
+                  "retrieval_time": "2026-11-30T20:34:41Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:41Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -5993,7 +6369,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:16Z",
+                  "retrieval_time": "2026-11-30T20:34:41Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -6085,7 +6461,7 @@
                 "gfs": 100
               }
             },
-            "peak_window": "18:00–19:00"
+            "peak_window": "17:00–19:00"
           }
         }
       },
@@ -6103,18 +6479,18 @@
             "event": "sunrise",
             "centre_time": "09:27",
             "components": {
-              "cloud": 58,
-              "wind": 100,
+              "cloud": 43,
+              "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 72,
-              "mid_cloud_pct": 30,
-              "low_cloud_pct": 93,
-              "precip_probability_pct": null,
-              "wind_kmh": 2,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 76,
+              "mid_cloud_pct": 0,
+              "low_cloud_pct": 100,
+              "precip_probability_pct": 0,
+              "wind_kmh": 10,
+              "gust_kmh": 12,
+              "visibility_km": 15.8,
               "pm2_5": 0.7,
               "us_aqi": 33.0,
               "horizon_low_pct": 5,
@@ -6125,27 +6501,47 @@
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "低雲偏多，山體與低空色彩可能被遮擋",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "兩模型風速預報分歧（預設 10 vs ECMWF 5 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 2.5,
-              "best_gust": null,
-              "ecmwf_mean": 3.7,
-              "ecmwf_gust": 24,
+              "best_mean": 9.6,
+              "best_gust": 12,
+              "ecmwf_mean": 4.8,
+              "ecmwf_gust": 26,
               "range": [
-                2.5,
-                3.7
+                4.8,
+                9.6
               ],
-              "gust_range": null,
-              "divergent": false,
+              "gust_range": [
+                12,
+                26
+              ],
+              "divergent": true,
               "scoring": "conservative",
               "calm_best": null,
-              "calm_ecmwf": null,
-              "curve": []
+              "calm_ecmwf": "09:00",
+              "curve": [
+                {
+                  "t": "09:00",
+                  "best": 9.4,
+                  "ecmwf": 5.0
+                },
+                {
+                  "t": "10:00",
+                  "best": 9.7,
+                  "ecmwf": 4.6
+                },
+                {
+                  "t": "11:00",
+                  "best": 10.5,
+                  "ecmwf": 4.1
+                }
+              ]
             },
             "window_hours": [
-              "12:00"
+              "09:00",
+              "10:00"
             ],
             "smoke_assessment": {
               "shooting_point": {
@@ -6174,7 +6570,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:17Z",
+                  "retrieval_time": "2026-11-30T20:34:42Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -6199,8 +6595,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:17Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:17Z",
+                  "retrieval_time": "2026-11-30T20:34:42Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:42Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -6233,7 +6629,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:17Z",
+                  "retrieval_time": "2026-11-30T20:34:42Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -6309,7 +6705,7 @@
               "label": "首束直射光",
               "geometric_time": "09:27"
             },
-            "score": 79,
+            "score": 68,
             "label": "可嘗試",
             "condition_cap": {
               "applied": false,
@@ -6320,29 +6716,29 @@
               "level": "高",
               "cloud_spread": 2,
               "models": {
-                "best_match": 98,
+                "best_match": 100,
                 "ecmwf": 98,
                 "gfs": 100
               }
             },
-            "peak_window": "09:00–11:00"
+            "peak_window": "10:00–10:00"
           },
           "sunset": {
             "event": "sunset",
             "centre_time": "17:36",
             "components": {
-              "cloud": 7,
-              "wind": 100,
+              "cloud": 4,
+              "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 41,
-              "mid_cloud_pct": 0,
-              "low_cloud_pct": 30,
-              "precip_probability_pct": null,
-              "wind_kmh": 1,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 100,
+              "mid_cloud_pct": 100,
+              "low_cloud_pct": 5,
+              "precip_probability_pct": 3,
+              "wind_kmh": 8,
+              "gust_kmh": 10,
+              "visibility_km": 24.1,
               "pm2_5": 0.4,
               "us_aqi": 34.0,
               "horizon_low_pct": 100,
@@ -6352,34 +6748,52 @@
             },
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
-              "低雲偏多，山體與低空色彩可能被遮擋",
               "太陽方向地平線雲量偏高，霞光難以照射雲底",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "兩模型風速預報分歧（預設 8 vs ECMWF 3 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 1.1,
-              "best_gust": null,
-              "ecmwf_mean": 2.9,
-              "ecmwf_gust": 20,
+              "best_mean": 8.5,
+              "best_gust": 10,
+              "ecmwf_mean": 3.1,
+              "ecmwf_gust": 21,
               "range": [
-                1.1,
-                2.9
+                3.1,
+                8.5
               ],
-              "gust_range": null,
-              "divergent": false,
+              "gust_range": [
+                10,
+                21
+              ],
+              "divergent": true,
               "scoring": "conservative",
-              "calm_best": "18:00",
-              "calm_ecmwf": "18:00",
+              "calm_best": "20:00",
+              "calm_ecmwf": "17:00",
               "curve": [
                 {
+                  "t": "17:00",
+                  "best": 9.0,
+                  "ecmwf": 3.3
+                },
+                {
                   "t": "18:00",
-                  "best": 1.1,
+                  "best": 8.0,
+                  "ecmwf": 2.9
+                },
+                {
+                  "t": "19:00",
+                  "best": 6.6,
+                  "ecmwf": 3.0
+                },
+                {
+                  "t": "20:00",
+                  "best": 5.8,
                   "ecmwf": 2.9
                 }
               ]
             },
             "window_hours": [
+              "17:00",
               "18:00"
             ],
             "smoke_assessment": {
@@ -6409,7 +6823,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:18Z",
+                  "retrieval_time": "2026-11-30T20:34:43Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -6434,8 +6848,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:18Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:18Z",
+                  "retrieval_time": "2026-11-30T20:34:43Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:43Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -6468,7 +6882,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:18Z",
+                  "retrieval_time": "2026-11-30T20:34:43Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -6544,7 +6958,7 @@
               "label": "最後直射光",
               "geometric_time": "17:36"
             },
-            "score": 54,
+            "score": 48,
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
@@ -6552,15 +6966,15 @@
               "reason": "煙霧模型覆蓋不足 1/3"
             },
             "confidence": {
-              "level": "低",
-              "cloud_spread": 41,
+              "level": "高",
+              "cloud_spread": 6,
               "models": {
-                "best_match": 59,
+                "best_match": 100,
                 "ecmwf": 94,
                 "gfs": 100
               }
             },
-            "peak_window": "18:00–19:00"
+            "peak_window": "17:00–19:00"
           }
         }
       },
@@ -6578,18 +6992,18 @@
             "event": "sunrise",
             "centre_time": "09:27",
             "components": {
-              "cloud": 58,
-              "wind": 100,
+              "cloud": 43,
+              "wind": 58,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 72,
-              "mid_cloud_pct": 30,
-              "low_cloud_pct": 93,
-              "precip_probability_pct": null,
-              "wind_kmh": 2,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 76,
+              "mid_cloud_pct": 0,
+              "low_cloud_pct": 100,
+              "precip_probability_pct": 0,
+              "wind_kmh": 12,
+              "gust_kmh": 12,
+              "visibility_km": 15.8,
               "pm2_5": 0.7,
               "us_aqi": 33.0,
               "horizon_low_pct": 5,
@@ -6600,27 +7014,48 @@
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "低雲偏多，山體與低空色彩可能被遮擋",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "風速偏高，倒影成功率下降",
+              "兩模型風速預報分歧（預設 12 vs ECMWF 5 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 2.5,
-              "best_gust": null,
-              "ecmwf_mean": 3.7,
-              "ecmwf_gust": 24,
+              "best_mean": 11.6,
+              "best_gust": 12,
+              "ecmwf_mean": 4.8,
+              "ecmwf_gust": 26,
               "range": [
-                2.5,
-                3.7
+                4.8,
+                11.6
               ],
-              "gust_range": null,
-              "divergent": false,
+              "gust_range": [
+                12,
+                26
+              ],
+              "divergent": true,
               "scoring": "conservative",
               "calm_best": null,
-              "calm_ecmwf": null,
-              "curve": []
+              "calm_ecmwf": "09:00",
+              "curve": [
+                {
+                  "t": "09:00",
+                  "best": 11.2,
+                  "ecmwf": 5.0
+                },
+                {
+                  "t": "10:00",
+                  "best": 11.9,
+                  "ecmwf": 4.6
+                },
+                {
+                  "t": "11:00",
+                  "best": 12.8,
+                  "ecmwf": 4.1
+                }
+              ]
             },
             "window_hours": [
-              "12:00"
+              "09:00",
+              "10:00"
             ],
             "smoke_assessment": {
               "shooting_point": {
@@ -6649,7 +7084,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:19Z",
+                  "retrieval_time": "2026-11-30T20:34:44Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -6674,8 +7109,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:19Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:19Z",
+                  "retrieval_time": "2026-11-30T20:34:44Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:44Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -6708,7 +7143,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:19Z",
+                  "retrieval_time": "2026-11-30T20:34:44Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -6784,8 +7219,8 @@
               "label": "首束直射光",
               "geometric_time": "09:27"
             },
-            "score": 79,
-            "label": "可嘗試",
+            "score": 63,
+            "label": "條件普通",
             "condition_cap": {
               "applied": false,
               "max_score": 79,
@@ -6795,7 +7230,7 @@
               "level": "高",
               "cloud_spread": 2,
               "models": {
-                "best_match": 98,
+                "best_match": 100,
                 "ecmwf": 98,
                 "gfs": 100
               }
@@ -6806,18 +7241,18 @@
             "event": "sunset",
             "centre_time": "17:36",
             "components": {
-              "cloud": 7,
-              "wind": 100,
+              "cloud": 4,
+              "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 41,
-              "mid_cloud_pct": 0,
-              "low_cloud_pct": 30,
-              "precip_probability_pct": null,
-              "wind_kmh": 1,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 100,
+              "mid_cloud_pct": 100,
+              "low_cloud_pct": 5,
+              "precip_probability_pct": 3,
+              "wind_kmh": 10,
+              "gust_kmh": 10,
+              "visibility_km": 24.1,
               "pm2_5": 0.4,
               "us_aqi": 34.0,
               "horizon_low_pct": 100,
@@ -6827,34 +7262,52 @@
             },
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
-              "低雲偏多，山體與低空色彩可能被遮擋",
               "太陽方向地平線雲量偏高，霞光難以照射雲底",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "兩模型風速預報分歧（預設 10 vs ECMWF 3 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 1.1,
-              "best_gust": null,
-              "ecmwf_mean": 2.9,
-              "ecmwf_gust": 20,
+              "best_mean": 9.8,
+              "best_gust": 10,
+              "ecmwf_mean": 3.1,
+              "ecmwf_gust": 21,
               "range": [
-                1.1,
-                2.9
+                3.1,
+                9.8
               ],
-              "gust_range": null,
-              "divergent": false,
+              "gust_range": [
+                10,
+                21
+              ],
+              "divergent": true,
               "scoring": "conservative",
-              "calm_best": "18:00",
-              "calm_ecmwf": "18:00",
+              "calm_best": null,
+              "calm_ecmwf": "17:00",
               "curve": [
                 {
+                  "t": "17:00",
+                  "best": 10.4,
+                  "ecmwf": 3.3
+                },
+                {
                   "t": "18:00",
-                  "best": 1.1,
+                  "best": 9.1,
+                  "ecmwf": 2.9
+                },
+                {
+                  "t": "19:00",
+                  "best": 7.2,
+                  "ecmwf": 3.0
+                },
+                {
+                  "t": "20:00",
+                  "best": 6.5,
                   "ecmwf": 2.9
                 }
               ]
             },
             "window_hours": [
+              "17:00",
               "18:00"
             ],
             "smoke_assessment": {
@@ -6884,7 +7337,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:20Z",
+                  "retrieval_time": "2026-11-30T20:34:45Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -6909,8 +7362,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:20Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:20Z",
+                  "retrieval_time": "2026-11-30T20:34:45Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:45Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -6943,7 +7396,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:20Z",
+                  "retrieval_time": "2026-11-30T20:34:45Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -7019,7 +7472,7 @@
               "label": "最後直射光",
               "geometric_time": "17:36"
             },
-            "score": 54,
+            "score": 48,
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
@@ -7027,15 +7480,15 @@
               "reason": "煙霧模型覆蓋不足 1/3"
             },
             "confidence": {
-              "level": "低",
-              "cloud_spread": 41,
+              "level": "高",
+              "cloud_spread": 6,
               "models": {
-                "best_match": 59,
+                "best_match": 100,
                 "ecmwf": 94,
                 "gfs": 100
               }
             },
-            "peak_window": "18:00–19:00"
+            "peak_window": "17:00–19:00"
           }
         }
       },
@@ -7053,18 +7506,18 @@
             "event": "sunrise",
             "centre_time": "09:25",
             "components": {
-              "cloud": 42,
+              "cloud": 24,
               "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 82,
-              "mid_cloud_pct": 31,
-              "low_cloud_pct": 77,
-              "precip_probability_pct": null,
-              "wind_kmh": 2,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 100,
+              "mid_cloud_pct": 0,
+              "low_cloud_pct": 96,
+              "precip_probability_pct": 0,
+              "wind_kmh": 10,
+              "gust_kmh": 13,
+              "visibility_km": 13.2,
               "pm2_5": 0.6,
               "us_aqi": 34.0,
               "horizon_low_pct": 0,
@@ -7074,29 +7527,47 @@
             },
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
-              "低雲偏多，山體與低空色彩可能被遮擋",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風",
-              "兩模型風速預報分歧（預設 2 vs ECMWF 7 km/h），風分採較保守值"
+              "低雲偏多，山體與低空色彩可能被遮擋"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 2.5,
-              "best_gust": null,
-              "ecmwf_mean": 7.0,
-              "ecmwf_gust": 28,
+              "best_mean": 9.6,
+              "best_gust": 13,
+              "ecmwf_mean": 6.6,
+              "ecmwf_gust": 26,
               "range": [
-                2.5,
-                7.0
+                6.6,
+                9.6
               ],
-              "gust_range": null,
-              "divergent": true,
+              "gust_range": [
+                13,
+                26
+              ],
+              "divergent": false,
               "scoring": "conservative",
               "calm_best": null,
               "calm_ecmwf": null,
-              "curve": []
+              "curve": [
+                {
+                  "t": "09:00",
+                  "best": 9.4,
+                  "ecmwf": 6.6
+                },
+                {
+                  "t": "10:00",
+                  "best": 9.7,
+                  "ecmwf": 6.6
+                },
+                {
+                  "t": "11:00",
+                  "best": 10.1,
+                  "ecmwf": 6.7
+                }
+              ]
             },
             "window_hours": [
-              "12:00"
+              "09:00",
+              "10:00"
             ],
             "smoke_assessment": {
               "shooting_point": {
@@ -7125,7 +7596,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:21Z",
+                  "retrieval_time": "2026-11-30T20:34:46Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -7150,8 +7621,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:21Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:21Z",
+                  "retrieval_time": "2026-11-30T20:34:46Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:46Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -7184,7 +7655,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:21Z",
+                  "retrieval_time": "2026-11-30T20:34:46Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -7260,8 +7731,8 @@
               "label": "首束直射光",
               "geometric_time": "09:25"
             },
-            "score": 67,
-            "label": "可嘗試",
+            "score": 58,
+            "label": "條件普通",
             "condition_cap": {
               "applied": false,
               "max_score": 79,
@@ -7269,9 +7740,9 @@
             },
             "confidence": {
               "level": "高",
-              "cloud_spread": 3,
+              "cloud_spread": 2,
               "models": {
-                "best_match": 97,
+                "best_match": 100,
                 "ecmwf": 98,
                 "gfs": 100
               }
@@ -7282,18 +7753,18 @@
             "event": "sunset",
             "centre_time": "17:36",
             "components": {
-              "cloud": 8,
-              "wind": 100,
+              "cloud": 4,
+              "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 35,
-              "mid_cloud_pct": 4,
-              "low_cloud_pct": 16,
-              "precip_probability_pct": null,
-              "wind_kmh": 1,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 100,
+              "mid_cloud_pct": 100,
+              "low_cloud_pct": 8,
+              "precip_probability_pct": 4,
+              "wind_kmh": 9,
+              "gust_kmh": 9,
+              "visibility_km": 20.9,
               "pm2_5": 0.4,
               "us_aqi": 35.0,
               "horizon_low_pct": 100,
@@ -7302,34 +7773,53 @@
               "horizon_azimuth_deg": 234.2
             },
             "notes": [
-              "雲層高度與低空開口具天空色彩潛力；仍須現場確認雲的位置與厚度",
+              "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "太陽方向地平線雲量偏高，霞光難以照射雲底",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "兩模型風速預報分歧（預設 9 vs ECMWF 5 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 1.1,
-              "best_gust": null,
-              "ecmwf_mean": 5.1,
-              "ecmwf_gust": 21,
+              "best_mean": 8.7,
+              "best_gust": 9,
+              "ecmwf_mean": 5.3,
+              "ecmwf_gust": 22,
               "range": [
-                1.1,
-                5.1
+                5.3,
+                8.7
               ],
-              "gust_range": null,
-              "divergent": false,
+              "gust_range": [
+                9,
+                22
+              ],
+              "divergent": true,
               "scoring": "conservative",
-              "calm_best": "18:00",
-              "calm_ecmwf": "18:00",
+              "calm_best": "20:00",
+              "calm_ecmwf": "17:00",
               "curve": [
                 {
+                  "t": "17:00",
+                  "best": 9.1,
+                  "ecmwf": 5.6
+                },
+                {
                   "t": "18:00",
-                  "best": 1.1,
+                  "best": 8.3,
                   "ecmwf": 5.1
+                },
+                {
+                  "t": "19:00",
+                  "best": 6.9,
+                  "ecmwf": 5.4
+                },
+                {
+                  "t": "20:00",
+                  "best": 5.8,
+                  "ecmwf": 5.6
                 }
               ]
             },
             "window_hours": [
+              "17:00",
               "18:00"
             ],
             "smoke_assessment": {
@@ -7359,7 +7849,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:22Z",
+                  "retrieval_time": "2026-11-30T20:34:47Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -7384,8 +7874,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:22Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:22Z",
+                  "retrieval_time": "2026-11-30T20:34:47Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:47Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -7418,7 +7908,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:22Z",
+                  "retrieval_time": "2026-11-30T20:34:47Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -7494,7 +7984,7 @@
               "label": "最後直射光",
               "geometric_time": "17:36"
             },
-            "score": 54,
+            "score": 48,
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
@@ -7502,15 +7992,15 @@
               "reason": "煙霧模型覆蓋不足 1/3"
             },
             "confidence": {
-              "level": "低",
-              "cloud_spread": 52,
+              "level": "高",
+              "cloud_spread": 4,
               "models": {
-                "best_match": 48,
+                "best_match": 100,
                 "ecmwf": 96,
                 "gfs": 100
               }
             },
-            "peak_window": "18:00–19:00"
+            "peak_window": "17:00–18:00"
           }
         }
       },
@@ -7528,18 +8018,18 @@
             "event": "sunrise",
             "centre_time": "09:22",
             "components": {
-              "cloud": 32,
-              "wind": 100,
+              "cloud": 13,
+              "wind": 58,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 73,
-              "mid_cloud_pct": 25,
-              "low_cloud_pct": 91,
-              "precip_probability_pct": null,
-              "wind_kmh": 5,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 97,
+              "mid_cloud_pct": 0,
+              "low_cloud_pct": 100,
+              "precip_probability_pct": 1,
+              "wind_kmh": 10,
+              "gust_kmh": 13,
+              "visibility_km": 9.8,
               "pm2_5": 0.2,
               "us_aqi": 36.0,
               "horizon_low_pct": 5,
@@ -7550,27 +8040,48 @@
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "低雲偏多，山體與低空色彩可能被遮擋",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "風速偏高，倒影成功率下降",
+              "兩模型風速預報分歧（預設 10 vs ECMWF 5 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 4.7,
-              "best_gust": null,
-              "ecmwf_mean": 6.0,
-              "ecmwf_gust": 22,
+              "best_mean": 10.2,
+              "best_gust": 13,
+              "ecmwf_mean": 5.2,
+              "ecmwf_gust": 21,
               "range": [
-                4.7,
-                6.0
+                5.2,
+                10.2
               ],
-              "gust_range": null,
-              "divergent": false,
+              "gust_range": [
+                13,
+                21
+              ],
+              "divergent": true,
               "scoring": "conservative",
               "calm_best": null,
-              "calm_ecmwf": null,
-              "curve": []
+              "calm_ecmwf": "09:00",
+              "curve": [
+                {
+                  "t": "09:00",
+                  "best": 10.6,
+                  "ecmwf": 5.0
+                },
+                {
+                  "t": "10:00",
+                  "best": 9.8,
+                  "ecmwf": 5.5
+                },
+                {
+                  "t": "11:00",
+                  "best": 10.0,
+                  "ecmwf": 5.8
+                }
+              ]
             },
             "window_hours": [
-              "12:00"
+              "09:00",
+              "10:00"
             ],
             "smoke_assessment": {
               "shooting_point": {
@@ -7599,7 +8110,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:23Z",
+                  "retrieval_time": "2026-11-30T20:34:48Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -7624,8 +8135,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:23Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:23Z",
+                  "retrieval_time": "2026-11-30T20:34:48Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:48Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -7658,7 +8169,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:23Z",
+                  "retrieval_time": "2026-11-30T20:34:48Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -7734,8 +8245,8 @@
               "label": "首束直射光",
               "geometric_time": "09:22"
             },
-            "score": 66,
-            "label": "可嘗試",
+            "score": 48,
+            "label": "條件普通",
             "condition_cap": {
               "applied": false,
               "max_score": 79,
@@ -7745,29 +8256,29 @@
               "level": "高",
               "cloud_spread": 4,
               "models": {
-                "best_match": 98,
+                "best_match": 100,
                 "ecmwf": 96,
                 "gfs": 100
               }
             },
-            "peak_window": "09:00–12:00"
+            "peak_window": "10:00–11:00"
           },
           "sunset": {
             "event": "sunset",
             "centre_time": "17:37",
             "components": {
-              "cloud": 7,
-              "wind": 100,
+              "cloud": 4,
+              "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 48,
-              "mid_cloud_pct": 7,
-              "low_cloud_pct": 62,
-              "precip_probability_pct": null,
-              "wind_kmh": 2,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 100,
+              "mid_cloud_pct": 100,
+              "low_cloud_pct": 5,
+              "precip_probability_pct": 5,
+              "wind_kmh": 9,
+              "gust_kmh": 9,
+              "visibility_km": 19.2,
               "pm2_5": 0.2,
               "us_aqi": 37.0,
               "horizon_low_pct": 62,
@@ -7777,34 +8288,52 @@
             },
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
-              "低雲偏多，山體與低空色彩可能被遮擋",
               "太陽方向地平線雲量偏高，霞光難以照射雲底",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "兩模型風速預報分歧（預設 9 vs ECMWF 4 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 2.5,
-              "best_gust": null,
-              "ecmwf_mean": 3.8,
+              "best_mean": 9.1,
+              "best_gust": 9,
+              "ecmwf_mean": 4.0,
               "ecmwf_gust": 17,
               "range": [
-                2.5,
-                3.8
+                4.0,
+                9.1
               ],
-              "gust_range": null,
-              "divergent": false,
+              "gust_range": [
+                9,
+                17
+              ],
+              "divergent": true,
               "scoring": "conservative",
-              "calm_best": "18:00",
-              "calm_ecmwf": "18:00",
+              "calm_best": "20:00",
+              "calm_ecmwf": "17:00",
               "curve": [
                 {
+                  "t": "17:00",
+                  "best": 10.0,
+                  "ecmwf": 4.2
+                },
+                {
                   "t": "18:00",
-                  "best": 2.5,
+                  "best": 8.2,
                   "ecmwf": 3.8
+                },
+                {
+                  "t": "19:00",
+                  "best": 6.3,
+                  "ecmwf": 3.7
+                },
+                {
+                  "t": "20:00",
+                  "best": 5.5,
+                  "ecmwf": 3.3
                 }
               ]
             },
             "window_hours": [
+              "17:00",
               "18:00"
             ],
             "smoke_assessment": {
@@ -7834,7 +8363,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:24Z",
+                  "retrieval_time": "2026-11-30T20:34:49Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -7859,8 +8388,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:24Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:24Z",
+                  "retrieval_time": "2026-11-30T20:34:49Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:49Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -7893,7 +8422,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:24Z",
+                  "retrieval_time": "2026-11-30T20:34:49Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -7969,7 +8498,7 @@
               "label": "最後直射光",
               "geometric_time": "17:37"
             },
-            "score": 54,
+            "score": 48,
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
@@ -7978,14 +8507,14 @@
             },
             "confidence": {
               "level": "高",
-              "cloud_spread": 19,
+              "cloud_spread": 8,
               "models": {
-                "best_match": 81,
+                "best_match": 100,
                 "ecmwf": 92,
                 "gfs": 100
               }
             },
-            "peak_window": "18:00–19:00"
+            "peak_window": "17:00–18:00"
           }
         }
       },
@@ -8001,59 +8530,78 @@
         "events": {
           "sunrise": {
             "event": "sunrise",
-            "centre_time": "09:32",
+            "centre_time": "09:33",
             "components": {
-              "cloud": 6,
+              "cloud": 1,
               "wind": 82,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 54,
-              "mid_cloud_pct": 72,
+              "high_cloud_pct": 98,
+              "mid_cloud_pct": 74,
               "low_cloud_pct": 100,
-              "precip_probability_pct": null,
-              "wind_kmh": 5,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "precip_probability_pct": 33,
+              "wind_kmh": 4,
+              "gust_kmh": 26,
+              "visibility_km": 0.6,
               "pm2_5": 0.3,
               "us_aqi": 33.0,
               "horizon_low_pct": 96,
               "horizon_mid_pct": 0,
               "horizon_gap": 10,
-              "horizon_azimuth_deg": 126.0
+              "horizon_azimuth_deg": 126.2
             },
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "低雲偏多，山體與低空色彩可能被遮擋",
               "太陽方向地平線雲量偏高，霞光難以照射雲底",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風",
-              "兩模型風速預報分歧（預設 5 vs ECMWF 6 km/h），風分採較保守值"
+              "降水機率偏高，先以安全與能見度為優先",
+              "兩模型風速預報分歧（預設 4 vs ECMWF 7 km/h），風分採較保守值"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 5.4,
-              "best_gust": null,
-              "ecmwf_mean": 6.3,
-              "ecmwf_gust": 28,
+              "best_mean": 3.6,
+              "best_gust": 26,
+              "ecmwf_mean": 6.7,
+              "ecmwf_gust": 29,
               "range": [
-                5.4,
-                6.3
+                3.6,
+                6.7
               ],
-              "gust_range": null,
+              "gust_range": [
+                26,
+                29
+              ],
               "divergent": true,
               "scoring": "conservative",
-              "calm_best": "12:00",
+              "calm_best": "09:00",
               "calm_ecmwf": null,
               "curve": [
                 {
+                  "t": "09:00",
+                  "best": 3.6,
+                  "ecmwf": 6.8
+                },
+                {
+                  "t": "10:00",
+                  "best": 3.6,
+                  "ecmwf": 6.6
+                },
+                {
+                  "t": "11:00",
+                  "best": 4.1,
+                  "ecmwf": 6.4
+                },
+                {
                   "t": "12:00",
-                  "best": 5.4,
+                  "best": 4.4,
                   "ecmwf": 6.3
                 }
               ]
             },
             "window_hours": [
-              "12:00"
+              "09:00",
+              "10:00"
             ],
             "smoke_assessment": {
               "shooting_point": {
@@ -8061,7 +8609,7 @@
                 "lon": -116.449885
               },
               "window_local": {
-                "start": "2026-12-03T08:17:00-06:00",
+                "start": "2026-12-03T08:18:00-06:00",
                 "end": "2026-12-03T11:08:00-06:00",
                 "timezone": "America/Edmonton"
               },
@@ -8082,7 +8630,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:25Z",
+                  "retrieval_time": "2026-11-30T20:34:50Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -8107,8 +8655,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:25Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:25Z",
+                  "retrieval_time": "2026-11-30T20:34:50Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:50Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -8141,7 +8689,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:25Z",
+                  "retrieval_time": "2026-11-30T20:34:50Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -8211,13 +8759,13 @@
                 "source": "AWS Terrain Tiles / SRTM 1 arc-second"
               },
               "window": {
-                "start": "08:17",
+                "start": "08:18",
                 "end": "11:08"
               },
               "label": "首束直射光",
-              "geometric_time": "09:32"
+              "geometric_time": "09:33"
             },
-            "score": 49,
+            "score": 47,
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
@@ -8233,24 +8781,24 @@
                 "gfs": 100
               }
             },
-            "peak_window": "09:00–11:00"
+            "peak_window": "09:00–10:00"
           },
           "sunset": {
             "event": "sunset",
             "centre_time": "17:38",
             "components": {
-              "cloud": 3,
+              "cloud": 4,
               "wind": 100,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 1,
-              "mid_cloud_pct": 0,
+              "high_cloud_pct": 11,
+              "mid_cloud_pct": 12,
               "low_cloud_pct": 100,
-              "precip_probability_pct": null,
-              "wind_kmh": 4,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "precip_probability_pct": 21,
+              "wind_kmh": 2,
+              "gust_kmh": 21,
+              "visibility_km": 5.1,
               "pm2_5": 0.3,
               "us_aqi": 35.0,
               "horizon_low_pct": 100,
@@ -8259,35 +8807,53 @@
               "horizon_azimuth_deg": 233.7
             },
             "notes": [
-              "高／中雲極少：天空可乾淨，但火燒雲機會低",
+              "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "低雲偏多，山體與低空色彩可能被遮擋",
-              "太陽方向地平線雲量偏高，霞光難以照射雲底",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風"
+              "太陽方向地平線雲量偏高，霞光難以照射雲底"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 3.6,
-              "best_gust": null,
-              "ecmwf_mean": 3.5,
+              "best_mean": 1.9,
+              "best_gust": 21,
+              "ecmwf_mean": 3.9,
               "ecmwf_gust": 22,
               "range": [
-                3.5,
-                3.6
+                1.9,
+                3.9
               ],
-              "gust_range": null,
+              "gust_range": [
+                21,
+                22
+              ],
               "divergent": false,
               "scoring": "conservative",
-              "calm_best": "18:00",
-              "calm_ecmwf": "18:00",
+              "calm_best": "17:00",
+              "calm_ecmwf": "17:00",
               "curve": [
                 {
+                  "t": "17:00",
+                  "best": 2.5,
+                  "ecmwf": 4.2
+                },
+                {
                   "t": "18:00",
-                  "best": 3.6,
+                  "best": 1.3,
                   "ecmwf": 3.5
+                },
+                {
+                  "t": "19:00",
+                  "best": 1.2,
+                  "ecmwf": 3.3
+                },
+                {
+                  "t": "20:00",
+                  "best": 1.9,
+                  "ecmwf": 3.6
                 }
               ]
             },
             "window_hours": [
+              "17:00",
               "18:00"
             ],
             "smoke_assessment": {
@@ -8317,7 +8883,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:26Z",
+                  "retrieval_time": "2026-11-30T20:34:51Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -8342,8 +8908,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:26Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:26Z",
+                  "retrieval_time": "2026-11-30T20:34:51Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:51Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -8376,7 +8942,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:26Z",
+                  "retrieval_time": "2026-11-30T20:34:51Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -8468,7 +9034,7 @@
                 "gfs": 100
               }
             },
-            "peak_window": "18:00–19:00"
+            "peak_window": "17:00–19:00"
           }
         }
       },
@@ -8508,18 +9074,18 @@
             "event": "sunrise",
             "centre_time": "09:24",
             "components": {
-              "cloud": 54,
-              "wind": 32,
+              "cloud": 46,
+              "wind": 58,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 86,
-              "mid_cloud_pct": 30,
-              "low_cloud_pct": 30,
-              "precip_probability_pct": null,
-              "wind_kmh": 13,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 100,
+              "mid_cloud_pct": 0,
+              "low_cloud_pct": 5,
+              "precip_probability_pct": 0,
+              "wind_kmh": 15,
+              "gust_kmh": 23,
+              "visibility_km": 24.1,
               "pm2_5": 0.2,
               "us_aqi": 36.0,
               "horizon_low_pct": 0,
@@ -8529,30 +9095,47 @@
             },
             "notes": [
               "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
-              "低雲偏多，山體與低空色彩可能被遮擋",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風",
-              "風速偏高，倒影成功率下降",
-              "兩模型風速預報分歧（預設 13 vs ECMWF 15 km/h），風分採較保守值"
+              "風速偏高，倒影成功率下降"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 13.0,
-              "best_gust": null,
-              "ecmwf_mean": 15.4,
-              "ecmwf_gust": 42,
+              "best_mean": 14.6,
+              "best_gust": 23,
+              "ecmwf_mean": 14.4,
+              "ecmwf_gust": 43,
               "range": [
-                13.0,
-                15.4
+                14.4,
+                14.6
               ],
-              "gust_range": null,
-              "divergent": true,
+              "gust_range": [
+                23,
+                43
+              ],
+              "divergent": false,
               "scoring": "conservative",
               "calm_best": null,
               "calm_ecmwf": null,
-              "curve": []
+              "curve": [
+                {
+                  "t": "09:00",
+                  "best": 14.1,
+                  "ecmwf": 14.5
+                },
+                {
+                  "t": "10:00",
+                  "best": 15.1,
+                  "ecmwf": 14.3
+                },
+                {
+                  "t": "11:00",
+                  "best": 15.6,
+                  "ecmwf": 15.1
+                }
+              ]
             },
             "window_hours": [
-              "12:00"
+              "09:00",
+              "10:00"
             ],
             "smoke_assessment": {
               "shooting_point": {
@@ -8581,7 +9164,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:29Z",
+                  "retrieval_time": "2026-11-30T20:34:53Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -8606,8 +9189,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:29Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:29Z",
+                  "retrieval_time": "2026-11-30T20:34:53Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:53Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -8640,7 +9223,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:29Z",
+                  "retrieval_time": "2026-11-30T20:34:53Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -8716,8 +9299,8 @@
               "label": "首束直射光",
               "geometric_time": "09:24"
             },
-            "score": 63,
-            "label": "條件普通",
+            "score": 65,
+            "label": "可嘗試",
             "condition_cap": {
               "applied": false,
               "max_score": 79,
@@ -8725,31 +9308,31 @@
             },
             "confidence": {
               "level": "高",
-              "cloud_spread": 9,
+              "cloud_spread": 6,
               "models": {
-                "best_match": 91,
+                "best_match": 100,
                 "ecmwf": 94,
                 "gfs": 100
               }
             },
-            "peak_window": "11:00–12:00"
+            "peak_window": "09:00–10:00"
           },
           "sunset": {
             "event": "sunset",
             "centre_time": "17:36",
             "components": {
-              "cloud": 8,
+              "cloud": 5,
               "wind": 58,
               "smoke": 100
             },
             "weather": {
-              "high_cloud_pct": 36,
-              "mid_cloud_pct": 9,
-              "low_cloud_pct": 3,
-              "precip_probability_pct": null,
-              "wind_kmh": 6,
-              "gust_kmh": null,
-              "visibility_km": null,
+              "high_cloud_pct": 100,
+              "mid_cloud_pct": 100,
+              "low_cloud_pct": 0,
+              "precip_probability_pct": 6,
+              "wind_kmh": 10,
+              "gust_kmh": 17,
+              "visibility_km": 24.1,
               "pm2_5": 0.2,
               "us_aqi": 37.0,
               "horizon_low_pct": 100,
@@ -8758,36 +9341,53 @@
               "horizon_azimuth_deg": 234.4
             },
             "notes": [
-              "雲層高度與低空開口具天空色彩潛力；仍須現場確認雲的位置與厚度",
+              "雲層結構未達理想火燒雲型態，較可能是漫射光或平淡天空",
               "太陽方向地平線雲量偏高，霞光難以照射雲底",
-              "陣風資料暫缺（後備數據源），大風日子請自行留意陣風",
-              "風速偏高，倒影成功率下降",
-              "兩模型風速預報分歧（預設 6 vs ECMWF 12 km/h），風分採較保守值"
+              "風速偏高，倒影成功率下降"
             ],
             "wind_detail": {
               "ecmwf_missing": false,
-              "best_mean": 6.1,
-              "best_gust": null,
-              "ecmwf_mean": 12.1,
-              "ecmwf_gust": 36,
+              "best_mean": 10.4,
+              "best_gust": 17,
+              "ecmwf_mean": 12.8,
+              "ecmwf_gust": 38,
               "range": [
-                6.1,
-                12.1
+                10.4,
+                12.8
               ],
-              "gust_range": null,
-              "divergent": true,
+              "gust_range": [
+                17,
+                38
+              ],
+              "divergent": false,
               "scoring": "conservative",
               "calm_best": null,
               "calm_ecmwf": null,
               "curve": [
                 {
+                  "t": "17:00",
+                  "best": 12.2,
+                  "ecmwf": 13.5
+                },
+                {
                   "t": "18:00",
-                  "best": 6.1,
+                  "best": 8.6,
                   "ecmwf": 12.1
+                },
+                {
+                  "t": "19:00",
+                  "best": 8.3,
+                  "ecmwf": 11.8
+                },
+                {
+                  "t": "20:00",
+                  "best": 8.5,
+                  "ecmwf": 12.0
                 }
               ]
             },
             "window_hours": [
+              "17:00",
               "18:00"
             ],
             "smoke_assessment": {
@@ -8817,7 +9417,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-11-30T20:05:30Z",
+                  "retrieval_time": "2026-11-30T20:34:54Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T12:00:00Z",
                   "cycle_status": null,
@@ -8842,8 +9442,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-11-30T20:05:30Z",
-                  "provider_retrieval_time": "2026-11-30T20:05:30Z",
+                  "retrieval_time": "2026-11-30T20:34:54Z",
+                  "provider_retrieval_time": "2026-11-30T20:34:54Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -8876,7 +9476,7 @@
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-11-30T20:05:30Z",
+                  "retrieval_time": "2026-11-30T20:34:54Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-11-30T14:00:00Z",
                   "cycle_status": null,
@@ -8952,18 +9552,18 @@
               "label": "最後直射光",
               "geometric_time": "17:36"
             },
-            "score": 46,
-            "label": "條件普通",
+            "score": 44,
+            "label": "不建議專程前往",
             "condition_cap": {
               "applied": false,
               "max_score": 79,
               "reason": "煙霧模型覆蓋不足 1/3"
             },
             "confidence": {
-              "level": "低",
-              "cloud_spread": 56,
+              "level": "高",
+              "cloud_spread": 8,
               "models": {
-                "best_match": 44,
+                "best_match": 100,
                 "ecmwf": 92,
                 "gfs": 100
               }
@@ -8973,7 +9573,7 @@
         }
       }
     ],
-    "sources": "MET Norway Locationforecast（後備模式：ECMWF IFS 9km；缺陣風／能見度／降水機率）＋ECCC FireWork／CAMS global／BlueSky Canada 獨立煙霧模型共識（AQI 僅健康脈絡）＋Skyfield 太陽位置＋AWS Terrain Tiles SRTM DEM"
+    "sources": "Open-Meteo（各拍攝點天氣＋太陽方向 100km 地平線雲量）＋Open-Meteo ECMWF IFS 風速對比＋ECCC FireWork／CAMS global／BlueSky Canada 獨立煙霧模型共識（AQI 僅健康脈絡）＋Skyfield 太陽位置＋AWS Terrain Tiles SRTM DEM"
   },
   "far": true
 }
