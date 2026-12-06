@@ -1,9 +1,9 @@
 {
   "version": "2.30.2",
   "night_date": "2026-12-08",
-  "generated_at": "2026-12-05 21:34:09 CST",
-  "generated_utc": "2026-12-06T03:34:09+00:00",
-  "elapsed_seconds": 33.0,
+  "generated_at": "2026-12-05 22:05:42 CST",
+  "generated_utc": "2026-12-06T04:05:42+00:00",
+  "elapsed_seconds": 39.9,
   "locations": [],
   "best_location_id": null,
   "failed_count": 0,
@@ -1286,7 +1286,7 @@
   ],
   "daylight": {
     "date": "2026-12-08",
-    "generated_at": "2026-12-05 21:34 亞伯達日光節約時間",
+    "generated_at": "2026-12-05 22:05 亞伯達日光節約時間",
     "method": "雲 50%（色彩雲層×地平線開口）／煙 30%（ECCC FireWork＋CAMS global＋BlueSky Canada PM2.5 模型共識；健康 AQI 分列）／風 20%（倒影，best_match 與 ECMWF 雙模型對比取保守值）",
     "terrain_disclaimer": "火燒雲機率為條件估算，無法保證。列入日出／日落評估只代表天氣條件可比較，不代表該機位構圖或山體受光已核實。DEM 直射光為地形模型，精確腳架點、樹木與現場實測優先。",
     "points": [
@@ -1401,33 +1401,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:37Z",
+                  "retrieval_time": "2026-12-06T04:05:03Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.26425000151005423,
                   "window_range": [
-                    null,
-                    null
+                    0.2577499880196399,
+                    0.2695000056451846
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.03525000083492991,
+                    0.28124999551515373
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:37Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:37Z",
+                  "retrieval_time": "2026-12-06T04:05:07Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:07Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -1452,21 +1452,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:37Z",
+                  "retrieval_time": "2026-12-06T04:05:07Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -1485,35 +1485,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.39999999999999997,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 460.4,
+                "nearest_satellite_hotspot_km": 460.9,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -1540,8 +1539,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "高",
@@ -1656,33 +1655,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:38Z",
+                  "retrieval_time": "2026-12-06T04:05:08Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.17644166220668703,
                   "window_range": [
-                    null,
-                    null
+                    0.14649999269256142,
+                    0.22269999733204315
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.021499999697249805,
+                    0.3222999922503078
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:38Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:38Z",
+                  "retrieval_time": "2026-12-06T04:05:10Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:10Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -1707,21 +1706,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:38Z",
+                  "retrieval_time": "2026-12-06T04:05:10Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -1740,35 +1739,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.2333333333333333,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 460.4,
+                "nearest_satellite_hotspot_km": 460.9,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -1795,8 +1793,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "中",
@@ -1922,33 +1920,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:39Z",
+                  "retrieval_time": "2026-12-06T04:05:11Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.06343750004467186,
                   "window_range": [
-                    null,
-                    null
+                    0.047000001113239875,
+                    0.0780000022904126
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.011750000278309969,
+                    0.17199999757799844
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:39Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:39Z",
+                  "retrieval_time": "2026-12-06T04:05:12Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:12Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -1973,21 +1971,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:39Z",
+                  "retrieval_time": "2026-12-06T04:05:12Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -2006,35 +2004,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.6,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 449.0,
+                "nearest_satellite_hotspot_km": 449.4,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -2061,8 +2058,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "高",
@@ -2176,33 +2173,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:40Z",
+                  "retrieval_time": "2026-12-06T04:05:13Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.06576666526184975,
                   "window_range": [
-                    null,
-                    null
+                    0.046899997774296764,
+                    0.0878999997788732
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.0019999999920083944,
+                    0.19529999839562606
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:40Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:40Z",
+                  "retrieval_time": "2026-12-06T04:05:13Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:13Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -2227,21 +2224,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:40Z",
+                  "retrieval_time": "2026-12-06T04:05:13Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -2260,35 +2257,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.20000000000000004,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 449.0,
+                "nearest_satellite_hotspot_km": 449.4,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -2315,8 +2311,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "低",
@@ -2353,7 +2349,7 @@
               "high_cloud_pct": 0,
               "mid_cloud_pct": 66,
               "low_cloud_pct": 66,
-              "precip_probability_pct": 94,
+              "precip_probability_pct": 89,
               "wind_kmh": 3,
               "gust_kmh": 38,
               "visibility_km": 5.7,
@@ -2442,33 +2438,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:41Z",
+                  "retrieval_time": "2026-12-06T04:05:14Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.05562499853090097,
                   "window_range": [
-                    null,
-                    null
+                    0.031249999116189642,
+                    0.0742500019801362
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.003999999984016789,
+                    0.17199999757799844
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:41Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:41Z",
+                  "retrieval_time": "2026-12-06T04:05:14Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:14Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -2493,21 +2489,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:41Z",
+                  "retrieval_time": "2026-12-06T04:05:14Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -2526,35 +2522,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.3,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 426.6,
+                "nearest_satellite_hotspot_km": 427.0,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -2581,8 +2576,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "高",
@@ -2607,7 +2602,7 @@
               "high_cloud_pct": 29,
               "mid_cloud_pct": 78,
               "low_cloud_pct": 68,
-              "precip_probability_pct": 91,
+              "precip_probability_pct": 82,
               "wind_kmh": 3,
               "gust_kmh": 36,
               "visibility_km": 22.7,
@@ -2696,33 +2691,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:42Z",
+                  "retrieval_time": "2026-12-06T04:05:15Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.03514999923071027,
                   "window_range": [
-                    null,
-                    null
+                    0.025399999811770435,
+                    0.04879999876417074
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.005875000139154984,
+                    0.19529999839562606
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:42Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:42Z",
+                  "retrieval_time": "2026-12-06T04:05:15Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:15Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -2747,21 +2742,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:42Z",
+                  "retrieval_time": "2026-12-06T04:05:15Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -2780,35 +2775,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.20000000000000004,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 426.6,
+                "nearest_satellite_hotspot_km": 427.0,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -2835,8 +2829,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "低",
@@ -2962,33 +2956,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:43Z",
+                  "retrieval_time": "2026-12-06T04:05:16Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.09922499870362866,
                   "window_range": [
-                    null,
-                    null
+                    0.027249999132172853,
+                    0.23049999409163746
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.0,
+                    0.3124999981007903
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:43Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:43Z",
+                  "retrieval_time": "2026-12-06T04:05:16Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:16Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -3013,21 +3007,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:43Z",
+                  "retrieval_time": "2026-12-06T04:05:16Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -3046,35 +3040,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.3,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 397.8,
+                "nearest_satellite_hotspot_km": 398.2,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -3101,8 +3094,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "高",
@@ -3127,7 +3120,7 @@
               "high_cloud_pct": 40,
               "mid_cloud_pct": 82,
               "low_cloud_pct": 94,
-              "precip_probability_pct": 91,
+              "precip_probability_pct": 82,
               "wind_kmh": 8,
               "gust_kmh": 44,
               "visibility_km": 6.6,
@@ -3218,33 +3211,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:44Z",
+                  "retrieval_time": "2026-12-06T04:05:17Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.09243332950899703,
                   "window_range": [
-                    null,
-                    null
+                    0.019499998837879673,
+                    0.15229999206223255
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.0,
+                    0.16212499398537972
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:44Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:44Z",
+                  "retrieval_time": "2026-12-06T04:05:17Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:17Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -3269,21 +3262,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:44Z",
+                  "retrieval_time": "2026-12-06T04:05:17Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -3302,35 +3295,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.20000000000000004,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 397.8,
+                "nearest_satellite_hotspot_km": 398.2,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -3357,8 +3349,8 @@
             "label": "不建議專程前往",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "低",
@@ -3485,33 +3477,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:45Z",
+                  "retrieval_time": "2026-12-06T04:05:18Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.19008333333273933,
                   "window_range": [
-                    null,
-                    null
+                    0.13275000543266913,
+                    0.28124999551515373
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.0742500019801362,
+                    0.3750000032720635
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:45Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:45Z",
+                  "retrieval_time": "2026-12-06T04:05:18Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:18Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -3536,21 +3528,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:45Z",
+                  "retrieval_time": "2026-12-06T04:05:18Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -3569,35 +3561,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.3666666666666667,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 462.7,
+                "nearest_satellite_hotspot_km": 475.2,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -3624,8 +3615,8 @@
             "label": "可嘗試",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "高",
@@ -3741,33 +3732,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:46Z",
+                  "retrieval_time": "2026-12-06T04:05:19Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.2109499982102155,
                   "window_range": [
-                    null,
-                    null
+                    0.14649999269256142,
+                    0.26759999771641674
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.05859999985258213,
+                    0.4022999988695375
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:46Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:46Z",
+                  "retrieval_time": "2026-12-06T04:05:19Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:19Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -3792,21 +3783,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:46Z",
+                  "retrieval_time": "2026-12-06T04:05:19Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -3825,35 +3816,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.3,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 462.7,
+                "nearest_satellite_hotspot_km": 475.2,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -3880,8 +3870,8 @@
             "label": "不建議專程前往",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "中",
@@ -4029,33 +4019,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:48Z",
+                  "retrieval_time": "2026-12-06T04:05:21Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.0966250005354774,
                   "window_range": [
-                    null,
-                    null
+                    0.05474999967280958,
+                    0.14050000052279188
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.01550000058858636,
+                    0.2695000056451846
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:48Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:48Z",
+                  "retrieval_time": "2026-12-06T04:05:21Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:21Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -4080,21 +4070,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:48Z",
+                  "retrieval_time": "2026-12-06T04:05:21Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -4113,35 +4103,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.4,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 453.9,
+                "nearest_satellite_hotspot_km": 454.4,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -4168,8 +4157,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "高",
@@ -4283,33 +4272,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:49Z",
+                  "retrieval_time": "2026-12-06T04:05:22Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.04883333321048511,
                   "window_range": [
-                    null,
-                    null
+                    0.04299999939449961,
+                    0.05859999985258213
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.0019999999920083944,
+                    0.3222999922503078
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:49Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:49Z",
+                  "retrieval_time": "2026-12-06T04:05:22Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:22Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -4334,21 +4323,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:49Z",
+                  "retrieval_time": "2026-12-06T04:05:22Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -4367,35 +4356,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.2333333333333333,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 453.9,
+                "nearest_satellite_hotspot_km": 454.4,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -4422,8 +4410,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "低",
@@ -4550,33 +4538,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:50Z",
+                  "retrieval_time": "2026-12-06T04:05:23Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.142624998616947,
                   "window_range": [
-                    null,
-                    null
+                    0.1054999976268789,
+                    0.17199999757799844
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.01950000057260315,
+                    0.17199999757799844
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:50Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:50Z",
+                  "retrieval_time": "2026-12-06T04:05:23Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:23Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -4601,21 +4589,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:50Z",
+                  "retrieval_time": "2026-12-06T04:05:23Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -4634,35 +4622,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.3,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 431.4,
+                "nearest_satellite_hotspot_km": 431.8,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -4689,8 +4676,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "高",
@@ -4804,33 +4791,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:51Z",
+                  "retrieval_time": "2026-12-06T04:05:24Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.13803333013632604,
                   "window_range": [
-                    null,
-                    null
+                    0.09379999554859353,
+                    0.19529999839562606
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.0078000002290412596,
+                    0.19529999839562606
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:51Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:51Z",
+                  "retrieval_time": "2026-12-06T04:05:24Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:24Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -4855,21 +4842,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:51Z",
+                  "retrieval_time": "2026-12-06T04:05:24Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -4888,35 +4875,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.20000000000000004,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 431.4,
+                "nearest_satellite_hotspot_km": 431.8,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -4943,8 +4929,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "低",
@@ -5070,33 +5056,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:52Z",
+                  "retrieval_time": "2026-12-06T04:05:25Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.26425000151005423,
                   "window_range": [
-                    null,
-                    null
+                    0.2577499880196399,
+                    0.2695000056451846
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.03525000083492991,
+                    0.28124999551515373
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:52Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:52Z",
+                  "retrieval_time": "2026-12-06T04:05:25Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:25Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -5121,21 +5107,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:52Z",
+                  "retrieval_time": "2026-12-06T04:05:25Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -5154,35 +5140,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.39999999999999997,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 456.0,
+                "nearest_satellite_hotspot_km": 456.4,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -5209,8 +5194,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "高",
@@ -5324,33 +5309,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:53Z",
+                  "retrieval_time": "2026-12-06T04:05:26Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.17644166220668703,
                   "window_range": [
-                    null,
-                    null
+                    0.14649999269256142,
+                    0.22269999733204315
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.021499999697249805,
+                    0.3222999922503078
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:53Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:53Z",
+                  "retrieval_time": "2026-12-06T04:05:26Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:26Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -5375,21 +5360,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:53Z",
+                  "retrieval_time": "2026-12-06T04:05:26Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -5408,35 +5393,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.2333333333333333,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 456.0,
+                "nearest_satellite_hotspot_km": 456.4,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -5463,8 +5447,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "低",
@@ -5589,33 +5573,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:54Z",
+                  "retrieval_time": "2026-12-06T04:05:27Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.19008333333273933,
                   "window_range": [
-                    null,
-                    null
+                    0.13275000543266913,
+                    0.28124999551515373
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.0742500019801362,
+                    0.3750000032720635
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:54Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:54Z",
+                  "retrieval_time": "2026-12-06T04:05:27Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:27Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -5640,21 +5624,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:54Z",
+                  "retrieval_time": "2026-12-06T04:05:27Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -5673,35 +5657,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.3666666666666667,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 464.6,
+                "nearest_satellite_hotspot_km": 474.3,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -5728,8 +5711,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "高",
@@ -5842,33 +5825,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:55Z",
+                  "retrieval_time": "2026-12-06T04:05:28Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.2109499982102155,
                   "window_range": [
-                    null,
-                    null
+                    0.14649999269256142,
+                    0.26759999771641674
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.05859999985258213,
+                    0.4022999988695375
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:55Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:55Z",
+                  "retrieval_time": "2026-12-06T04:05:28Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:28Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -5893,21 +5876,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:55Z",
+                  "retrieval_time": "2026-12-06T04:05:28Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -5926,35 +5909,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.3,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 464.6,
+                "nearest_satellite_hotspot_km": 474.3,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -5981,8 +5963,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "中",
@@ -6109,33 +6091,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:56Z",
+                  "retrieval_time": "2026-12-06T04:05:29Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.10024999753943664,
                   "window_range": [
-                    null,
-                    null
+                    0.027249999132172853,
+                    0.23049999409163746
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.00775000029429318,
+                    0.3124999981007903
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:56Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:56Z",
+                  "retrieval_time": "2026-12-06T04:05:29Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:29Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -6160,21 +6142,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:56Z",
+                  "retrieval_time": "2026-12-06T04:05:29Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -6193,35 +6175,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.3,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 402.1,
+                "nearest_satellite_hotspot_km": 402.5,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -6248,8 +6229,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "高",
@@ -6274,7 +6255,7 @@
               "high_cloud_pct": 30,
               "mid_cloud_pct": 83,
               "low_cloud_pct": 98,
-              "precip_probability_pct": 91,
+              "precip_probability_pct": 82,
               "wind_kmh": 5,
               "gust_kmh": 40,
               "visibility_km": 3.9,
@@ -6365,33 +6346,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:56Z",
+                  "retrieval_time": "2026-12-06T04:05:30Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.09243332950899703,
                   "window_range": [
-                    null,
-                    null
+                    0.019499998837879673,
+                    0.15229999206223255
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.0,
+                    0.16212499398537972
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:56Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:56Z",
+                  "retrieval_time": "2026-12-06T04:05:30Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:30Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -6416,21 +6397,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:56Z",
+                  "retrieval_time": "2026-12-06T04:05:30Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -6449,35 +6430,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.20000000000000004,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 402.1,
+                "nearest_satellite_hotspot_km": 402.5,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -6504,8 +6484,8 @@
             "label": "不建議專程前往",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "低",
@@ -6631,33 +6611,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:57Z",
+                  "retrieval_time": "2026-12-06T04:05:31Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.26425000151005423,
                   "window_range": [
-                    null,
-                    null
+                    0.2577499880196399,
+                    0.2695000056451846
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.03525000083492991,
+                    0.28124999551515373
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:57Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:57Z",
+                  "retrieval_time": "2026-12-06T04:05:31Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:31Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -6682,21 +6662,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:57Z",
+                  "retrieval_time": "2026-12-06T04:05:31Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -6715,35 +6695,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.39999999999999997,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 457.5,
+                "nearest_satellite_hotspot_km": 458.0,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -6770,8 +6749,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "高",
@@ -6885,33 +6864,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:58Z",
+                  "retrieval_time": "2026-12-06T04:05:32Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.17644166220668703,
                   "window_range": [
-                    null,
-                    null
+                    0.14649999269256142,
+                    0.22269999733204315
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.021499999697249805,
+                    0.3222999922503078
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:58Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:58Z",
+                  "retrieval_time": "2026-12-06T04:05:32Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:32Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -6936,21 +6915,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:58Z",
+                  "retrieval_time": "2026-12-06T04:05:32Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -6969,35 +6948,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.2333333333333333,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 457.5,
+                "nearest_satellite_hotspot_km": 458.0,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -7024,8 +7002,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "低",
@@ -7151,33 +7129,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:33:59Z",
+                  "retrieval_time": "2026-12-06T04:05:32Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.08667500051018351,
                   "window_range": [
-                    null,
-                    null
+                    0.04687500040900794,
+                    0.14050000052279188
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.01550000058858636,
+                    0.2695000056451846
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:33:59Z",
-                  "provider_retrieval_time": "2026-12-06T03:33:59Z",
+                  "retrieval_time": "2026-12-06T04:05:32Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:32Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -7202,21 +7180,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:33:59Z",
+                  "retrieval_time": "2026-12-06T04:05:32Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -7235,35 +7213,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.38,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 454.9,
+                "nearest_satellite_hotspot_km": 455.3,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -7290,8 +7267,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "高",
@@ -7407,33 +7384,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:34:00Z",
+                  "retrieval_time": "2026-12-06T04:05:33Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.04883333321048511,
                   "window_range": [
-                    null,
-                    null
+                    0.04299999939449961,
+                    0.05859999985258213
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.0019999999920083944,
+                    0.3222999922503078
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:34:00Z",
-                  "provider_retrieval_time": "2026-12-06T03:34:00Z",
+                  "retrieval_time": "2026-12-06T04:05:33Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:33Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -7458,21 +7435,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:34:00Z",
+                  "retrieval_time": "2026-12-06T04:05:33Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -7491,35 +7468,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.2333333333333333,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 454.9,
+                "nearest_satellite_hotspot_km": 455.3,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -7546,8 +7522,8 @@
             "label": "不建議專程前往",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "高",
@@ -7674,33 +7650,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:34:01Z",
+                  "retrieval_time": "2026-12-06T04:05:34Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.19008333333273933,
                   "window_range": [
-                    null,
-                    null
+                    0.13275000543266913,
+                    0.28124999551515373
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.0742500019801362,
+                    0.3750000032720635
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:34:01Z",
-                  "provider_retrieval_time": "2026-12-06T03:34:01Z",
+                  "retrieval_time": "2026-12-06T04:05:34Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:34Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -7725,21 +7701,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:34:01Z",
+                  "retrieval_time": "2026-12-06T04:05:34Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -7758,35 +7734,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.3666666666666667,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 465.4,
+                "nearest_satellite_hotspot_km": 473.7,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -7813,8 +7788,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "高",
@@ -7940,33 +7915,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:34:03Z",
+                  "retrieval_time": "2026-12-06T04:05:36Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.05768749974238707,
                   "window_range": [
-                    null,
-                    null
+                    0.03525000083492991,
+                    0.08199999707025896
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.023500000556619938,
+                    0.17199999757799844
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:34:03Z",
-                  "provider_retrieval_time": "2026-12-06T03:34:03Z",
+                  "retrieval_time": "2026-12-06T04:05:36Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:36Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -7991,21 +7966,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:34:03Z",
+                  "retrieval_time": "2026-12-06T04:05:36Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -8024,35 +7999,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.25,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 459.0,
+                "nearest_satellite_hotspot_km": 510.7,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -8079,8 +8053,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "高",
@@ -8194,33 +8168,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:34:04Z",
+                  "retrieval_time": "2026-12-06T04:05:37Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.08399166547453281,
                   "window_range": [
-                    null,
-                    null
+                    0.06837500010625774,
+                    0.11129999699655002
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.06449999562230246,
+                    0.1484000006213293
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:34:04Z",
-                  "provider_retrieval_time": "2026-12-06T03:34:04Z",
+                  "retrieval_time": "2026-12-06T04:05:37Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:37Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -8245,21 +8219,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:34:04Z",
+                  "retrieval_time": "2026-12-06T04:05:37Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -8278,35 +8252,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.16666666666666666,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 459.0,
+                "nearest_satellite_hotspot_km": 510.7,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -8333,8 +8306,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "高",
@@ -8461,33 +8434,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:34:05Z",
+                  "retrieval_time": "2026-12-06T04:05:38Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.09374999864961153,
                   "window_range": [
-                    null,
-                    null
+                    0.027249999132172853,
+                    0.23049999409163746
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.0,
+                    0.3124999981007903
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:34:05Z",
-                  "provider_retrieval_time": "2026-12-06T03:34:05Z",
+                  "retrieval_time": "2026-12-06T04:05:38Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:38Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -8512,21 +8485,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:34:05Z",
+                  "retrieval_time": "2026-12-06T04:05:38Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -8545,35 +8518,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.3,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 402.7,
+                "nearest_satellite_hotspot_km": 403.1,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -8600,8 +8572,8 @@
             "label": "條件普通",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "高",
@@ -8626,7 +8598,7 @@
               "high_cloud_pct": 30,
               "mid_cloud_pct": 83,
               "low_cloud_pct": 98,
-              "precip_probability_pct": 91,
+              "precip_probability_pct": 82,
               "wind_kmh": 5,
               "gust_kmh": 40,
               "visibility_km": 3.9,
@@ -8717,33 +8689,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:34:06Z",
+                  "retrieval_time": "2026-12-06T04:05:39Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.09243332950899703,
                   "window_range": [
-                    null,
-                    null
+                    0.019499998837879673,
+                    0.15229999206223255
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.0,
+                    0.16212499398537972
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:34:06Z",
-                  "provider_retrieval_time": "2026-12-06T03:34:06Z",
+                  "retrieval_time": "2026-12-06T04:05:39Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:39Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -8768,21 +8740,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:34:06Z",
+                  "retrieval_time": "2026-12-06T04:05:39Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -8801,35 +8773,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.20000000000000004,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 402.7,
+                "nearest_satellite_hotspot_km": 403.1,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -8856,8 +8827,8 @@
             "label": "不建議專程前往",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "低",
@@ -9003,33 +8974,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:34:08Z",
+                  "retrieval_time": "2026-12-06T04:05:41Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.15347499937590214,
                   "window_range": [
-                    null,
-                    null
+                    0.0780000022904126,
+                    0.32424998797075943
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.05474999967280958,
+                    0.3750000032720635
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:34:08Z",
-                  "provider_retrieval_time": "2026-12-06T03:34:08Z",
+                  "retrieval_time": "2026-12-06T04:05:41Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:41Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -9054,21 +9025,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:34:08Z",
+                  "retrieval_time": "2026-12-06T04:05:41Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -9087,35 +9058,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.24,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 455.0,
+                "nearest_satellite_hotspot_km": 485.0,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -9138,12 +9108,12 @@
               "label": "首束直射光",
               "geometric_time": "09:30"
             },
-            "score": 79,
-            "label": "可嘗試",
+            "score": 82,
+            "label": "條件佳",
             "condition_cap": {
-              "applied": true,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "applied": false,
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "低",
@@ -9258,33 +9228,33 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-06T03:34:09Z",
+                  "retrieval_time": "2026-12-06T04:05:42Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T12:00:00Z",
+                  "reference_time": "2026-12-06T00:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T12:00:00Z",
-                    "2026-12-08T12:00:00Z"
+                    "2026-12-06T00:00:00Z",
+                    "2026-12-09T00:00:00Z"
                   ],
-                  "status": "FireWork does not cover the full window",
-                  "units": null,
+                  "status": "ok",
+                  "units": "µg/m³",
                   "uncertainties": [],
-                  "valid": false,
-                  "window_avg_pm2_5": null,
+                  "valid": true,
+                  "window_avg_pm2_5": 0.16406666534611128,
                   "window_range": [
-                    null,
-                    null
+                    0.06840000094099352,
+                    0.30079999602250496
                   ],
                   "neighbor_range": [
-                    null,
-                    null
+                    0.056599998993212,
+                    0.4022999988695375
                   ],
-                  "class": "NO_DATA"
+                  "class": "CLEAN"
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-06T03:34:09Z",
-                  "provider_retrieval_time": "2026-12-06T03:34:09Z",
+                  "retrieval_time": "2026-12-06T04:05:42Z",
+                  "provider_retrieval_time": "2026-12-06T04:05:42Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -9309,21 +9279,21 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC12CA12-07",
+                  "forecast_id": "BSC18CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-05T21:00:00Z",
-                    "2026-12-07T23:00:00Z"
+                    "2026-12-06T03:00:00Z",
+                    "2026-12-08T05:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-06T03:34:09Z",
+                  "retrieval_time": "2026-12-06T04:05:42Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-05T20:00:00Z",
+                  "reference_time": "2026-12-06T02:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-05T20:00:00Z",
-                    "2026-12-07T22:00:00Z"
+                    "2026-12-06T02:00:00Z",
+                    "2026-12-08T04:00:00Z"
                   ],
                   "status": "BlueSky does not cover the full window",
                   "units": null,
@@ -9342,35 +9312,34 @@
                 }
               },
               "consensus": {
-                "status": "SINGLE_MODEL_ONLY",
-                "confidence": "low",
+                "status": "LIKELY_CLEAN",
+                "confidence": "medium",
                 "consensus_pm2_5": 0.16666666666666666,
                 "photography_smoke_score": 100,
                 "veto": false,
-                "reason": "Model classes: CLEAN.",
+                "reason": "Model classes: CLEAN, CLEAN.",
                 "coverage": {
-                  "valid": 1,
+                  "valid": 2,
                   "total": 3
                 },
                 "partial": true,
                 "uncertain": true,
                 "uncertainties": [
-                  "Partial model coverage: 1/3 valid models."
+                  "Partial model coverage: 2/3 valid models."
                 ]
               },
               "source_support": {
                 "classification": "SATELLITE_HOTSPOT_ONLY",
                 "nearest_confirmed_fire_km": null,
-                "nearest_satellite_hotspot_km": 455.0,
+                "nearest_satellite_hotspot_km": 485.0,
                 "transport_supported": null,
                 "notes": [
                   "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
                 ]
               },
               "uncertainties": [
-                "FireWork does not cover the full window",
                 "BlueSky does not cover the full window",
-                "Partial model coverage: 1/3 valid models."
+                "Partial model coverage: 2/3 valid models."
               ]
             },
             "light": {
@@ -9397,8 +9366,8 @@
             "label": "不建議專程前往",
             "condition_cap": {
               "applied": false,
-              "max_score": 79,
-              "reason": "煙霧模型覆蓋不足 1/3"
+              "max_score": null,
+              "reason": null
             },
             "confidence": {
               "level": "中",
