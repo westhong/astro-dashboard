@@ -1,9 +1,9 @@
 {
   "version": "2.30.2",
   "night_date": "2026-12-11",
-  "generated_at": "2026-12-10 15:40:41 CST",
-  "generated_utc": "2026-12-10T21:40:41+00:00",
-  "elapsed_seconds": 261.7,
+  "generated_at": "2026-12-10 16:08:35 CST",
+  "generated_utc": "2026-12-10T22:08:35+00:00",
+  "elapsed_seconds": 330.4,
   "locations": [
     {
       "location_id": "vermilion_lakes",
@@ -219,7 +219,7 @@
         "models": {
           "eccc_firework": {
             "source": "ECCC FireWork RAQDPS WCS",
-            "retrieval_time": "2026-12-10T21:36:19Z",
+            "retrieval_time": "2026-12-10T22:03:05Z",
             "provider_retrieval_time": null,
             "reference_time": "2026-12-10T12:00:00Z",
             "cycle_status": null,
@@ -227,25 +227,25 @@
               "2026-12-10T12:00:00Z",
               "2026-12-13T12:00:00Z"
             ],
-            "status": "ok",
-            "units": "µg/m³",
+            "status": "FireWork unavailable: The read operation timed out",
+            "units": null,
             "uncertainties": [],
-            "valid": true,
-            "window_avg_pm2_5": 0.12215384499854214,
+            "valid": false,
+            "window_avg_pm2_5": null,
             "window_range": [
-              0.05474999967280958,
-              0.3339999943285932
+              null,
+              null
             ],
             "neighbor_range": [
-              0.00775000029429318,
-              0.4550999854746607
+              null,
+              null
             ],
-            "class": "CLEAN"
+            "class": "NO_DATA"
           },
           "cams_global": {
             "source": "CAMS global via Open-Meteo",
-            "retrieval_time": "2026-12-10T21:36:19Z",
-            "provider_retrieval_time": "2026-12-10T21:36:19Z",
+            "retrieval_time": "2026-12-10T22:06:25Z",
+            "provider_retrieval_time": "2026-12-10T22:06:25Z",
             "reference_time": null,
             "cycle_status": "not_exposed_by_open_meteo",
             "valid_range": [
@@ -270,52 +270,54 @@
             "class": "CLEAN"
           },
           "bluesky_canada": {
-            "forecast_id": "BSC06CA12-07",
+            "forecast_id": "BSC12CA12-07",
             "raw_tflag_range": [
-              "2026-12-10T15:00:00Z",
-              "2026-12-12T17:00:00Z"
+              "2026-12-10T21:00:00Z",
+              "2026-12-12T23:00:00Z"
             ],
             "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
             "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
             "source": "BlueSky Canada HYSPLIT dispersion.nc",
-            "retrieval_time": "2026-12-10T21:36:19Z",
+            "retrieval_time": "2026-12-10T22:06:25Z",
             "provider_retrieval_time": null,
-            "reference_time": "2026-12-10T14:00:00Z",
+            "reference_time": "2026-12-10T20:00:00Z",
             "cycle_status": null,
             "valid_range": [
-              "2026-12-10T14:00:00Z",
-              "2026-12-12T16:00:00Z"
+              "2026-12-10T20:00:00Z",
+              "2026-12-12T22:00:00Z"
             ],
             "status": "ok",
             "units": "ug/m^3",
             "uncertainties": [],
             "valid": true,
-            "window_avg_pm2_5": 0.004249098970411489,
+            "window_avg_pm2_5": 0.0037319834541099575,
             "window_range": [
-              0.001219128374941647,
-              0.008171823807060719
+              0.001147473114542663,
+              0.007563621737062931
             ],
             "neighbor_range": [
-              0.0011461571557447314,
-              0.010013695806264877
+              0.0010797448921948671,
+              0.009320341981947422
             ],
             "class": "CLEAN"
           }
         },
         "consensus": {
-          "status": "VERIFIED_CLEAN",
-          "confidence": "high",
-          "consensus_pm2_5": 0.12215384499854214,
+          "status": "LIKELY_CLEAN",
+          "confidence": "medium",
+          "consensus_pm2_5": 0.9076923076923078,
           "photography_smoke_score": 100,
           "veto": false,
-          "reason": "Model classes: CLEAN, CLEAN, CLEAN.",
+          "reason": "Model classes: CLEAN, CLEAN.",
           "coverage": {
-            "valid": 3,
+            "valid": 2,
             "total": 3
           },
-          "partial": false,
-          "uncertain": false,
-          "uncertainties": []
+          "partial": true,
+          "uncertain": true,
+          "uncertainties": [
+            "Partial model coverage: 2/3 valid models."
+          ]
         },
         "source_support": {
           "classification": "SATELLITE_HOTSPOT_ONLY",
@@ -326,7 +328,10 @@
             "BlueSky cycle includes satellite hotspots; these do not confirm a wildfire incident or transport."
           ]
         },
-        "uncertainties": []
+        "uncertainties": [
+          "FireWork unavailable: The read operation timed out",
+          "Partial model coverage: 2/3 valid models."
+        ]
       },
       "weights": {
         "cloud": 0.45,
@@ -1232,7 +1237,7 @@
         "air_quality": "Open-Meteo Air Quality API（CAMS global ~40km 網格；僅兼容健康脈絡）；攝影煙霧採 ECCC FireWork＋CAMS global＋BlueSky Canada 獨立模型共識",
         "astronomy": "skyfield + de421（本地計算）"
       },
-      "fetched_at": "2026-12-10 15:36 CST"
+      "fetched_at": "2026-12-10 16:06 CST"
     },
     {
       "location_id": "two_jack_lake",
@@ -1448,7 +1453,7 @@
         "models": {
           "eccc_firework": {
             "source": "ECCC FireWork RAQDPS WCS",
-            "retrieval_time": "2026-12-10T21:36:21Z",
+            "retrieval_time": "2026-12-10T22:06:26Z",
             "provider_retrieval_time": null,
             "reference_time": "2026-12-10T12:00:00Z",
             "cycle_status": null,
@@ -1473,8 +1478,8 @@
           },
           "cams_global": {
             "source": "CAMS global via Open-Meteo",
-            "retrieval_time": "2026-12-10T21:36:21Z",
-            "provider_retrieval_time": "2026-12-10T21:36:21Z",
+            "retrieval_time": "2026-12-10T22:07:45Z",
+            "provider_retrieval_time": "2026-12-10T22:07:45Z",
             "reference_time": null,
             "cycle_status": "not_exposed_by_open_meteo",
             "valid_range": [
@@ -1499,34 +1504,34 @@
             "class": "CLEAN"
           },
           "bluesky_canada": {
-            "forecast_id": "BSC06CA12-07",
+            "forecast_id": "BSC12CA12-07",
             "raw_tflag_range": [
-              "2026-12-10T15:00:00Z",
-              "2026-12-12T17:00:00Z"
+              "2026-12-10T21:00:00Z",
+              "2026-12-12T23:00:00Z"
             ],
             "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
             "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
             "source": "BlueSky Canada HYSPLIT dispersion.nc",
-            "retrieval_time": "2026-12-10T21:36:21Z",
+            "retrieval_time": "2026-12-10T22:07:45Z",
             "provider_retrieval_time": null,
-            "reference_time": "2026-12-10T14:00:00Z",
+            "reference_time": "2026-12-10T20:00:00Z",
             "cycle_status": null,
             "valid_range": [
-              "2026-12-10T14:00:00Z",
-              "2026-12-12T16:00:00Z"
+              "2026-12-10T20:00:00Z",
+              "2026-12-12T22:00:00Z"
             ],
             "status": "ok",
             "units": "ug/m^3",
             "uncertainties": [],
             "valid": true,
-            "window_avg_pm2_5": 0.0030357420820599566,
+            "window_avg_pm2_5": 0.0026067608000280764,
             "window_range": [
-              0.001126237097196281,
-              0.005610205698758364
+              0.0010025454685091972,
+              0.005093987099826336
             ],
             "neighbor_range": [
-              0.0009241588413715363,
-              0.007292225491255522
+              0.0006653419113717973,
+              0.006697533652186394
             ],
             "class": "CLEAN"
           }
@@ -2461,7 +2466,7 @@
         "air_quality": "Open-Meteo Air Quality API（CAMS global ~40km 網格；僅兼容健康脈絡）；攝影煙霧採 ECCC FireWork＋CAMS global＋BlueSky Canada 獨立模型共識",
         "astronomy": "skyfield + de421（本地計算）"
       },
-      "fetched_at": "2026-12-10 15:36 CST"
+      "fetched_at": "2026-12-10 16:07 CST"
     },
     {
       "location_id": "herbert_lake",
@@ -2677,7 +2682,7 @@
         "models": {
           "eccc_firework": {
             "source": "ECCC FireWork RAQDPS WCS",
-            "retrieval_time": "2026-12-10T21:36:22Z",
+            "retrieval_time": "2026-12-10T22:07:47Z",
             "provider_retrieval_time": null,
             "reference_time": "2026-12-10T12:00:00Z",
             "cycle_status": null,
@@ -2702,8 +2707,8 @@
           },
           "cams_global": {
             "source": "CAMS global via Open-Meteo",
-            "retrieval_time": "2026-12-10T21:36:22Z",
-            "provider_retrieval_time": "2026-12-10T21:36:22Z",
+            "retrieval_time": "2026-12-10T22:07:47Z",
+            "provider_retrieval_time": "2026-12-10T22:07:47Z",
             "reference_time": null,
             "cycle_status": "not_exposed_by_open_meteo",
             "valid_range": [
@@ -2728,34 +2733,34 @@
             "class": "CLEAN"
           },
           "bluesky_canada": {
-            "forecast_id": "BSC06CA12-07",
+            "forecast_id": "BSC12CA12-07",
             "raw_tflag_range": [
-              "2026-12-10T15:00:00Z",
-              "2026-12-12T17:00:00Z"
+              "2026-12-10T21:00:00Z",
+              "2026-12-12T23:00:00Z"
             ],
             "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
             "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
             "source": "BlueSky Canada HYSPLIT dispersion.nc",
-            "retrieval_time": "2026-12-10T21:36:22Z",
+            "retrieval_time": "2026-12-10T22:07:47Z",
             "provider_retrieval_time": null,
-            "reference_time": "2026-12-10T14:00:00Z",
+            "reference_time": "2026-12-10T20:00:00Z",
             "cycle_status": null,
             "valid_range": [
-              "2026-12-10T14:00:00Z",
-              "2026-12-12T16:00:00Z"
+              "2026-12-10T20:00:00Z",
+              "2026-12-12T22:00:00Z"
             ],
             "status": "ok",
             "units": "ug/m^3",
             "uncertainties": [],
             "valid": true,
-            "window_avg_pm2_5": 0.003849941538646817,
+            "window_avg_pm2_5": 0.003462275579715004,
             "window_range": [
-              0.00144091562833637,
-              0.008754798211157322
+              0.001193213858641684,
+              0.008296545594930649
             ],
             "neighbor_range": [
-              0.0011067100567743182,
-              0.010947310365736485
+              0.0008365367539227009,
+              0.010427416302263737
             ],
             "class": "CLEAN"
           }
@@ -3690,7 +3695,7 @@
         "air_quality": "Open-Meteo Air Quality API（CAMS global ~40km 網格；僅兼容健康脈絡）；攝影煙霧採 ECCC FireWork＋CAMS global＋BlueSky Canada 獨立模型共識",
         "astronomy": "skyfield + de421（本地計算）"
       },
-      "fetched_at": "2026-12-10 15:36 CST"
+      "fetched_at": "2026-12-10 16:07 CST"
     },
     {
       "location_id": "lake_louise",
@@ -3906,7 +3911,7 @@
         "models": {
           "eccc_firework": {
             "source": "ECCC FireWork RAQDPS WCS",
-            "retrieval_time": "2026-12-10T21:36:23Z",
+            "retrieval_time": "2026-12-10T22:07:48Z",
             "provider_retrieval_time": null,
             "reference_time": "2026-12-10T12:00:00Z",
             "cycle_status": null,
@@ -3931,8 +3936,8 @@
           },
           "cams_global": {
             "source": "CAMS global via Open-Meteo",
-            "retrieval_time": "2026-12-10T21:36:23Z",
-            "provider_retrieval_time": "2026-12-10T21:36:23Z",
+            "retrieval_time": "2026-12-10T22:07:48Z",
+            "provider_retrieval_time": "2026-12-10T22:07:48Z",
             "reference_time": null,
             "cycle_status": "not_exposed_by_open_meteo",
             "valid_range": [
@@ -3957,34 +3962,34 @@
             "class": "CLEAN"
           },
           "bluesky_canada": {
-            "forecast_id": "BSC06CA12-07",
+            "forecast_id": "BSC12CA12-07",
             "raw_tflag_range": [
-              "2026-12-10T15:00:00Z",
-              "2026-12-12T17:00:00Z"
+              "2026-12-10T21:00:00Z",
+              "2026-12-12T23:00:00Z"
             ],
             "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
             "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
             "source": "BlueSky Canada HYSPLIT dispersion.nc",
-            "retrieval_time": "2026-12-10T21:36:23Z",
+            "retrieval_time": "2026-12-10T22:07:48Z",
             "provider_retrieval_time": null,
-            "reference_time": "2026-12-10T14:00:00Z",
+            "reference_time": "2026-12-10T20:00:00Z",
             "cycle_status": null,
             "valid_range": [
-              "2026-12-10T14:00:00Z",
-              "2026-12-12T16:00:00Z"
+              "2026-12-10T20:00:00Z",
+              "2026-12-12T22:00:00Z"
             ],
             "status": "ok",
             "units": "ug/m^3",
             "uncertainties": [],
             "valid": true,
-            "window_avg_pm2_5": 0.003849941538646817,
+            "window_avg_pm2_5": 0.003462275579715004,
             "window_range": [
-              0.00144091562833637,
-              0.008754798211157322
+              0.001193213858641684,
+              0.008296545594930649
             ],
             "neighbor_range": [
-              0.0011067100567743182,
-              0.010947310365736485
+              0.0008365367539227009,
+              0.010427416302263737
             ],
             "class": "CLEAN"
           }
@@ -4919,7 +4924,7 @@
         "air_quality": "Open-Meteo Air Quality API（CAMS global ~40km 網格；僅兼容健康脈絡）；攝影煙霧採 ECCC FireWork＋CAMS global＋BlueSky Canada 獨立模型共識",
         "astronomy": "skyfield + de421（本地計算）"
       },
-      "fetched_at": "2026-12-10 15:36 CST"
+      "fetched_at": "2026-12-10 16:07 CST"
     },
     {
       "location_id": "bow_lake",
@@ -5135,7 +5140,7 @@
         "models": {
           "eccc_firework": {
             "source": "ECCC FireWork RAQDPS WCS",
-            "retrieval_time": "2026-12-10T21:36:24Z",
+            "retrieval_time": "2026-12-10T22:07:49Z",
             "provider_retrieval_time": null,
             "reference_time": "2026-12-10T12:00:00Z",
             "cycle_status": null,
@@ -5160,8 +5165,8 @@
           },
           "cams_global": {
             "source": "CAMS global via Open-Meteo",
-            "retrieval_time": "2026-12-10T21:36:24Z",
-            "provider_retrieval_time": "2026-12-10T21:36:24Z",
+            "retrieval_time": "2026-12-10T22:07:49Z",
+            "provider_retrieval_time": "2026-12-10T22:07:49Z",
             "reference_time": null,
             "cycle_status": "not_exposed_by_open_meteo",
             "valid_range": [
@@ -5186,34 +5191,34 @@
             "class": "CLEAN"
           },
           "bluesky_canada": {
-            "forecast_id": "BSC06CA12-07",
+            "forecast_id": "BSC12CA12-07",
             "raw_tflag_range": [
-              "2026-12-10T15:00:00Z",
-              "2026-12-12T17:00:00Z"
+              "2026-12-10T21:00:00Z",
+              "2026-12-12T23:00:00Z"
             ],
             "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
             "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
             "source": "BlueSky Canada HYSPLIT dispersion.nc",
-            "retrieval_time": "2026-12-10T21:36:24Z",
+            "retrieval_time": "2026-12-10T22:07:49Z",
             "provider_retrieval_time": null,
-            "reference_time": "2026-12-10T14:00:00Z",
+            "reference_time": "2026-12-10T20:00:00Z",
             "cycle_status": null,
             "valid_range": [
-              "2026-12-10T14:00:00Z",
-              "2026-12-12T16:00:00Z"
+              "2026-12-10T20:00:00Z",
+              "2026-12-12T22:00:00Z"
             ],
             "status": "ok",
             "units": "ug/m^3",
             "uncertainties": [],
             "valid": true,
-            "window_avg_pm2_5": 0.0031028566076062047,
+            "window_avg_pm2_5": 0.002808670347663932,
             "window_range": [
-              0.0009771906770765781,
-              0.0067838518880307674
+              0.0006801088456995785,
+              0.006469120737165213
             ],
             "neighbor_range": [
-              0.000682966026943177,
-              0.00915470253676176
+              0.00047426403034478426,
+              0.008803937584161758
             ],
             "class": "CLEAN"
           }
@@ -6149,7 +6154,7 @@
         "air_quality": "Open-Meteo Air Quality API（CAMS global ~40km 網格；僅兼容健康脈絡）；攝影煙霧採 ECCC FireWork＋CAMS global＋BlueSky Canada 獨立模型共識",
         "astronomy": "skyfield + de421（本地計算）"
       },
-      "fetched_at": "2026-12-10 15:36 CST"
+      "fetched_at": "2026-12-10 16:07 CST"
     },
     {
       "location_id": "lake_minnewanka",
@@ -6365,7 +6370,7 @@
         "models": {
           "eccc_firework": {
             "source": "ECCC FireWork RAQDPS WCS",
-            "retrieval_time": "2026-12-10T21:36:25Z",
+            "retrieval_time": "2026-12-10T22:07:50Z",
             "provider_retrieval_time": null,
             "reference_time": "2026-12-10T12:00:00Z",
             "cycle_status": null,
@@ -6390,8 +6395,8 @@
           },
           "cams_global": {
             "source": "CAMS global via Open-Meteo",
-            "retrieval_time": "2026-12-10T21:36:25Z",
-            "provider_retrieval_time": "2026-12-10T21:36:25Z",
+            "retrieval_time": "2026-12-10T22:07:50Z",
+            "provider_retrieval_time": "2026-12-10T22:07:50Z",
             "reference_time": null,
             "cycle_status": "not_exposed_by_open_meteo",
             "valid_range": [
@@ -6416,34 +6421,34 @@
             "class": "CLEAN"
           },
           "bluesky_canada": {
-            "forecast_id": "BSC06CA12-07",
+            "forecast_id": "BSC12CA12-07",
             "raw_tflag_range": [
-              "2026-12-10T15:00:00Z",
-              "2026-12-12T17:00:00Z"
+              "2026-12-10T21:00:00Z",
+              "2026-12-12T23:00:00Z"
             ],
             "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
             "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
             "source": "BlueSky Canada HYSPLIT dispersion.nc",
-            "retrieval_time": "2026-12-10T21:36:25Z",
+            "retrieval_time": "2026-12-10T22:07:50Z",
             "provider_retrieval_time": null,
-            "reference_time": "2026-12-10T14:00:00Z",
+            "reference_time": "2026-12-10T20:00:00Z",
             "cycle_status": null,
             "valid_range": [
-              "2026-12-10T14:00:00Z",
-              "2026-12-12T16:00:00Z"
+              "2026-12-10T20:00:00Z",
+              "2026-12-12T22:00:00Z"
             ],
             "status": "ok",
             "units": "ug/m^3",
             "uncertainties": [],
             "valid": true,
-            "window_avg_pm2_5": 0.0030357420820599566,
+            "window_avg_pm2_5": 0.0026067608000280764,
             "window_range": [
-              0.001126237097196281,
-              0.005610205698758364
+              0.0010025454685091972,
+              0.005093987099826336
             ],
             "neighbor_range": [
-              0.0009241588413715363,
-              0.007292225491255522
+              0.0006653419113717973,
+              0.006697533652186394
             ],
             "class": "CLEAN"
           }
@@ -7378,7 +7383,7 @@
         "air_quality": "Open-Meteo Air Quality API（CAMS global ~40km 網格；僅兼容健康脈絡）；攝影煙霧採 ECCC FireWork＋CAMS global＋BlueSky Canada 獨立模型共識",
         "astronomy": "skyfield + de421（本地計算）"
       },
-      "fetched_at": "2026-12-10 15:36 CST"
+      "fetched_at": "2026-12-10 16:07 CST"
     },
     {
       "location_id": "three_sisters",
@@ -7594,7 +7599,7 @@
         "models": {
           "eccc_firework": {
             "source": "ECCC FireWork RAQDPS WCS",
-            "retrieval_time": "2026-12-10T21:36:26Z",
+            "retrieval_time": "2026-12-10T22:07:51Z",
             "provider_retrieval_time": null,
             "reference_time": "2026-12-10T12:00:00Z",
             "cycle_status": null,
@@ -7619,8 +7624,8 @@
           },
           "cams_global": {
             "source": "CAMS global via Open-Meteo",
-            "retrieval_time": "2026-12-10T21:36:26Z",
-            "provider_retrieval_time": "2026-12-10T21:36:26Z",
+            "retrieval_time": "2026-12-10T22:07:51Z",
+            "provider_retrieval_time": "2026-12-10T22:07:51Z",
             "reference_time": null,
             "cycle_status": "not_exposed_by_open_meteo",
             "valid_range": [
@@ -7645,34 +7650,34 @@
             "class": "CLEAN"
           },
           "bluesky_canada": {
-            "forecast_id": "BSC06CA12-07",
+            "forecast_id": "BSC12CA12-07",
             "raw_tflag_range": [
-              "2026-12-10T15:00:00Z",
-              "2026-12-12T17:00:00Z"
+              "2026-12-10T21:00:00Z",
+              "2026-12-12T23:00:00Z"
             ],
             "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
             "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
             "source": "BlueSky Canada HYSPLIT dispersion.nc",
-            "retrieval_time": "2026-12-10T21:36:26Z",
+            "retrieval_time": "2026-12-10T22:07:51Z",
             "provider_retrieval_time": null,
-            "reference_time": "2026-12-10T14:00:00Z",
+            "reference_time": "2026-12-10T20:00:00Z",
             "cycle_status": null,
             "valid_range": [
-              "2026-12-10T14:00:00Z",
-              "2026-12-12T16:00:00Z"
+              "2026-12-10T20:00:00Z",
+              "2026-12-12T22:00:00Z"
             ],
             "status": "ok",
             "units": "ug/m^3",
             "uncertainties": [],
             "valid": true,
-            "window_avg_pm2_5": 0.0038361366336735394,
+            "window_avg_pm2_5": 0.0033066663443325804,
             "window_range": [
-              0.001153889810666442,
-              0.0063704135827720165
+              0.0010774270631372929,
+              0.005736545193940401
             ],
             "neighbor_range": [
-              0.001101754722185433,
-              0.007838546298444271
+              0.0009639319614507258,
+              0.00711394427344203
             ],
             "class": "CLEAN"
           }
@@ -7716,8 +7721,7 @@
         "vetoes": [],
         "caps": [
           "雲模型分歧封頂：最大差距 88 個百分點",
-          "雲量封頂：平均雲分 26（≤35）",
-          "預報修訂不穩定"
+          "雲量封頂：平均雲分 26（≤35）"
         ]
       },
       "best_window": {
@@ -8608,16 +8612,7 @@
         "air_quality": "Open-Meteo Air Quality API（CAMS global ~40km 網格；僅兼容健康脈絡）；攝影煙霧採 ECCC FireWork＋CAMS global＋BlueSky Canada 獨立模型共識",
         "astronomy": "skyfield + de421（本地計算）"
       },
-      "fetched_at": "2026-12-10 15:36 CST",
-      "forecast_revision": {
-        "low_confidence": true,
-        "reasons": [
-          "best_window_shift"
-        ],
-        "max_cloud_shift_pct": 37,
-        "best_window_start_shift_hours": 3.0,
-        "prior_generated_utc": "2026-12-10T21:08:11+00:00"
-      }
+      "fetched_at": "2026-12-10 16:07 CST"
     },
     {
       "location_id": "bow_lake_east",
@@ -8833,7 +8828,7 @@
         "models": {
           "eccc_firework": {
             "source": "ECCC FireWork RAQDPS WCS",
-            "retrieval_time": "2026-12-10T21:36:27Z",
+            "retrieval_time": "2026-12-10T22:07:52Z",
             "provider_retrieval_time": null,
             "reference_time": "2026-12-10T12:00:00Z",
             "cycle_status": null,
@@ -8858,8 +8853,8 @@
           },
           "cams_global": {
             "source": "CAMS global via Open-Meteo",
-            "retrieval_time": "2026-12-10T21:36:27Z",
-            "provider_retrieval_time": "2026-12-10T21:36:27Z",
+            "retrieval_time": "2026-12-10T22:07:52Z",
+            "provider_retrieval_time": "2026-12-10T22:07:52Z",
             "reference_time": null,
             "cycle_status": "not_exposed_by_open_meteo",
             "valid_range": [
@@ -8884,34 +8879,34 @@
             "class": "CLEAN"
           },
           "bluesky_canada": {
-            "forecast_id": "BSC06CA12-07",
+            "forecast_id": "BSC12CA12-07",
             "raw_tflag_range": [
-              "2026-12-10T15:00:00Z",
-              "2026-12-12T17:00:00Z"
+              "2026-12-10T21:00:00Z",
+              "2026-12-12T23:00:00Z"
             ],
             "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
             "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
             "source": "BlueSky Canada HYSPLIT dispersion.nc",
-            "retrieval_time": "2026-12-10T21:36:27Z",
+            "retrieval_time": "2026-12-10T22:07:52Z",
             "provider_retrieval_time": null,
-            "reference_time": "2026-12-10T14:00:00Z",
+            "reference_time": "2026-12-10T20:00:00Z",
             "cycle_status": null,
             "valid_range": [
-              "2026-12-10T14:00:00Z",
-              "2026-12-12T16:00:00Z"
+              "2026-12-10T20:00:00Z",
+              "2026-12-12T22:00:00Z"
             ],
             "status": "ok",
             "units": "ug/m^3",
             "uncertainties": [],
             "valid": true,
-            "window_avg_pm2_5": 0.0031028566076062047,
+            "window_avg_pm2_5": 0.002808670347663932,
             "window_range": [
-              0.0009771906770765781,
-              0.0067838518880307674
+              0.0006801088456995785,
+              0.006469120737165213
             ],
             "neighbor_range": [
-              0.000682966026943177,
-              0.00915470253676176
+              0.00047426403034478426,
+              0.008803937584161758
             ],
             "class": "CLEAN"
           }
@@ -9847,7 +9842,7 @@
         "air_quality": "Open-Meteo Air Quality API（CAMS global ~40km 網格；僅兼容健康脈絡）；攝影煙霧採 ECCC FireWork＋CAMS global＋BlueSky Canada 獨立模型共識",
         "astronomy": "skyfield + de421（本地計算）"
       },
-      "fetched_at": "2026-12-10 15:36 CST"
+      "fetched_at": "2026-12-10 16:07 CST"
     },
     {
       "location_id": "rundle_forebay",
@@ -10063,7 +10058,7 @@
         "models": {
           "eccc_firework": {
             "source": "ECCC FireWork RAQDPS WCS",
-            "retrieval_time": "2026-12-10T21:36:28Z",
+            "retrieval_time": "2026-12-10T22:07:53Z",
             "provider_retrieval_time": null,
             "reference_time": "2026-12-10T12:00:00Z",
             "cycle_status": null,
@@ -10088,8 +10083,8 @@
           },
           "cams_global": {
             "source": "CAMS global via Open-Meteo",
-            "retrieval_time": "2026-12-10T21:36:28Z",
-            "provider_retrieval_time": "2026-12-10T21:36:28Z",
+            "retrieval_time": "2026-12-10T22:07:53Z",
+            "provider_retrieval_time": "2026-12-10T22:07:53Z",
             "reference_time": null,
             "cycle_status": "not_exposed_by_open_meteo",
             "valid_range": [
@@ -10114,34 +10109,34 @@
             "class": "CLEAN"
           },
           "bluesky_canada": {
-            "forecast_id": "BSC06CA12-07",
+            "forecast_id": "BSC12CA12-07",
             "raw_tflag_range": [
-              "2026-12-10T15:00:00Z",
-              "2026-12-12T17:00:00Z"
+              "2026-12-10T21:00:00Z",
+              "2026-12-12T23:00:00Z"
             ],
             "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
             "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
             "source": "BlueSky Canada HYSPLIT dispersion.nc",
-            "retrieval_time": "2026-12-10T21:36:28Z",
+            "retrieval_time": "2026-12-10T22:07:53Z",
             "provider_retrieval_time": null,
-            "reference_time": "2026-12-10T14:00:00Z",
+            "reference_time": "2026-12-10T20:00:00Z",
             "cycle_status": null,
             "valid_range": [
-              "2026-12-10T14:00:00Z",
-              "2026-12-12T16:00:00Z"
+              "2026-12-10T20:00:00Z",
+              "2026-12-12T22:00:00Z"
             ],
             "status": "ok",
             "units": "ug/m^3",
             "uncertainties": [],
             "valid": true,
-            "window_avg_pm2_5": 0.0038361366336735394,
+            "window_avg_pm2_5": 0.0033066663443325804,
             "window_range": [
-              0.001153889810666442,
-              0.0063704135827720165
+              0.0010774270631372929,
+              0.005736545193940401
             ],
             "neighbor_range": [
-              0.001101754722185433,
-              0.007838546298444271
+              0.0009639319614507258,
+              0.00711394427344203
             ],
             "class": "CLEAN"
           }
@@ -11075,7 +11070,7 @@
         "air_quality": "Open-Meteo Air Quality API（CAMS global ~40km 網格；僅兼容健康脈絡）；攝影煙霧採 ECCC FireWork＋CAMS global＋BlueSky Canada 獨立模型共識",
         "astronomy": "skyfield + de421（本地計算）"
       },
-      "fetched_at": "2026-12-10 15:36 CST"
+      "fetched_at": "2026-12-10 16:07 CST"
     },
     {
       "location_id": "upper_kananaskis",
@@ -11291,7 +11286,7 @@
         "models": {
           "eccc_firework": {
             "source": "ECCC FireWork RAQDPS WCS",
-            "retrieval_time": "2026-12-10T21:36:29Z",
+            "retrieval_time": "2026-12-10T22:07:54Z",
             "provider_retrieval_time": null,
             "reference_time": "2026-12-10T12:00:00Z",
             "cycle_status": null,
@@ -11316,8 +11311,8 @@
           },
           "cams_global": {
             "source": "CAMS global via Open-Meteo",
-            "retrieval_time": "2026-12-10T21:36:29Z",
-            "provider_retrieval_time": "2026-12-10T21:36:29Z",
+            "retrieval_time": "2026-12-10T22:07:54Z",
+            "provider_retrieval_time": "2026-12-10T22:07:54Z",
             "reference_time": null,
             "cycle_status": "not_exposed_by_open_meteo",
             "valid_range": [
@@ -11342,34 +11337,34 @@
             "class": "CLEAN"
           },
           "bluesky_canada": {
-            "forecast_id": "BSC06CA12-07",
+            "forecast_id": "BSC12CA12-07",
             "raw_tflag_range": [
-              "2026-12-10T15:00:00Z",
-              "2026-12-12T17:00:00Z"
+              "2026-12-10T21:00:00Z",
+              "2026-12-12T23:00:00Z"
             ],
             "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
             "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
             "source": "BlueSky Canada HYSPLIT dispersion.nc",
-            "retrieval_time": "2026-12-10T21:36:29Z",
+            "retrieval_time": "2026-12-10T22:07:54Z",
             "provider_retrieval_time": null,
-            "reference_time": "2026-12-10T14:00:00Z",
+            "reference_time": "2026-12-10T20:00:00Z",
             "cycle_status": null,
             "valid_range": [
-              "2026-12-10T14:00:00Z",
-              "2026-12-12T16:00:00Z"
+              "2026-12-10T20:00:00Z",
+              "2026-12-12T22:00:00Z"
             ],
             "status": "ok",
             "units": "ug/m^3",
             "uncertainties": [],
             "valid": true,
-            "window_avg_pm2_5": 0.004829957015597477,
+            "window_avg_pm2_5": 0.004080239011762807,
             "window_range": [
-              0.0011407845886424184,
-              0.006580096669495106
+              0.0010475091403350234,
+              0.006191064137965441
             ],
             "neighbor_range": [
-              0.0010657085804268718,
-              0.007584243547171354
+              0.0009773877682164311,
+              0.007140518166124821
             ],
             "class": "CLEAN"
           }
@@ -12304,7 +12299,7 @@
         "air_quality": "Open-Meteo Air Quality API（CAMS global ~40km 網格；僅兼容健康脈絡）；攝影煙霧採 ECCC FireWork＋CAMS global＋BlueSky Canada 獨立模型共識",
         "astronomy": "skyfield + de421（本地計算）"
       },
-      "fetched_at": "2026-12-10 15:36 CST"
+      "fetched_at": "2026-12-10 16:07 CST"
     },
     {
       "location_id": "castle_mountain",
@@ -12520,7 +12515,7 @@
         "models": {
           "eccc_firework": {
             "source": "ECCC FireWork RAQDPS WCS",
-            "retrieval_time": "2026-12-10T21:36:30Z",
+            "retrieval_time": "2026-12-10T22:07:55Z",
             "provider_retrieval_time": null,
             "reference_time": "2026-12-10T12:00:00Z",
             "cycle_status": null,
@@ -12545,8 +12540,8 @@
           },
           "cams_global": {
             "source": "CAMS global via Open-Meteo",
-            "retrieval_time": "2026-12-10T21:36:30Z",
-            "provider_retrieval_time": "2026-12-10T21:36:30Z",
+            "retrieval_time": "2026-12-10T22:07:55Z",
+            "provider_retrieval_time": "2026-12-10T22:07:55Z",
             "reference_time": null,
             "cycle_status": "not_exposed_by_open_meteo",
             "valid_range": [
@@ -12571,34 +12566,34 @@
             "class": "CLEAN"
           },
           "bluesky_canada": {
-            "forecast_id": "BSC06CA12-07",
+            "forecast_id": "BSC12CA12-07",
             "raw_tflag_range": [
-              "2026-12-10T15:00:00Z",
-              "2026-12-12T17:00:00Z"
+              "2026-12-10T21:00:00Z",
+              "2026-12-12T23:00:00Z"
             ],
             "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
             "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
             "source": "BlueSky Canada HYSPLIT dispersion.nc",
-            "retrieval_time": "2026-12-10T21:36:30Z",
+            "retrieval_time": "2026-12-10T22:07:55Z",
             "provider_retrieval_time": null,
-            "reference_time": "2026-12-10T14:00:00Z",
+            "reference_time": "2026-12-10T20:00:00Z",
             "cycle_status": null,
             "valid_range": [
-              "2026-12-10T14:00:00Z",
-              "2026-12-12T16:00:00Z"
+              "2026-12-10T20:00:00Z",
+              "2026-12-12T22:00:00Z"
             ],
             "status": "ok",
             "units": "ug/m^3",
             "uncertainties": [],
             "valid": true,
-            "window_avg_pm2_5": 0.0044669587827789094,
+            "window_avg_pm2_5": 0.003978272192538357,
             "window_range": [
-              0.0012954858830198646,
-              0.00962721649557352
+              0.0012373932404443622,
+              0.009052837267518044
             ],
             "neighbor_range": [
-              0.0012199379270896316,
-              0.011702912859618664
+              0.0011663234326988459,
+              0.011051194742321968
             ],
             "class": "CLEAN"
           }
@@ -13533,7 +13528,7 @@
         "air_quality": "Open-Meteo Air Quality API（CAMS global ~40km 網格；僅兼容健康脈絡）；攝影煙霧採 ECCC FireWork＋CAMS global＋BlueSky Canada 獨立模型共識",
         "astronomy": "skyfield + de421（本地計算）"
       },
-      "fetched_at": "2026-12-10 15:36 CST"
+      "fetched_at": "2026-12-10 16:07 CST"
     },
     {
       "location_id": "peyto_lake",
@@ -13749,7 +13744,7 @@
         "models": {
           "eccc_firework": {
             "source": "ECCC FireWork RAQDPS WCS",
-            "retrieval_time": "2026-12-10T21:36:31Z",
+            "retrieval_time": "2026-12-10T22:07:56Z",
             "provider_retrieval_time": null,
             "reference_time": "2026-12-10T12:00:00Z",
             "cycle_status": null,
@@ -13774,8 +13769,8 @@
           },
           "cams_global": {
             "source": "CAMS global via Open-Meteo",
-            "retrieval_time": "2026-12-10T21:36:31Z",
-            "provider_retrieval_time": "2026-12-10T21:36:31Z",
+            "retrieval_time": "2026-12-10T22:07:56Z",
+            "provider_retrieval_time": "2026-12-10T22:07:56Z",
             "reference_time": null,
             "cycle_status": "not_exposed_by_open_meteo",
             "valid_range": [
@@ -13800,34 +13795,34 @@
             "class": "CLEAN"
           },
           "bluesky_canada": {
-            "forecast_id": "BSC06CA12-07",
+            "forecast_id": "BSC12CA12-07",
             "raw_tflag_range": [
-              "2026-12-10T15:00:00Z",
-              "2026-12-12T17:00:00Z"
+              "2026-12-10T21:00:00Z",
+              "2026-12-12T23:00:00Z"
             ],
             "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
             "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
             "source": "BlueSky Canada HYSPLIT dispersion.nc",
-            "retrieval_time": "2026-12-10T21:36:31Z",
+            "retrieval_time": "2026-12-10T22:07:56Z",
             "provider_retrieval_time": null,
-            "reference_time": "2026-12-10T14:00:00Z",
+            "reference_time": "2026-12-10T20:00:00Z",
             "cycle_status": null,
             "valid_range": [
-              "2026-12-10T14:00:00Z",
-              "2026-12-12T16:00:00Z"
+              "2026-12-10T20:00:00Z",
+              "2026-12-12T22:00:00Z"
             ],
             "status": "ok",
             "units": "ug/m^3",
             "uncertainties": [],
             "valid": true,
-            "window_avg_pm2_5": 0.0028351937966922727,
+            "window_avg_pm2_5": 0.0025792480670273877,
             "window_range": [
-              0.000746079022064805,
-              0.005824114661663771
+              0.0004884888185188174,
+              0.005681588780134916
             ],
             "neighbor_range": [
-              0.0005223152693361044,
-              0.008269615471363068
+              0.0003408840566407889,
+              0.007991554215550423
             ],
             "class": "CLEAN"
           }
@@ -14763,7 +14758,7 @@
         "air_quality": "Open-Meteo Air Quality API（CAMS global ~40km 網格；僅兼容健康脈絡）；攝影煙霧採 ECCC FireWork＋CAMS global＋BlueSky Canada 獨立模型共識",
         "astronomy": "skyfield + de421（本地計算）"
       },
-      "fetched_at": "2026-12-10 15:36 CST"
+      "fetched_at": "2026-12-10 16:07 CST"
     },
     {
       "location_id": "moraine_lake",
@@ -14979,7 +14974,7 @@
         "models": {
           "eccc_firework": {
             "source": "ECCC FireWork RAQDPS WCS",
-            "retrieval_time": "2026-12-10T21:36:32Z",
+            "retrieval_time": "2026-12-10T22:07:57Z",
             "provider_retrieval_time": null,
             "reference_time": "2026-12-10T12:00:00Z",
             "cycle_status": null,
@@ -15004,8 +14999,8 @@
           },
           "cams_global": {
             "source": "CAMS global via Open-Meteo",
-            "retrieval_time": "2026-12-10T21:36:32Z",
-            "provider_retrieval_time": "2026-12-10T21:36:32Z",
+            "retrieval_time": "2026-12-10T22:07:57Z",
+            "provider_retrieval_time": "2026-12-10T22:07:57Z",
             "reference_time": null,
             "cycle_status": "not_exposed_by_open_meteo",
             "valid_range": [
@@ -15030,34 +15025,34 @@
             "class": "CLEAN"
           },
           "bluesky_canada": {
-            "forecast_id": "BSC06CA12-07",
+            "forecast_id": "BSC12CA12-07",
             "raw_tflag_range": [
-              "2026-12-10T15:00:00Z",
-              "2026-12-12T17:00:00Z"
+              "2026-12-10T21:00:00Z",
+              "2026-12-12T23:00:00Z"
             ],
             "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
             "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
             "source": "BlueSky Canada HYSPLIT dispersion.nc",
-            "retrieval_time": "2026-12-10T21:36:32Z",
+            "retrieval_time": "2026-12-10T22:07:57Z",
             "provider_retrieval_time": null,
-            "reference_time": "2026-12-10T14:00:00Z",
+            "reference_time": "2026-12-10T20:00:00Z",
             "cycle_status": null,
             "valid_range": [
-              "2026-12-10T14:00:00Z",
-              "2026-12-12T16:00:00Z"
+              "2026-12-10T20:00:00Z",
+              "2026-12-12T22:00:00Z"
             ],
             "status": "ok",
             "units": "ug/m^3",
             "uncertainties": [],
             "valid": true,
-            "window_avg_pm2_5": 0.004288962343707681,
+            "window_avg_pm2_5": 0.0038478024608383956,
             "window_range": [
-              0.0013787071220576763,
-              0.009685894474387169
+              0.0013361044693738222,
+              0.009162782691419125
             ],
             "neighbor_range": [
-              0.0013049162225797772,
-              0.011816286481916904
+              0.0010524977697059512,
+              0.01122451201081276
             ],
             "class": "CLEAN"
           }
@@ -15992,7 +15987,7 @@
         "air_quality": "Open-Meteo Air Quality API（CAMS global ~40km 網格；僅兼容健康脈絡）；攝影煙霧採 ECCC FireWork＋CAMS global＋BlueSky Canada 獨立模型共識",
         "astronomy": "skyfield + de421（本地計算）"
       },
-      "fetched_at": "2026-12-10 15:36 CST"
+      "fetched_at": "2026-12-10 16:07 CST"
     },
     {
       "location_id": "cascade_ponds",
@@ -16208,7 +16203,7 @@
         "models": {
           "eccc_firework": {
             "source": "ECCC FireWork RAQDPS WCS",
-            "retrieval_time": "2026-12-10T21:36:33Z",
+            "retrieval_time": "2026-12-10T22:07:58Z",
             "provider_retrieval_time": null,
             "reference_time": "2026-12-10T12:00:00Z",
             "cycle_status": null,
@@ -16233,8 +16228,8 @@
           },
           "cams_global": {
             "source": "CAMS global via Open-Meteo",
-            "retrieval_time": "2026-12-10T21:36:33Z",
-            "provider_retrieval_time": "2026-12-10T21:36:33Z",
+            "retrieval_time": "2026-12-10T22:07:58Z",
+            "provider_retrieval_time": "2026-12-10T22:07:58Z",
             "reference_time": null,
             "cycle_status": "not_exposed_by_open_meteo",
             "valid_range": [
@@ -16259,34 +16254,34 @@
             "class": "CLEAN"
           },
           "bluesky_canada": {
-            "forecast_id": "BSC06CA12-07",
+            "forecast_id": "BSC12CA12-07",
             "raw_tflag_range": [
-              "2026-12-10T15:00:00Z",
-              "2026-12-12T17:00:00Z"
+              "2026-12-10T21:00:00Z",
+              "2026-12-12T23:00:00Z"
             ],
             "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
             "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
             "source": "BlueSky Canada HYSPLIT dispersion.nc",
-            "retrieval_time": "2026-12-10T21:36:33Z",
+            "retrieval_time": "2026-12-10T22:07:58Z",
             "provider_retrieval_time": null,
-            "reference_time": "2026-12-10T14:00:00Z",
+            "reference_time": "2026-12-10T20:00:00Z",
             "cycle_status": null,
             "valid_range": [
-              "2026-12-10T14:00:00Z",
-              "2026-12-12T16:00:00Z"
+              "2026-12-10T20:00:00Z",
+              "2026-12-12T22:00:00Z"
             ],
             "status": "ok",
             "units": "ug/m^3",
             "uncertainties": [],
             "valid": true,
-            "window_avg_pm2_5": 0.0033122615333503256,
+            "window_avg_pm2_5": 0.002869472955353558,
             "window_range": [
-              0.0011461571557447314,
-              0.006357391830533743
+              0.0010797448921948671,
+              0.005828262772411108
             ],
             "neighbor_range": [
-              0.0010461851488798857,
-              0.008171823807060719
+              0.0007733955862931907,
+              0.007563621737062931
             ],
             "class": "CLEAN"
           }
@@ -17221,7 +17216,7 @@
         "air_quality": "Open-Meteo Air Quality API（CAMS global ~40km 網格；僅兼容健康脈絡）；攝影煙霧採 ECCC FireWork＋CAMS global＋BlueSky Canada 獨立模型共識",
         "astronomy": "skyfield + de421（本地計算）"
       },
-      "fetched_at": "2026-12-10 15:36 CST"
+      "fetched_at": "2026-12-10 16:07 CST"
     },
     {
       "location_id": "johnson_lake",
@@ -17437,7 +17432,7 @@
         "models": {
           "eccc_firework": {
             "source": "ECCC FireWork RAQDPS WCS",
-            "retrieval_time": "2026-12-10T21:36:34Z",
+            "retrieval_time": "2026-12-10T22:07:59Z",
             "provider_retrieval_time": null,
             "reference_time": "2026-12-10T12:00:00Z",
             "cycle_status": null,
@@ -17462,8 +17457,8 @@
           },
           "cams_global": {
             "source": "CAMS global via Open-Meteo",
-            "retrieval_time": "2026-12-10T21:36:34Z",
-            "provider_retrieval_time": "2026-12-10T21:36:34Z",
+            "retrieval_time": "2026-12-10T22:07:59Z",
+            "provider_retrieval_time": "2026-12-10T22:07:59Z",
             "reference_time": null,
             "cycle_status": "not_exposed_by_open_meteo",
             "valid_range": [
@@ -17488,34 +17483,34 @@
             "class": "CLEAN"
           },
           "bluesky_canada": {
-            "forecast_id": "BSC06CA12-07",
+            "forecast_id": "BSC12CA12-07",
             "raw_tflag_range": [
-              "2026-12-10T15:00:00Z",
-              "2026-12-12T17:00:00Z"
+              "2026-12-10T21:00:00Z",
+              "2026-12-12T23:00:00Z"
             ],
             "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
             "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
             "source": "BlueSky Canada HYSPLIT dispersion.nc",
-            "retrieval_time": "2026-12-10T21:36:34Z",
+            "retrieval_time": "2026-12-10T22:07:59Z",
             "provider_retrieval_time": null,
-            "reference_time": "2026-12-10T14:00:00Z",
+            "reference_time": "2026-12-10T20:00:00Z",
             "cycle_status": null,
             "valid_range": [
-              "2026-12-10T14:00:00Z",
-              "2026-12-12T16:00:00Z"
+              "2026-12-10T20:00:00Z",
+              "2026-12-12T22:00:00Z"
             ],
             "status": "ok",
             "units": "ug/m^3",
             "uncertainties": [],
             "valid": true,
-            "window_avg_pm2_5": 0.0030357420820599566,
+            "window_avg_pm2_5": 0.0026067608000280764,
             "window_range": [
-              0.001126237097196281,
-              0.005610205698758364
+              0.0010025454685091972,
+              0.005093987099826336
             ],
             "neighbor_range": [
-              0.0009241588413715363,
-              0.007292225491255522
+              0.0006653419113717973,
+              0.006697533652186394
             ],
             "class": "CLEAN"
           }
@@ -18450,7 +18445,7 @@
         "air_quality": "Open-Meteo Air Quality API（CAMS global ~40km 網格；僅兼容健康脈絡）；攝影煙霧採 ECCC FireWork＋CAMS global＋BlueSky Canada 獨立模型共識",
         "astronomy": "skyfield + de421（本地計算）"
       },
-      "fetched_at": "2026-12-10 15:36 CST"
+      "fetched_at": "2026-12-10 16:08 CST"
     },
     {
       "location_id": "wedge_pond",
@@ -18666,7 +18661,7 @@
         "models": {
           "eccc_firework": {
             "source": "ECCC FireWork RAQDPS WCS",
-            "retrieval_time": "2026-12-10T21:36:35Z",
+            "retrieval_time": "2026-12-10T22:08:00Z",
             "provider_retrieval_time": null,
             "reference_time": "2026-12-10T12:00:00Z",
             "cycle_status": null,
@@ -18691,8 +18686,8 @@
           },
           "cams_global": {
             "source": "CAMS global via Open-Meteo",
-            "retrieval_time": "2026-12-10T21:36:35Z",
-            "provider_retrieval_time": "2026-12-10T21:36:35Z",
+            "retrieval_time": "2026-12-10T22:08:00Z",
+            "provider_retrieval_time": "2026-12-10T22:08:00Z",
             "reference_time": null,
             "cycle_status": "not_exposed_by_open_meteo",
             "valid_range": [
@@ -18717,34 +18712,34 @@
             "class": "CLEAN"
           },
           "bluesky_canada": {
-            "forecast_id": "BSC06CA12-07",
+            "forecast_id": "BSC12CA12-07",
             "raw_tflag_range": [
-              "2026-12-10T15:00:00Z",
-              "2026-12-12T17:00:00Z"
+              "2026-12-10T21:00:00Z",
+              "2026-12-12T23:00:00Z"
             ],
             "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
             "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
             "source": "BlueSky Canada HYSPLIT dispersion.nc",
-            "retrieval_time": "2026-12-10T21:36:35Z",
+            "retrieval_time": "2026-12-10T22:08:00Z",
             "provider_retrieval_time": null,
-            "reference_time": "2026-12-10T14:00:00Z",
+            "reference_time": "2026-12-10T20:00:00Z",
             "cycle_status": null,
             "valid_range": [
-              "2026-12-10T14:00:00Z",
-              "2026-12-12T16:00:00Z"
+              "2026-12-10T20:00:00Z",
+              "2026-12-12T22:00:00Z"
             ],
             "status": "ok",
             "units": "ug/m^3",
             "uncertainties": [],
             "valid": true,
-            "window_avg_pm2_5": 0.004070000176747831,
+            "window_avg_pm2_5": 0.0034576785267115785,
             "window_range": [
-              0.0011184941977262497,
-              0.005854508839547634
+              0.0010366516653448343,
+              0.005170899443328381
             ],
             "neighbor_range": [
-              0.0010620331158861518,
-              0.0069463299587368965
+              0.0009813535725697875,
+              0.006361629813909531
             ],
             "class": "CLEAN"
           }
@@ -19679,7 +19674,7 @@
         "air_quality": "Open-Meteo Air Quality API（CAMS global ~40km 網格；僅兼容健康脈絡）；攝影煙霧採 ECCC FireWork＋CAMS global＋BlueSky Canada 獨立模型共識",
         "astronomy": "skyfield + de421（本地計算）"
       },
-      "fetched_at": "2026-12-10 15:36 CST"
+      "fetched_at": "2026-12-10 16:08 CST"
     },
     {
       "location_id": "mount_lorette_ponds",
@@ -19895,7 +19890,7 @@
         "models": {
           "eccc_firework": {
             "source": "ECCC FireWork RAQDPS WCS",
-            "retrieval_time": "2026-12-10T21:36:36Z",
+            "retrieval_time": "2026-12-10T22:08:01Z",
             "provider_retrieval_time": null,
             "reference_time": "2026-12-10T12:00:00Z",
             "cycle_status": null,
@@ -19920,8 +19915,8 @@
           },
           "cams_global": {
             "source": "CAMS global via Open-Meteo",
-            "retrieval_time": "2026-12-10T21:36:36Z",
-            "provider_retrieval_time": "2026-12-10T21:36:36Z",
+            "retrieval_time": "2026-12-10T22:08:01Z",
+            "provider_retrieval_time": "2026-12-10T22:08:01Z",
             "reference_time": null,
             "cycle_status": "not_exposed_by_open_meteo",
             "valid_range": [
@@ -19946,34 +19941,34 @@
             "class": "CLEAN"
           },
           "bluesky_canada": {
-            "forecast_id": "BSC06CA12-07",
+            "forecast_id": "BSC12CA12-07",
             "raw_tflag_range": [
-              "2026-12-10T15:00:00Z",
-              "2026-12-12T17:00:00Z"
+              "2026-12-10T21:00:00Z",
+              "2026-12-12T23:00:00Z"
             ],
             "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
             "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
             "source": "BlueSky Canada HYSPLIT dispersion.nc",
-            "retrieval_time": "2026-12-10T21:36:36Z",
+            "retrieval_time": "2026-12-10T22:08:01Z",
             "provider_retrieval_time": null,
-            "reference_time": "2026-12-10T14:00:00Z",
+            "reference_time": "2026-12-10T20:00:00Z",
             "cycle_status": null,
             "valid_range": [
-              "2026-12-10T14:00:00Z",
-              "2026-12-12T16:00:00Z"
+              "2026-12-10T20:00:00Z",
+              "2026-12-12T22:00:00Z"
             ],
             "status": "ok",
             "units": "ug/m^3",
             "uncertainties": [],
             "valid": true,
-            "window_avg_pm2_5": 0.0036185965694200536,
+            "window_avg_pm2_5": 0.003069423085365158,
             "window_range": [
-              0.001103946240618825,
-              0.005412539001554251
+              0.00102613412309438,
+              0.004743907134979963
             ],
             "neighbor_range": [
-              0.0010584346018731594,
-              0.006608260795474052
+              0.0009146560332737863,
+              0.005844368599355221
             ],
             "class": "CLEAN"
           }
@@ -20018,8 +20013,7 @@
           "雲量否決：建議窗口平均雲分 12（≤15，基本冚唪唥）"
         ],
         "caps": [
-          "雲模型分歧封頂：最大差距 100 個百分點",
-          "預報修訂不穩定"
+          "雲模型分歧封頂：最大差距 100 個百分點"
         ]
       },
       "best_window": {
@@ -20910,16 +20904,7 @@
         "air_quality": "Open-Meteo Air Quality API（CAMS global ~40km 網格；僅兼容健康脈絡）；攝影煙霧採 ECCC FireWork＋CAMS global＋BlueSky Canada 獨立模型共識",
         "astronomy": "skyfield + de421（本地計算）"
       },
-      "fetched_at": "2026-12-10 15:36 CST",
-      "forecast_revision": {
-        "low_confidence": true,
-        "reasons": [
-          "best_window_shift"
-        ],
-        "max_cloud_shift_pct": 25,
-        "best_window_start_shift_hours": 9.0,
-        "prior_generated_utc": "2026-12-10T21:08:11+00:00"
-      }
+      "fetched_at": "2026-12-10 16:08 CST"
     },
     {
       "location_id": "quarry_lake",
@@ -21135,7 +21120,7 @@
         "models": {
           "eccc_firework": {
             "source": "ECCC FireWork RAQDPS WCS",
-            "retrieval_time": "2026-12-10T21:36:37Z",
+            "retrieval_time": "2026-12-10T22:08:02Z",
             "provider_retrieval_time": null,
             "reference_time": "2026-12-10T12:00:00Z",
             "cycle_status": null,
@@ -21160,8 +21145,8 @@
           },
           "cams_global": {
             "source": "CAMS global via Open-Meteo",
-            "retrieval_time": "2026-12-10T21:36:37Z",
-            "provider_retrieval_time": "2026-12-10T21:36:37Z",
+            "retrieval_time": "2026-12-10T22:08:02Z",
+            "provider_retrieval_time": "2026-12-10T22:08:02Z",
             "reference_time": null,
             "cycle_status": "not_exposed_by_open_meteo",
             "valid_range": [
@@ -21186,34 +21171,34 @@
             "class": "CLEAN"
           },
           "bluesky_canada": {
-            "forecast_id": "BSC06CA12-07",
+            "forecast_id": "BSC12CA12-07",
             "raw_tflag_range": [
-              "2026-12-10T15:00:00Z",
-              "2026-12-12T17:00:00Z"
+              "2026-12-10T21:00:00Z",
+              "2026-12-12T23:00:00Z"
             ],
             "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
             "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
             "source": "BlueSky Canada HYSPLIT dispersion.nc",
-            "retrieval_time": "2026-12-10T21:36:37Z",
+            "retrieval_time": "2026-12-10T22:08:02Z",
             "provider_retrieval_time": null,
-            "reference_time": "2026-12-10T14:00:00Z",
+            "reference_time": "2026-12-10T20:00:00Z",
             "cycle_status": null,
             "valid_range": [
-              "2026-12-10T14:00:00Z",
-              "2026-12-12T16:00:00Z"
+              "2026-12-10T20:00:00Z",
+              "2026-12-12T22:00:00Z"
             ],
             "status": "ok",
             "units": "ug/m^3",
             "uncertainties": [],
             "valid": true,
-            "window_avg_pm2_5": 0.0038361366336735394,
+            "window_avg_pm2_5": 0.0033066663443325804,
             "window_range": [
-              0.001153889810666442,
-              0.0063704135827720165
+              0.0010774270631372929,
+              0.005736545193940401
             ],
             "neighbor_range": [
-              0.001101754722185433,
-              0.007838546298444271
+              0.0009639319614507258,
+              0.00711394427344203
             ],
             "class": "CLEAN"
           }
@@ -22148,7 +22133,7 @@
         "air_quality": "Open-Meteo Air Quality API（CAMS global ~40km 網格；僅兼容健康脈絡）；攝影煙霧採 ECCC FireWork＋CAMS global＋BlueSky Canada 獨立模型共識",
         "astronomy": "skyfield + de421（本地計算）"
       },
-      "fetched_at": "2026-12-10 15:36 CST"
+      "fetched_at": "2026-12-10 16:08 CST"
     }
   ],
   "best_location_id": "rundle_forebay",
@@ -23432,7 +23417,7 @@
   ],
   "daylight": {
     "date": "2026-12-11",
-    "generated_at": "2026-12-10 15:40 亞伯達日光節約時間",
+    "generated_at": "2026-12-10 16:08 亞伯達日光節約時間",
     "method": "雲 50%（色彩雲層×地平線開口）／煙 30%（ECCC FireWork＋CAMS global＋BlueSky Canada PM2.5 模型共識；健康 AQI 分列）／風 20%（倒影，best_match 與 ECMWF 雙模型對比取保守值）",
     "terrain_disclaimer": "火燒雲機率為條件估算，無法保證。列入日出／日落評估只代表天氣條件可比較，不代表該機位構圖或山體受光已核實。DEM 直射光為地形模型，精確腳架點、樹木與現場實測優先。",
     "points": [
@@ -23548,7 +23533,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:36:40Z",
+                  "retrieval_time": "2026-12-10T22:08:05Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -23573,8 +23558,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:38:43Z",
-                  "provider_retrieval_time": "2026-12-10T21:38:43Z",
+                  "retrieval_time": "2026-12-10T22:08:05Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:05Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -23599,34 +23584,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:38:43Z",
+                  "retrieval_time": "2026-12-10T22:08:05Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.012548550963401794,
+                  "window_avg_pm2_5": 0.012266986072063446,
                   "window_range": [
-                    0.007536108605563641,
-                    0.016660606488585472
+                    0.007394785061478615,
+                    0.016545021906495094
                   ],
                   "neighbor_range": [
-                    0.00620875833556056,
-                    0.019601617008447647
+                    0.006099590100347996,
+                    0.01944839581847191
                   ],
                   "class": "CLEAN"
                 }
@@ -23796,7 +23781,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:38:44Z",
+                  "retrieval_time": "2026-12-10T22:08:06Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -23821,8 +23806,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:38:58Z",
-                  "provider_retrieval_time": "2026-12-10T21:38:58Z",
+                  "retrieval_time": "2026-12-10T22:08:06Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:06Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -23847,34 +23832,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:38:58Z",
+                  "retrieval_time": "2026-12-10T22:08:06Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.0016360860705996554,
+                  "window_avg_pm2_5": 0.0012710460772116978,
                   "window_range": [
-                    0.0015217424370348454,
-                    0.0017602192237973213
+                    0.0010693693766370416,
+                    0.0016461183549836278
                   ],
                   "neighbor_range": [
-                    0.001192512921988964,
-                    0.0021249486599117517
+                    0.0008084979490377009,
+                    0.001999356783926487
                   ],
                   "class": "CLEAN"
                 }
@@ -24057,7 +24042,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:38:59Z",
+                  "retrieval_time": "2026-12-10T22:08:07Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -24082,8 +24067,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:39:12Z",
-                  "provider_retrieval_time": "2026-12-10T21:39:12Z",
+                  "retrieval_time": "2026-12-10T22:08:07Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:07Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -24108,34 +24093,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:39:12Z",
+                  "retrieval_time": "2026-12-10T22:08:07Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.014345130184665322,
+                  "window_avg_pm2_5": 0.014017062028869987,
                   "window_range": [
-                    0.009699816815555096,
-                    0.01848757080733776
+                    0.009510880336165428,
+                    0.0182721558958292
                   ],
                   "neighbor_range": [
-                    0.00759187201038003,
-                    0.022406894713640213
+                    0.007443125359714031,
+                    0.02213718369603157
                   ],
                   "class": "CLEAN"
                 }
@@ -24306,7 +24291,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:39:12Z",
+                  "retrieval_time": "2026-12-10T22:08:08Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -24331,8 +24316,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:39:12Z",
-                  "provider_retrieval_time": "2026-12-10T21:39:12Z",
+                  "retrieval_time": "2026-12-10T22:08:08Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:08Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -24357,34 +24342,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:39:12Z",
+                  "retrieval_time": "2026-12-10T22:08:08Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.0015565438273673256,
+                  "window_avg_pm2_5": 0.0011858154321089387,
                   "window_range": [
-                    0.0014575625536963344,
-                    0.0016920908819884062
+                    0.0010593386832624674,
+                    0.0013420367613434792
                   ],
                   "neighbor_range": [
-                    0.0011723291827365756,
-                    0.0021078307181596756
+                    0.0007908166735433042,
+                    0.001587522798217833
                   ],
                   "class": "CLEAN"
                 }
@@ -24566,7 +24551,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:39:13Z",
+                  "retrieval_time": "2026-12-10T22:08:09Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -24591,8 +24576,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:39:13Z",
-                  "provider_retrieval_time": "2026-12-10T21:39:13Z",
+                  "retrieval_time": "2026-12-10T22:08:09Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:09Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -24617,34 +24602,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:39:13Z",
+                  "retrieval_time": "2026-12-10T22:08:09Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.02040462801232934,
+                  "window_avg_pm2_5": 0.020090855658054352,
                   "window_range": [
-                    0.011861074715852737,
-                    0.025814855471253395
+                    0.011660818010568619,
+                    0.02528778463602066
                   ],
                   "neighbor_range": [
-                    0.007741004228591919,
-                    0.03318296745419502
+                    0.0075781033374369144,
+                    0.03253839910030365
                   ],
                   "class": "CLEAN"
                 }
@@ -24813,7 +24798,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:39:14Z",
+                  "retrieval_time": "2026-12-10T22:08:09Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -24838,8 +24823,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:39:14Z",
-                  "provider_retrieval_time": "2026-12-10T21:39:14Z",
+                  "retrieval_time": "2026-12-10T22:08:09Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:09Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -24864,34 +24849,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:39:14Z",
+                  "retrieval_time": "2026-12-10T22:08:09Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.0012819292799880107,
+                  "window_avg_pm2_5": 0.0009682683933836719,
                   "window_range": [
-                    0.0011739962501451373,
-                    0.0014001097297295928
+                    0.0008796266047284007,
+                    0.0010820466559380293
                   ],
                   "neighbor_range": [
-                    0.0008663392509333789,
-                    0.0018040499417111278
+                    0.0006258826470002532,
+                    0.0014087427407503128
                   ],
                   "class": "CLEAN"
                 }
@@ -25073,7 +25058,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:39:15Z",
+                  "retrieval_time": "2026-12-10T22:08:10Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -25098,8 +25083,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:15Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:15Z",
+                  "retrieval_time": "2026-12-10T22:08:10Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:10Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -25124,34 +25109,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:15Z",
+                  "retrieval_time": "2026-12-10T22:08:10Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.027226263657212257,
+                  "window_avg_pm2_5": 0.02702473122626543,
                   "window_range": [
-                    0.01230551302433014,
-                    0.03898060694336891
+                    0.012136884965002537,
+                    0.038614410907030106
                   ],
                   "neighbor_range": [
-                    0.006135086063295603,
-                    0.056761693209409714
+                    0.005999509710818529,
+                    0.05631154030561447
                   ],
                   "class": "CLEAN"
                 }
@@ -25159,7 +25144,7 @@
               "consensus": {
                 "status": "VERIFIED_CLEAN",
                 "confidence": "high",
-                "consensus_pm2_5": 0.027226263657212257,
+                "consensus_pm2_5": 0.02702473122626543,
                 "photography_smoke_score": 100,
                 "veto": false,
                 "reason": "Model classes: CLEAN, CLEAN, CLEAN.",
@@ -25321,7 +25306,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:16Z",
+                  "retrieval_time": "2026-12-10T22:08:11Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -25346,8 +25331,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:16Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:16Z",
+                  "retrieval_time": "2026-12-10T22:08:11Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:11Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -25372,34 +25357,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:16Z",
+                  "retrieval_time": "2026-12-10T22:08:11Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.0008063271913367013,
+                  "window_avg_pm2_5": 0.0005919105024076998,
                   "window_range": [
-                    0.0006715688505209982,
-                    0.001007373328320682
+                    0.0004693075898103416,
+                    0.000690488435793668
                   ],
                   "neighbor_range": [
-                    0.0004606402071658522,
-                    0.0015945847844704986
+                    0.00030830601463094354,
+                    0.0012136095901951194
                   ],
                   "class": "CLEAN"
                 }
@@ -25583,7 +25568,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:17Z",
+                  "retrieval_time": "2026-12-10T22:08:12Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -25608,8 +25593,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:17Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:17Z",
+                  "retrieval_time": "2026-12-10T22:08:12Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:12Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -25634,34 +25619,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:17Z",
+                  "retrieval_time": "2026-12-10T22:08:12Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.01100454991683364,
+                  "window_avg_pm2_5": 0.010785511539628109,
                   "window_range": [
-                    0.005861348006874323,
-                    0.015373222529888153
+                    0.005769199226051569,
+                    0.015348687767982483
                   ],
                   "neighbor_range": [
-                    0.004953238181769848,
-                    0.017872732132673264
+                    0.004884401336312294,
+                    0.017829040065407753
                   ],
                   "class": "CLEAN"
                 }
@@ -25831,7 +25816,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:18Z",
+                  "retrieval_time": "2026-12-10T22:08:13Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -25856,8 +25841,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:18Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:18Z",
+                  "retrieval_time": "2026-12-10T22:08:13Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:13Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -25882,34 +25867,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:18Z",
+                  "retrieval_time": "2026-12-10T22:08:13Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.0018755286776771147,
+                  "window_avg_pm2_5": 0.0015292531655480464,
                   "window_range": [
-                    0.0015359580283984542,
-                    0.0024651563726365566
+                    0.0010328228818252683,
+                    0.0023582715075463057
                   ],
                   "neighbor_range": [
-                    0.0011700136819854379,
-                    0.0029458303470164537
+                    0.000753597472794354,
+                    0.002831179415807128
                   ],
                   "class": "CLEAN"
                 }
@@ -26112,7 +26097,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:21Z",
+                  "retrieval_time": "2026-12-10T22:08:15Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -26137,8 +26122,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:21Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:21Z",
+                  "retrieval_time": "2026-12-10T22:08:15Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:15Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -26163,34 +26148,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:21Z",
+                  "retrieval_time": "2026-12-10T22:08:15Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.008109382120892406,
+                  "window_avg_pm2_5": 0.007911148946732283,
                   "window_range": [
-                    0.004500910639762878,
-                    0.012715085409581661
+                    0.004303316120058298,
+                    0.01264921948313713
                   ],
                   "neighbor_range": [
-                    0.0031733850482851267,
-                    0.015624700114130974
+                    0.003026125952601433,
+                    0.015539285726845264
                   ],
                   "class": "CLEAN"
                 }
@@ -26359,7 +26344,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:21Z",
+                  "retrieval_time": "2026-12-10T22:08:16Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -26384,8 +26369,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:21Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:21Z",
+                  "retrieval_time": "2026-12-10T22:08:16Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:16Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -26410,34 +26395,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:21Z",
+                  "retrieval_time": "2026-12-10T22:08:16Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.001317576893294851,
+                  "window_avg_pm2_5": 0.0010349385750790436,
                   "window_range": [
-                    0.0011353183072060347,
-                    0.0016751898219808936
+                    0.0007280471618287265,
+                    0.0015930274967104197
                   ],
                   "neighbor_range": [
-                    0.0008448045700788498,
-                    0.0021639522165060043
+                    0.0005047626327723265,
+                    0.002073682378977537
                   ],
                   "class": "CLEAN"
                 }
@@ -26620,7 +26605,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:22Z",
+                  "retrieval_time": "2026-12-10T22:08:17Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -26645,8 +26630,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:22Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:22Z",
+                  "retrieval_time": "2026-12-10T22:08:17Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:17Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -26671,34 +26656,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:22Z",
+                  "retrieval_time": "2026-12-10T22:08:17Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.02040462801232934,
+                  "window_avg_pm2_5": 0.020090855658054352,
                   "window_range": [
-                    0.011861074715852737,
-                    0.025814855471253395
+                    0.011660818010568619,
+                    0.02528778463602066
                   ],
                   "neighbor_range": [
-                    0.007741004228591919,
-                    0.03318296745419502
+                    0.0075781033374369144,
+                    0.03253839910030365
                   ],
                   "class": "CLEAN"
                 }
@@ -26869,7 +26854,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:23Z",
+                  "retrieval_time": "2026-12-10T22:08:18Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -26894,8 +26879,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:23Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:23Z",
+                  "retrieval_time": "2026-12-10T22:08:18Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:18Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -26920,34 +26905,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:23Z",
+                  "retrieval_time": "2026-12-10T22:08:18Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.0012819292799880107,
+                  "window_avg_pm2_5": 0.0009682683933836719,
                   "window_range": [
-                    0.0011739962501451373,
-                    0.0014001097297295928
+                    0.0008796266047284007,
+                    0.0010820466559380293
                   ],
                   "neighbor_range": [
-                    0.0008663392509333789,
-                    0.0018040499417111278
+                    0.0006258826470002532,
+                    0.0014087427407503128
                   ],
                   "class": "CLEAN"
                 }
@@ -27128,7 +27113,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:24Z",
+                  "retrieval_time": "2026-12-10T22:08:19Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -27153,8 +27138,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:24Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:24Z",
+                  "retrieval_time": "2026-12-10T22:08:19Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:19Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -27179,34 +27164,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:24Z",
+                  "retrieval_time": "2026-12-10T22:08:19Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.009312205947935581,
+                  "window_avg_pm2_5": 0.009113759888956944,
                   "window_range": [
-                    0.005564947612583637,
-                    0.012715085409581661
+                    0.005472408141940832,
+                    0.01264921948313713
                   ],
                   "neighbor_range": [
-                    0.004334324039518833,
-                    0.015624700114130974
+                    0.004261711612343788,
+                    0.015539285726845264
                   ],
                   "class": "CLEAN"
                 }
@@ -27376,7 +27361,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:25Z",
+                  "retrieval_time": "2026-12-10T22:08:20Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -27401,8 +27386,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:25Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:25Z",
+                  "retrieval_time": "2026-12-10T22:08:20Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:20Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -27427,34 +27412,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:25Z",
+                  "retrieval_time": "2026-12-10T22:08:20Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.001317576893294851,
+                  "window_avg_pm2_5": 0.0010349385750790436,
                   "window_range": [
-                    0.0011353183072060347,
-                    0.0016751898219808936
+                    0.0007280471618287265,
+                    0.0015930274967104197
                   ],
                   "neighbor_range": [
-                    0.0008448045700788498,
-                    0.0021639522165060043
+                    0.0005047626327723265,
+                    0.002073682378977537
                   ],
                   "class": "CLEAN"
                 }
@@ -27637,7 +27622,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:26Z",
+                  "retrieval_time": "2026-12-10T22:08:21Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -27662,8 +27647,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:26Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:26Z",
+                  "retrieval_time": "2026-12-10T22:08:21Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:21Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -27688,34 +27673,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:26Z",
+                  "retrieval_time": "2026-12-10T22:08:21Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.01100454991683364,
+                  "window_avg_pm2_5": 0.010785511539628109,
                   "window_range": [
-                    0.005861348006874323,
-                    0.015373222529888153
+                    0.005769199226051569,
+                    0.015348687767982483
                   ],
                   "neighbor_range": [
-                    0.004953238181769848,
-                    0.017872732132673264
+                    0.004884401336312294,
+                    0.017829040065407753
                   ],
                   "class": "CLEAN"
                 }
@@ -27885,7 +27870,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:27Z",
+                  "retrieval_time": "2026-12-10T22:08:21Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -27910,8 +27895,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:27Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:27Z",
+                  "retrieval_time": "2026-12-10T22:08:21Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:21Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -27936,34 +27921,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:27Z",
+                  "retrieval_time": "2026-12-10T22:08:21Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.0018755286776771147,
+                  "window_avg_pm2_5": 0.0015292531655480464,
                   "window_range": [
-                    0.0015359580283984542,
-                    0.0024651563726365566
+                    0.0010328228818252683,
+                    0.0023582715075463057
                   ],
                   "neighbor_range": [
-                    0.0011700136819854379,
-                    0.0029458303470164537
+                    0.000753597472794354,
+                    0.002831179415807128
                   ],
                   "class": "CLEAN"
                 }
@@ -28145,7 +28130,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:28Z",
+                  "retrieval_time": "2026-12-10T22:08:22Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -28170,8 +28155,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:28Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:28Z",
+                  "retrieval_time": "2026-12-10T22:08:22Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:22Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -28196,34 +28181,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:28Z",
+                  "retrieval_time": "2026-12-10T22:08:22Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.025416881777346134,
+                  "window_avg_pm2_5": 0.02515076589770615,
                   "window_range": [
-                    0.012374306097626686,
-                    0.035423263907432556
+                    0.012192384339869022,
+                    0.03500751405954361
                   ],
                   "neighbor_range": [
-                    0.00674202386289835,
-                    0.049057748168706894
+                    0.00659628352150321,
+                    0.048546530306339264
                   ],
                   "class": "CLEAN"
                 }
@@ -28231,7 +28216,7 @@
               "consensus": {
                 "status": "VERIFIED_CLEAN",
                 "confidence": "high",
-                "consensus_pm2_5": 0.025416881777346134,
+                "consensus_pm2_5": 0.02515076589770615,
                 "photography_smoke_score": 100,
                 "veto": false,
                 "reason": "Model classes: CLEAN, CLEAN, CLEAN.",
@@ -28393,7 +28378,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:29Z",
+                  "retrieval_time": "2026-12-10T22:08:23Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -28418,8 +28403,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:29Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:29Z",
+                  "retrieval_time": "2026-12-10T22:08:23Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:23Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -28444,34 +28429,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:29Z",
+                  "retrieval_time": "2026-12-10T22:08:23Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.0009354996727779508,
+                  "window_avg_pm2_5": 0.000690139519671599,
                   "window_range": [
-                    0.0008376326295547187,
-                    0.001064135110937059
+                    0.0005960813723504543,
+                    0.000771104940213263
                   ],
                   "neighbor_range": [
-                    0.0005853897309862077,
-                    0.0016817467985674739
+                    0.0003978319000452757,
+                    0.0012489593354985118
                   ],
                   "class": "CLEAN"
                 }
@@ -28653,7 +28638,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:30Z",
+                  "retrieval_time": "2026-12-10T22:08:24Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -28678,8 +28663,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:30Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:30Z",
+                  "retrieval_time": "2026-12-10T22:08:24Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:24Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -28704,34 +28689,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:30Z",
+                  "retrieval_time": "2026-12-10T22:08:24Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.010124824475497007,
+                  "window_avg_pm2_5": 0.009901280204455057,
                   "window_range": [
-                    0.00620875833556056,
-                    0.013600473292171955
+                    0.006099590100347996,
+                    0.013510474935173988
                   ],
                   "neighbor_range": [
-                    0.004853154998272657,
-                    0.016660606488585472
+                    0.004769143182784319,
+                    0.016545021906495094
                   ],
                   "class": "CLEAN"
                 }
@@ -28901,7 +28886,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:30Z",
+                  "retrieval_time": "2026-12-10T22:08:25Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -28926,8 +28911,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:30Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:30Z",
+                  "retrieval_time": "2026-12-10T22:08:25Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:25Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -28952,34 +28937,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:30Z",
+                  "retrieval_time": "2026-12-10T22:08:25Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.0013336209425081809,
+                  "window_avg_pm2_5": 0.0010332573826114337,
                   "window_range": [
-                    0.001192512921988964,
-                    0.0015610421542078257
+                    0.0008084979490377009,
+                    0.0014722058549523354
                   ],
                   "neighbor_range": [
-                    0.0009081988246180117,
-                    0.001988727366551757
+                    0.0005655137938447297,
+                    0.00189062743447721
                   ],
                   "class": "CLEAN"
                 }
@@ -29160,7 +29145,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:31Z",
+                  "retrieval_time": "2026-12-10T22:08:26Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -29185,8 +29170,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:31Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:31Z",
+                  "retrieval_time": "2026-12-10T22:08:26Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:26Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -29211,34 +29196,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:31Z",
+                  "retrieval_time": "2026-12-10T22:08:26Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.007340838853269816,
+                  "window_avg_pm2_5": 0.007173493225127459,
                   "window_range": [
-                    0.004266665782779455,
-                    0.012715085409581661
+                    0.004222870338708162,
+                    0.01264921948313713
                   ],
                   "neighbor_range": [
-                    0.0030094448011368513,
-                    0.015624700114130974
+                    0.002981239464133978,
+                    0.015539285726845264
                   ],
                   "class": "CLEAN"
                 }
@@ -29408,7 +29393,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:32Z",
+                  "retrieval_time": "2026-12-10T22:08:27Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -29433,8 +29418,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:32Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:32Z",
+                  "retrieval_time": "2026-12-10T22:08:27Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:27Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -29459,34 +29444,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:32Z",
+                  "retrieval_time": "2026-12-10T22:08:27Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.001317576893294851,
+                  "window_avg_pm2_5": 0.0010349385750790436,
                   "window_range": [
-                    0.0011353183072060347,
-                    0.0016751898219808936
+                    0.0007280471618287265,
+                    0.0015930274967104197
                   ],
                   "neighbor_range": [
-                    0.0008448045700788498,
-                    0.0021639522165060043
+                    0.0005047626327723265,
+                    0.002073682378977537
                   ],
                   "class": "CLEAN"
                 }
@@ -29670,7 +29655,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:33Z",
+                  "retrieval_time": "2026-12-10T22:08:28Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -29695,8 +29680,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:33Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:33Z",
+                  "retrieval_time": "2026-12-10T22:08:28Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:28Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -29721,34 +29706,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:33Z",
+                  "retrieval_time": "2026-12-10T22:08:28Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.01100454991683364,
+                  "window_avg_pm2_5": 0.010785511539628109,
                   "window_range": [
-                    0.005861348006874323,
-                    0.015373222529888153
+                    0.005769199226051569,
+                    0.015348687767982483
                   ],
                   "neighbor_range": [
-                    0.004953238181769848,
-                    0.017872732132673264
+                    0.004884401336312294,
+                    0.017829040065407753
                   ],
                   "class": "CLEAN"
                 }
@@ -29936,7 +29921,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:35Z",
+                  "retrieval_time": "2026-12-10T22:08:29Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -29961,8 +29946,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:35Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:35Z",
+                  "retrieval_time": "2026-12-10T22:08:29Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:29Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -29987,34 +29972,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:35Z",
+                  "retrieval_time": "2026-12-10T22:08:29Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.00920661324635148,
+                  "window_avg_pm2_5": 0.008963046269491315,
                   "window_range": [
-                    0.003780077677220106,
-                    0.017812497913837433
+                    0.003683852730318904,
+                    0.01787351630628109
                   ],
                   "neighbor_range": [
-                    0.0031963600777089596,
-                    0.01931743696331978
+                    0.0031256673391908407,
+                    0.019350441172719002
                   ],
                   "class": "CLEAN"
                 }
@@ -30184,7 +30169,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:36Z",
+                  "retrieval_time": "2026-12-10T22:08:30Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -30209,8 +30194,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:36Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:36Z",
+                  "retrieval_time": "2026-12-10T22:08:30Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:30Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -30235,34 +30220,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:36Z",
+                  "retrieval_time": "2026-12-10T22:08:30Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.0028209914453327656,
+                  "window_avg_pm2_5": 0.0023449677197883525,
                   "window_range": [
-                    0.002392404479905963,
-                    0.0034381127916276455
+                    0.0017087152227759361,
+                    0.0032794796861708164
                   ],
                   "neighbor_range": [
-                    0.0019991896115243435,
-                    0.0036994097754359245
+                    0.0014243527548387647,
+                    0.0035737878642976284
                   ],
                   "class": "CLEAN"
                 }
@@ -30444,7 +30429,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:37Z",
+                  "retrieval_time": "2026-12-10T22:08:31Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -30469,8 +30454,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:37Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:37Z",
+                  "retrieval_time": "2026-12-10T22:08:31Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:31Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -30495,34 +30480,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:37Z",
+                  "retrieval_time": "2026-12-10T22:08:31Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.025416881777346134,
+                  "window_avg_pm2_5": 0.02515076589770615,
                   "window_range": [
-                    0.012374306097626686,
-                    0.035423263907432556
+                    0.012192384339869022,
+                    0.03500751405954361
                   ],
                   "neighbor_range": [
-                    0.00674202386289835,
-                    0.049057748168706894
+                    0.00659628352150321,
+                    0.048546530306339264
                   ],
                   "class": "CLEAN"
                 }
@@ -30530,7 +30515,7 @@
               "consensus": {
                 "status": "VERIFIED_CLEAN",
                 "confidence": "high",
-                "consensus_pm2_5": 0.025416881777346134,
+                "consensus_pm2_5": 0.02515076589770615,
                 "photography_smoke_score": 100,
                 "veto": false,
                 "reason": "Model classes: CLEAN, CLEAN, CLEAN.",
@@ -30692,7 +30677,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:37Z",
+                  "retrieval_time": "2026-12-10T22:08:32Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -30717,8 +30702,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:37Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:37Z",
+                  "retrieval_time": "2026-12-10T22:08:32Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:32Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -30743,34 +30728,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:37Z",
+                  "retrieval_time": "2026-12-10T22:08:32Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.0009354996727779508,
+                  "window_avg_pm2_5": 0.000690139519671599,
                   "window_range": [
-                    0.0008376326295547187,
-                    0.001064135110937059
+                    0.0005960813723504543,
+                    0.000771104940213263
                   ],
                   "neighbor_range": [
-                    0.0005853897309862077,
-                    0.0016817467985674739
+                    0.0003978319000452757,
+                    0.0012489593354985118
                   ],
                   "class": "CLEAN"
                 }
@@ -30974,7 +30959,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:40Z",
+                  "retrieval_time": "2026-12-10T22:08:34Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -30999,8 +30984,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:40Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:40Z",
+                  "retrieval_time": "2026-12-10T22:08:34Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:34Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -31025,34 +31010,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:40Z",
+                  "retrieval_time": "2026-12-10T22:08:34Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.00774977752007544,
+                  "window_avg_pm2_5": 0.007578160054981709,
                   "window_range": [
-                    0.0030392927583307028,
-                    0.014829081483185291
+                    0.00298344437032938,
+                    0.014859684742987156
                   ],
                   "neighbor_range": [
-                    0.002294446574524045,
-                    0.017071403563022614
+                    0.002257052343338728,
+                    0.017092064023017883
                   ],
                   "class": "CLEAN"
                 }
@@ -31221,7 +31206,7 @@
               "models": {
                 "eccc_firework": {
                   "source": "ECCC FireWork RAQDPS WCS",
-                  "retrieval_time": "2026-12-10T21:40:41Z",
+                  "retrieval_time": "2026-12-10T22:08:35Z",
                   "provider_retrieval_time": null,
                   "reference_time": "2026-12-10T12:00:00Z",
                   "cycle_status": null,
@@ -31246,8 +31231,8 @@
                 },
                 "cams_global": {
                   "source": "CAMS global via Open-Meteo",
-                  "retrieval_time": "2026-12-10T21:40:41Z",
-                  "provider_retrieval_time": "2026-12-10T21:40:41Z",
+                  "retrieval_time": "2026-12-10T22:08:35Z",
+                  "provider_retrieval_time": "2026-12-10T22:08:35Z",
                   "reference_time": null,
                   "cycle_status": "not_exposed_by_open_meteo",
                   "valid_range": [
@@ -31272,34 +31257,34 @@
                   "class": "CLEAN"
                 },
                 "bluesky_canada": {
-                  "forecast_id": "BSC06CA12-07",
+                  "forecast_id": "BSC12CA12-07",
                   "raw_tflag_range": [
-                    "2026-12-10T15:00:00Z",
-                    "2026-12-12T17:00:00Z"
+                    "2026-12-10T21:00:00Z",
+                    "2026-12-12T23:00:00Z"
                   ],
                   "tflag_semantics": "interval_end; valid_time = TFLAG - PT1H",
                   "fire_locations_url": "https://firesmoke.ca/forecasts/current/fire_locations.kml",
                   "source": "BlueSky Canada HYSPLIT dispersion.nc",
-                  "retrieval_time": "2026-12-10T21:40:41Z",
+                  "retrieval_time": "2026-12-10T22:08:35Z",
                   "provider_retrieval_time": null,
-                  "reference_time": "2026-12-10T14:00:00Z",
+                  "reference_time": "2026-12-10T20:00:00Z",
                   "cycle_status": null,
                   "valid_range": [
-                    "2026-12-10T14:00:00Z",
-                    "2026-12-12T16:00:00Z"
+                    "2026-12-10T20:00:00Z",
+                    "2026-12-12T22:00:00Z"
                   ],
                   "status": "ok",
                   "units": "ug/m^3",
                   "uncertainties": [],
                   "valid": true,
-                  "window_avg_pm2_5": 0.002223752827073137,
+                  "window_avg_pm2_5": 0.001882843750839432,
                   "window_range": [
-                    0.0015733866021037102,
-                    0.0032085867132991552
+                    0.0010771012166514993,
+                    0.0031043868511915207
                   ],
                   "neighbor_range": [
-                    0.001215046620927751,
-                    0.003645712975412607
+                    0.0008045046124607325,
+                    0.003536531003192067
                   ],
                   "class": "CLEAN"
                 }
