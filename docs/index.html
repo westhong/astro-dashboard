@@ -68,7 +68,7 @@
   .seg button { flex:1; border:none; background:transparent; color:var(--text-dim); padding:9px 0; border-radius:11px; font-size:.88rem; font-weight:600; cursor:pointer; }
   .seg button.on { background:rgba(125,211,252,.16); color:var(--accent); }
   .mode { display:flex; gap:6px; margin: 0 0 10px; background:var(--card); border:1px solid var(--card-border); border-radius:14px; padding:4px; }
-  .mode button { flex:1; border:none; background:transparent; color:var(--text-dim); padding:9px 0; border-radius:11px; font-size:.88rem; font-weight:600; cursor:pointer; }
+  .mode button { flex:1; border:none; background:transparent; color:var(--text-dim); padding:9px 0; min-height:40px; border-radius:11px; font-size:clamp(.68rem,3.3vw,.88rem); font-weight:600; white-space:nowrap; cursor:pointer; }
   .mode button.on { background:rgba(125,211,252,.16); color:var(--accent); }
   .spotgroup { font-size:.9rem; font-weight:700; color:var(--text); margin:16px 4px 8px; }
   .spot { background:var(--card); border:1px solid var(--card-border); border-radius:16px; padding:13px 14px; margin-bottom:10px; }
@@ -237,6 +237,7 @@
 <div class="wrap">
   <div class="mode" id="mode">
     <button data-m="mw" class="active">🌌 銀河</button>
+    <button data-m="aurora">✨ 極光</button>
     <button data-m="sunrise">🌅 日出</button>
     <button data-m="sunset">🌇 日落</button>
     <button data-m="spots">🏔️ 拍攝點</button>
@@ -255,6 +256,7 @@
   </div>
   <div id="dayview" hidden></div>
   <div id="spotview" hidden></div>
+  <div id="auroraview" hidden></div>
   <div class="foot" id="foot"></div>
 </div>
 
@@ -836,6 +838,7 @@ function render(data){
   document.getElementById('foot').innerHTML=FOOT_MW;
   renderSpots(currentOffset===0?data:(spotsReport||data));
   renderDaylight(data);
+  if(window.Aurora && currentOffset===0) Aurora.report(data);
 }
 
 function loading(){
@@ -869,6 +872,31 @@ async function load(){
       document.getElementById('cards').innerHTML='';
     }
   }finally{ btn.classList.remove('spinning'); btn.disabled=false; if(lbl) lbl.textContent='更新'; }
+}
+
+/* 極光 tab：固定用今晚報告；程式與地圖首次開啟才載入 */
+async function tonightReport(){
+  if(currentOffset===0 && lastData) return lastData;
+  try{
+    const r=await fetch('/api/report?date='+dateFor(0));
+    if(!r.ok) throw new Error('HTTP '+r.status);
+    return await r.json();
+  }catch(e1){
+    const r2=await fetch('report-0.json?_='+Date.now());
+    if(!r2.ok) throw new Error('HTTP '+r2.status);
+    return await r2.json();
+  }
+}
+let auroraScript=null;
+function openAurora(){
+  const view=document.getElementById('auroraview');
+  const version=document.getElementById('ver').textContent.replace(/^v/,'');
+  auroraScript=auroraScript||new Promise((ok,no)=>{
+    const s=document.createElement('script'); s.src='aurora.js?v='+encodeURIComponent(version);
+    s.onload=ok; s.onerror=()=>{ auroraScript=null; s.remove(); no(); }; document.head.appendChild(s);
+  });
+  if(!window.Aurora) view.innerHTML='<div class="page-note">正在載入極光頁…</div>';
+  auroraScript.then(()=>Aurora.show(view,version,tonightReport)).catch(()=>{ view.innerHTML='<div class="sorry"><h2>極光頁暫時未能載入</h2><p>請檢查網絡，再按一次「極光」。</p></div>'; });
 }
 
 /* 拍攝點 tab：長期選景資料唔綁 report-N，永遠用 report-0（今晚）嘅日出日落時間 */
@@ -909,9 +937,12 @@ document.getElementById('mode').addEventListener('click',e=>{
   document.getElementById('mwview').hidden = mode!=='mw';
   document.getElementById('spotview').hidden = mode!=='spots';
   document.getElementById('dayview').hidden = !['sunrise','sunset'].includes(mode);
-  document.getElementById('seg').style.display = mode==='spots' ? 'none' : '';
+  document.getElementById('auroraview').hidden = mode!=='aurora';
+  document.getElementById('stamp').hidden = document.getElementById('foot').hidden = mode==='aurora';
+  document.getElementById('seg').style.display = ['spots','aurora'].includes(mode) ? 'none' : '';
   setSegmentLabels(mode);
   if(mode==='spots'){ loadSpots(); }
+  if(mode==='aurora'){ openAurora(); }
   if(mode==='sunrise' || mode==='sunset'){
     daylightEvent=mode;
     document.getElementById('foot').innerHTML='雲50%（色彩雲層×地平線開口） · 煙30%（PM2.5 三模型共識） · 風20%（倒影 · 雙模型對比取保守）<br>健康 AQI 與攝影煙霧分開顯示 · ECCC FireWork／CAMS global／BlueSky Canada<br>Open-Meteo（best_match ＋ ECMWF IFS） · Skyfield · AWS Terrain Tiles SRTM DEM · 現場實測優先';
@@ -925,7 +956,7 @@ document.getElementById('mode').addEventListener('click',e=>{
     }
   }
 });
-document.getElementById('refreshBtn').addEventListener('click',load);
+document.getElementById('refreshBtn').addEventListener('click',()=>{ load(); if(window.Aurora && !document.getElementById('auroraview').hidden) Aurora.refresh(); });
 load();
 setInterval(load,600000);
 </script>

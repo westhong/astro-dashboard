@@ -303,7 +303,7 @@ def _build_static_reports():
     # 同步最新 frontend 去 docs/（index.html + manifest + icons）
     import shutil
     (DOCS / "index.html").write_text(STATIC.read_text())
-    for extra in ["manifest.webmanifest"]:
+    for extra in ["manifest.webmanifest", "aurora.js", "aurora-map.json"]:
         src = HERE.parent / "static" / extra
         if src.exists():
             shutil.copy2(src, DOCS / extra)

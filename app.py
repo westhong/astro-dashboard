@@ -255,6 +255,16 @@ async def index():
     return FileResponse(STATIC_DIR / "index.html")
 
 
+@app.get("/aurora.js")
+async def aurora_script():
+    return FileResponse(STATIC_DIR / "aurora.js")
+
+
+@app.get("/aurora-map.json")
+async def aurora_map():
+    return FileResponse(STATIC_DIR / "aurora-map.json")
+
+
 app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
 app.mount("/icons", StaticFiles(directory=STATIC_DIR / "icons"), name="icons")
 
